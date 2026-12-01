@@ -1,0 +1,4 @@
+.claude/
+tasks/
+*.pdf
+__pycache__/

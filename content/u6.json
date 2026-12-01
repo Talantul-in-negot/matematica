@@ -1,0 +1,3368 @@
+{
+ "unit": {
+  "id": "u6",
+  "number": 6,
+  "title": "Triunghiul",
+  "summary": "Elementele și liniile importante ale triunghiului, congruența triunghiurilor și proprietățile triunghiurilor speciale, până la teorema lui Pitagora."
+ },
+ "lessons": [
+  {
+   "id": "u6-l1",
+   "number": 1,
+   "title": "Triunghiul. Clasificare. Perimetru",
+   "section": "6.1 Triunghiul. Construcția unui triunghi",
+   "pages": "p. 173-176",
+   "theory": [
+    {
+     "term": "Triunghiul și elementele lui",
+     "kind": "definition",
+     "important": true,
+     "text": "Trei puncte necoliniare A, B, C determină segmentele AB, BC și CA. Reuniunea lor este **triunghiul** ABC: ΔABC = AB ∪ BC ∪ CA. El are 3 **vârfuri**, 3 **laturi** și 3 **unghiuri**. Când numești un triunghi, poți scrie vârfurile în orice ordine.",
+     "examples": [
+      "ΔABC, ΔBCA și ΔACB sunt același triunghi.",
+      "Latura BC este opusă unghiului A."
+     ]
+    },
+    {
+     "term": "Interiorul și exteriorul triunghiului",
+     "kind": "definition",
+     "text": "**Interiorul** triunghiului, Int(ΔABC), este format din punctele aflate în interiorul tuturor celor trei unghiuri: Int(ΔABC) = Int(∢A) ∩ Int(∢B) ∩ Int(∢C). Punctele care nu sunt nici pe triunghi, nici în interiorul lui formează **exteriorul**, Ext(ΔABC)."
+    },
+    {
+     "term": "Clasificarea după unghiuri",
+     "kind": "classification",
+     "important": true,
+     "text": "**Ascuțitunghic**: toate cele trei unghiuri sunt ascuțite. **Dreptunghic**: are un unghi de 90°. **Obtuzunghic**: are un unghi obtuz. În triunghiul dreptunghic, latura opusă unghiului drept se numește **ipotenuză**, iar laturile care formează unghiul drept se numesc **catete**.",
+     "examples": [
+      "Dacă ∢A = 90°, atunci BC este ipotenuza, iar AB și AC sunt catetele."
+     ],
+     "figure": "triunghi-clasificare"
+    },
+    {
+     "term": "Clasificarea după laturi",
+     "kind": "classification",
+     "important": true,
+     "text": "**Scalen** (oarecare): laturile au lungimi diferite două câte două. **Isoscel**: are două laturi congruente; a treia latură se numește **bază**. **Echilateral**: are toate laturile congruente. Orice triunghi echilateral este și isoscel.",
+     "examples": [
+      "Dacă AB ≡ AC, atunci ΔABC este isoscel cu baza BC."
+     ]
+    },
+    {
+     "term": "Perimetrul și semiperimetrul",
+     "kind": "rule",
+     "important": true,
+     "text": "**Perimetrul** este suma lungimilor laturilor: P = a + b + c. **Semiperimetrul** este jumătate din perimetru: p = {{a + b + c//2}}. Înainte de adunare, scrie toate lungimile în aceeași unitate de măsură.",
+     "worked": [
+      {
+       "q": "În ΔABC avem AB = 7 cm, BC = 0,9 dm și AC = 60 mm. Aflați P și p.",
+       "steps": [
+        "BC = 0,9 dm = 9 cm și AC = 60 mm = 6 cm",
+        "P = 7 + 9 + 6 = 22 cm",
+        "p = 22 : 2 = 11 cm"
+       ]
+      },
+      {
+       "q": "Un triunghi isoscel are perimetrul 29 cm, iar o latură dintre cele congruente are 11 cm. Aflați baza.",
+       "steps": [
+        "Cele două laturi congruente au împreună 2 · 11 = 22 cm",
+        "Baza = 29 − 22 = 7 cm"
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce condiție îndeplinesc cele trei vârfuri ale unui triunghi?",
+     "back": "Sunt necoliniare.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Cum se obține interiorul triunghiului ABC din unghiurile lui?",
+     "back": "Int(∢A) ∩ Int(∢B) ∩ Int(∢C)",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Cum se numesc laturile unui triunghi dreptunghic?",
+     "back": "**Ipotenuza** (opusă unghiului drept) și cele două **catete**.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Ce este un triunghi obtuzunghic?",
+     "back": "Un triunghi care are un unghi obtuz (mai mare de 90°).",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Care este baza unui triunghi isoscel?",
+     "back": "A treia latură: cea care nu face parte din perechea de laturi congruente.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Ce este semiperimetrul?",
+     "back": "Jumătate din perimetru: p = {{a + b + c//2}}.",
+     "n": [
+      4
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Ce trebuie să fie adevărat despre punctele A, B, C pentru ca ele să fie vârfurile unui triunghi?",
+     "options": [
+      "să fie necoliniare",
+      "să fie coliniare",
+      "să fie la distanțe egale unele de altele",
+      "unul să fie mijlocul segmentului format de celelalte două"
+     ],
+     "answer": 0,
+     "why": "Trei puncte coliniare stau pe aceeași dreaptă și nu formează un triunghi.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Notațiile ΔMNP și ΔPMN desemnează același triunghi.",
+     "answer": true,
+     "why": "Când numim un triunghi, ordinea vârfurilor nu contează.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Punctul M este în interiorul unghiului A al triunghiului ABC, dar dreapta BC îl separă de vârful A. Unde se află M?",
+     "options": [
+      "în exteriorul triunghiului",
+      "în interiorul triunghiului",
+      "pe latura BC",
+      "în vârful A"
+     ],
+     "answer": 0,
+     "why": "M nu este în interiorul tuturor celor trei unghiuri și nu este pe nicio latură, deci M ∈ Ext(ΔABC).",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "classify",
+     "q": "Grupează triunghiurile după măsurile unghiurilor.",
+     "categories": [
+      "ascuțitunghic",
+      "dreptunghic",
+      "obtuzunghic"
+     ],
+     "items": [
+      {
+       "t": "50°, 60°, 70°",
+       "c": 0
+      },
+      {
+       "t": "90°, 35°, 55°",
+       "c": 1
+      },
+      {
+       "t": "110°, 40°, 30°",
+       "c": 2
+      },
+      {
+       "t": "85°, 85°, 10°",
+       "c": 0
+      },
+      {
+       "t": "45°, 45°, 90°",
+       "c": 1
+      },
+      {
+       "t": "91°, 45°, 44°",
+       "c": 2
+      }
+     ],
+     "why": "Te uiți la cel mai mare unghi: sub 90°, exact 90° sau peste 90°.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "În ΔDEF avem ∢E = 90°. Care latură este ipotenuza?",
+     "options": [
+      "DF",
+      "DE",
+      "EF"
+     ],
+     "answer": 0,
+     "why": "Ipotenuza este latura opusă unghiului drept E, adică DF.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "În ΔABC avem AB = 5 cm, BC = 0,5 dm și AC = 40 mm. Cum este triunghiul după laturi?",
+     "options": [
+      "isoscel, dar nu echilateral",
+      "echilateral",
+      "scalen (oarecare)"
+     ],
+     "answer": 0,
+     "why": "AB = BC = 5 cm, iar AC = 4 cm.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Orice triunghi isoscel este echilateral.",
+     "answer": false,
+     "why": "Invers este adevărat: orice triunghi echilateral este isoscel. Un triunghi cu laturile de 5 cm, 5 cm și 3 cm este isoscel, dar nu echilateral.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Un triunghi isoscel are perimetrul de 38 cm, iar fiecare dintre laturile congruente are 14 cm. Câți centimetri are baza?",
+     "answers": [
+      "10"
+     ],
+     "check": "38 - 2*14",
+     "why": "38 − 2 · 14 = 10 cm.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Semiperimetrul unui triunghi echilateral este 18 cm. Câți centimetri are o latură?",
+     "answers": [
+      "12"
+     ],
+     "check": "2*18/3",
+     "why": "P = 2 · 18 = 36 cm, iar latura este 36 : 3 = 12 cm.",
+     "n": [
+      4,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6-l2",
+   "number": 2,
+   "title": "Suma unghiurilor unui triunghi. Unghiul exterior",
+   "section": "6.1 Triunghiul. Construcția unui triunghi",
+   "pages": "p. 176-179",
+   "theory": [
+    {
+     "term": "Suma măsurilor unghiurilor",
+     "kind": "theorem",
+     "important": true,
+     "figure": "suma-unghiuri",
+     "text": "Suma măsurilor unghiurilor oricărui triunghi este 180°: ∢A + ∢B + ∢C = 180°. Dacă știi două unghiuri, îl afli imediat pe al treilea.",
+     "worked": [
+      {
+       "q": "În ΔABC, ∢A = 48° și ∢B = 67°. Aflați ∢C.",
+       "steps": [
+        "∢C = 180° − (48° + 67°)",
+        "∢C = 180° − 115° = 65°"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "De ce suma este 180°",
+     "kind": "method",
+     "text": "Prin A ducem dreapta DE paralelă cu BC, cu A între D și E, iar D și C de o parte și de alta a dreptei AB. Unghiurile alterne interne dau ∢DAB ≡ ∢ABC și ∢EAC ≡ ∢ACB. Unghiurile ∢DAB, ∢BAC și ∢EAC, cu vârful în A, formează împreună unghiul alungit DAE, deci ∢DAB + ∢BAC + ∢EAC = 180°. Rezultă că și unghiurile triunghiului au suma 180°."
+    },
+    {
+     "term": "Unghiul exterior",
+     "kind": "definition",
+     "important": true,
+     "figure": "unghi-exterior",
+     "text": "Un unghi **adiacent și suplementar** cu un unghi al triunghiului se numește **unghi exterior**. Îl obții prelungind o latură dincolo de vârf. La fiecare vârf sunt două unghiuri exterioare, congruente între ele (sunt opuse la vârf). Triunghiul are deci trei perechi de unghiuri exterioare.",
+     "examples": [
+      "Dacă ∢C = 70°, un unghi exterior din C are 180° − 70° = 110°."
+     ]
+    },
+    {
+     "term": "Teorema unghiului exterior",
+     "kind": "theorem",
+     "important": true,
+     "text": "Un unghi exterior are măsura egală cu **suma** măsurilor celor două unghiuri ale triunghiului care **nu sunt adiacente** cu el. Pentru unghiul exterior din C: măsura lui este ∢A + ∢B.",
+     "worked": [
+      {
+       "q": "În ΔABC, ∢A = 56° și ∢B = 78°. Aflați câte un unghi exterior din fiecare vârf.",
+       "steps": [
+        "∢C = 180° − 56° − 78° = 46°",
+        "Exterior din C: 56° + 78° = 134°",
+        "Exterior din A: 78° + 46° = 124°",
+        "Exterior din B: 56° + 46° = 102°"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Două consecințe utile",
+     "kind": "property",
+     "text": "Orice triunghi are **cel puțin două unghiuri ascuțite** (altfel suma ar depăși 180°). Într-un triunghi dreptunghic, cele două unghiuri ascuțite sunt **complementare**: suma lor este 90°.",
+     "examples": [
+      "Dacă ∢A = 90° și ∢B = 28°, atunci ∢C = 62°."
+     ]
+    },
+    {
+     "term": "Aflarea unghiurilor cu o necunoscută",
+     "kind": "method",
+     "text": "Când unghiurile sunt legate între ele, notezi cu x măsura unuia, scrii celelalte cu ajutorul lui x și pui condiția ca suma să fie 180°.",
+     "worked": [
+      {
+       "q": "În ΔABC, ∢A = 2 · ∢B, iar ∢C = ∢B + 20°. Aflați unghiurile.",
+       "steps": [
+        "Notăm ∢B = x; atunci ∢A = 2x și ∢C = x + 20°",
+        "2x + x + x + 20° = 180°",
+        "4x = 160°, deci x = 40°",
+        "∢A = 80°, ∢B = 40°, ∢C = 60°"
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Cât este suma unghiurilor unui triunghi?",
+     "back": "180°",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce dreaptă ajutătoare folosim ca să demonstrăm că suma unghiurilor este 180°?",
+     "back": "Paralela printr-un vârf la latura opusă.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Ce este un unghi exterior al unui triunghi?",
+     "back": "Un unghi adiacent și suplementar cu un unghi al triunghiului.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Cu ce este egală măsura unui unghi exterior?",
+     "back": "Cu suma celor două unghiuri ale triunghiului neadiacente cu el.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Cum sunt unghiurile ascuțite ale unui triunghi dreptunghic?",
+     "back": "Complementare (au suma 90°).",
+     "n": [
+      4
+     ]
+    },
+    {
+     "front": "Câte unghiuri ascuțite are cel puțin orice triunghi?",
+     "back": "Două.",
+     "n": [
+      4
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "fill",
+     "q": "În ΔMNP, ∢M = 73° și ∢N = 49°. Câte grade are ∢P?",
+     "answers": [
+      "58"
+     ],
+     "check": "180 - 73 - 49",
+     "why": "∢P = 180° − 73° − 49° = 58°.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "În ΔABC, ∢B = 100° și ∢A ≡ ∢C. Cât este ∢A?",
+     "options": [
+      "40°",
+      "80°",
+      "50°",
+      "100°"
+     ],
+     "answer": 0,
+     "check": "(180 - 100) / 2",
+     "why": "∢A + ∢C = 80° și unghiurile sunt egale, deci ∢A = 40°.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Prin vârful A al ΔABC ducem DE ∥ BC, cu A între D și E, iar D și C de o parte și de alta a dreptei AB. De ce ∢DAB ≡ ∢ABC?",
+     "options": [
+      "sunt alterne interne, cu secanta AB",
+      "sunt opuse la vârf",
+      "sunt adiacente suplementare",
+      "sunt complementare"
+     ],
+     "answer": 0,
+     "why": "Dreptele paralele DE și BC formează cu secanta AB unghiuri alterne interne congruente.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Un unghi exterior al unui triunghi este un unghi…",
+     "options": [
+      "adiacent și suplementar cu un unghi al triunghiului",
+      "opus la vârf cu un unghi al triunghiului",
+      "care are vârful în exteriorul triunghiului",
+      "complementar cu un unghi al triunghiului"
+     ],
+     "answer": 0,
+     "why": "Aceasta este definiția unghiului exterior.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Unghiul din vârful A al unui triunghi are 64°. Câte grade are un unghi exterior cu vârful în A?",
+     "answers": [
+      "116"
+     ],
+     "check": "180 - 64",
+     "why": "Unghiul exterior este suplementar cu ∢A: 180° − 64° = 116°.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "În ΔABC, ∢A = 47° și ∢B = 68°. Câte grade are un unghi exterior cu vârful în C?",
+     "answers": [
+      "115"
+     ],
+     "check": "47 + 68",
+     "why": "Conform teoremei unghiului exterior: 47° + 68° = 115°.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Un unghi exterior din vârful C al ΔABC are 125°, iar ∢A = 55°. Cât este ∢B?",
+     "options": [
+      "70°",
+      "55°",
+      "125°",
+      "60°"
+     ],
+     "answer": 0,
+     "check": "125 - 55",
+     "why": "125° = ∢A + ∢B, deci ∢B = 125° − 55° = 70°.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Un triunghi poate avea două unghiuri obtuze.",
+     "answer": false,
+     "why": "Două unghiuri obtuze ar avea suma mai mare de 180°.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Într-un triunghi dreptunghic, un unghi ascuțit are 37°. Câte grade are celălalt unghi ascuțit?",
+     "answers": [
+      "53"
+     ],
+     "check": "90 - 37",
+     "why": "Unghiurile ascuțite sunt complementare: 90° − 37° = 53°.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "În ΔABC, ∢A = 3 · ∢C și ∢B = 2 · ∢C. Câte grade are ∢C?",
+     "answers": [
+      "30"
+     ],
+     "check": "180 / (3 + 2 + 1)",
+     "why": "Cu ∢C = x avem 3x + 2x + x = 180°, deci x = 30°.",
+     "n": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6-l3",
+   "number": 3,
+   "title": "Construcția triunghiurilor",
+   "section": "6.1 Triunghiul. Construcția unui triunghi",
+   "pages": "p. 179-182",
+   "theory": [
+    {
+     "term": "Inegalitatea triunghiului",
+     "kind": "theorem",
+     "important": true,
+     "text": "În orice triunghi, suma lungimilor oricăror două laturi este **mai mare** decât lungimea celei de-a treia. Ca să verifici dacă trei lungimi (în aceeași unitate) pot forma un triunghi, ajunge să aduni cele mai mici două și să compari cu cea mai mare. Dacă suma este egală cu a treia, punctele sunt coliniare, deci nu există triunghi.",
+     "worked": [
+      {
+       "q": "Există triunghi cu laturile de 4 cm, 6 cm și 11 cm?",
+       "steps": [
+        "Cele mai mici lungimi: 4 + 6 = 10",
+        "10 < 11, deci triunghiul nu există"
+       ]
+      },
+      {
+       "q": "Dar cu laturile de 5 cm, 7 cm și 9 cm?",
+       "steps": [
+        "5 + 7 = 12",
+        "12 > 9, deci triunghiul există"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Construcția în cazul LLL",
+     "kind": "method",
+     "important": true,
+     "text": "Știi **cele trei laturi** (care respectă inegalitatea triunghiului). Desenezi o latură cu rigla. Cu compasul, trasezi din fiecare capăt al ei un cerc (sau arc) cu raza egală cu lungimea laturii care pornește din acel capăt. Un punct de intersecție este al treilea vârf."
+    },
+    {
+     "term": "Construcția în cazul LUL",
+     "kind": "method",
+     "important": true,
+     "text": "Știi **două laturi și unghiul format de ele**. Construiești unghiul cu raportorul, apoi marchezi pe laturile lui, pornind din vârf, cele două lungimi. Unești punctele obținute și ai a treia latură."
+    },
+    {
+     "term": "Construcția în cazul ULU",
+     "kind": "method",
+     "important": true,
+     "text": "Știi **o latură și cele două unghiuri alăturate ei**, cu suma **mai mică de 180°**. Desenezi latura, apoi construiești la capetele ei, de aceeași parte, cele două unghiuri. Semidreptele se intersectează în al treilea vârf. Dacă știi doar unghiurile, fără nicio latură, mărimea triunghiului nu este determinată.",
+     "worked": [
+      {
+       "q": "Două unghiuri au 87° și 63°. Pot fi unghiuri ale aceluiași triunghi? Cât are al treilea?",
+       "steps": [
+        "87° + 63° = 150° < 180°, deci pot",
+        "Al treilea unghi: 180° − 150° = 30°"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Laturi și unghiuri opuse",
+     "kind": "property",
+     "text": "În orice triunghi, **unghiului mai mare i se opune latura mai mare**. Invers, laturii mai mari i se opune unghiul mai mare.",
+     "examples": [
+      "Dacă ∢A > ∢B > ∢C, atunci BC > AC > AB."
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce spune inegalitatea triunghiului?",
+     "back": "Suma oricăror două laturi este mai mare decât a treia latură.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce instrument te ajută mai ales în cazul LLL, pe lângă riglă?",
+     "back": "Compasul.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Ce date trebuie în cazul de construcție LUL?",
+     "back": "Două laturi și unghiul format de ele.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Ce condiție trebuie să îndeplinească unghiurile în cazul ULU?",
+     "back": "Suma lor să fie mai mică de 180°.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Care latură se opune celui mai mare unghi al unui triunghi?",
+     "back": "Cea mai lungă latură.",
+     "n": [
+      4
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "classify",
+     "q": "Pot fi aceste numere lungimile (în cm) ale laturilor unui triunghi?",
+     "categories": [
+      "da",
+      "nu"
+     ],
+     "items": [
+      {
+       "t": "3, 4, 5",
+       "c": 0
+      },
+      {
+       "t": "2, 3, 6",
+       "c": 1
+      },
+      {
+       "t": "4, 4, 8",
+       "c": 1
+      },
+      {
+       "t": "7, 7, 7",
+       "c": 0
+      },
+      {
+       "t": "5, 9, 13",
+       "c": 0
+      },
+      {
+       "t": "1, 5, 7",
+       "c": 1
+      }
+     ],
+     "why": "Suma celor mai mici două lungimi trebuie să fie strict mai mare decât a treia.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Două laturi ale unui triunghi au 4 cm și 9 cm, iar a treia are n cm, unde n este număr natural. Care este cea mai mare valoare posibilă a lui n?",
+     "answers": [
+      "12"
+     ],
+     "check": "4 + 9 - 1",
+     "why": "Trebuie n < 4 + 9 = 13, deci cea mai mare valoare este 12.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Există un triunghi cu laturile de 3 cm, 5 cm și 8 cm.",
+     "answer": false,
+     "check": "3 + 5 > 8",
+     "why": "3 + 5 = 8, deci cele trei puncte ar fi coliniare.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Construiești ΔABC cu AB = 6 cm, AC = 4 cm și BC = 5 cm. Ai desenat segmentul AB. Unde se află C?",
+     "options": [
+      "la intersecția cercului C(A, 4 cm) cu cercul C(B, 5 cm)",
+      "la intersecția cercului C(A, 5 cm) cu cercul C(B, 4 cm)",
+      "la intersecția cercului C(A, 6 cm) cu cercul C(B, 6 cm)",
+      "în mijlocul segmentului AB"
+     ],
+     "answer": 0,
+     "why": "C se află la 4 cm de A și la 5 cm de B.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care set de date corespunde cazului de construcție LUL?",
+     "options": [
+      "AB = 4 cm, BC = 6 cm și ∢B = 70°",
+      "AB = 4 cm, BC = 6 cm și ∢A = 70°",
+      "AB = 4 cm, ∢A = 70° și ∢B = 50°",
+      "AB = 4 cm, BC = 6 cm și AC = 5 cm"
+     ],
+     "answer": 0,
+     "why": "Unghiul B este format chiar de laturile AB și BC.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "În care situație NU se poate construi ΔABC?",
+     "options": [
+      "AB = 5 cm, ∢A = 115°, ∢B = 70°",
+      "AB = 5 cm, ∢A = 90°, ∢B = 45°",
+      "AB = 5 cm, ∢A = 20°, ∢B = 30°",
+      "AB = 5 cm, ∢A = 100°, ∢B = 60°"
+     ],
+     "answer": 0,
+     "why": "115° + 70° = 185°, mai mult de 180°.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Dacă știi doar că unghiurile unui triunghi au 40°, 60° și 80°, poți construi un singur triunghi, de o singură mărime.",
+     "answer": false,
+     "why": "Se pot desena triunghiuri mai mici sau mai mari cu aceleași unghiuri. Trebuie să cunoști și o latură.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "În ΔMNP, MN = 7 cm, NP = 11 cm și MP = 9 cm. Care este cel mai mare unghi?",
+     "options": [
+      "∢M",
+      "∢N",
+      "∢P"
+     ],
+     "answer": 0,
+     "why": "Cea mai lungă latură este NP, iar ei i se opune ∢M.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "În ΔDEF, ∢D = 80° și ∢E = 40°. Care este ordinea descrescătoare a laturilor?",
+     "options": [
+      "EF > DE > DF",
+      "EF > DF > DE",
+      "DF > DE > EF",
+      "DE > EF > DF"
+     ],
+     "answer": 0,
+     "why": "∢F = 60°. Din ∢D > ∢F > ∢E rezultă EF > DE > DF.",
+     "n": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6-l4",
+   "number": 4,
+   "title": "Bisectoarele unghiurilor unui triunghi",
+   "section": "6.2 Linii importante în triunghi",
+   "pages": "p. 183-185",
+   "theory": [
+    {
+     "term": "Bisectoarea unui unghi al triunghiului",
+     "kind": "definition",
+     "text": "**Bisectoarea** unghiului BAC este semidreapta cu originea în A, aflată în interiorul unghiului, care îl împarte în două unghiuri congruente.",
+     "examples": [
+      "Dacă ∢BAC = 74° și AD este bisectoare, atunci ∢BAD = ∢DAC = 37°."
+     ]
+    },
+    {
+     "term": "Concurența bisectoarelor",
+     "kind": "theorem",
+     "important": true,
+     "figure": "bisectoare",
+     "text": "Bisectoarele celor trei unghiuri ale oricărui triunghi sunt **concurente**: trec printr-un același punct, notat de obicei cu **I**. Ca să îl găsești, ajunge să construiești două bisectoare."
+    },
+    {
+     "term": "Cercul înscris în triunghi",
+     "kind": "property",
+     "important": true,
+     "text": "Punctul I este **egal depărtat de cele trei laturi** (distanțele se măsoară pe perpendiculare). Cercul cu centrul I și raza r egală cu această distanță se numește **cercul înscris** în triunghi. Cele trei laturi sunt **tangente** la el. I se află mereu în interiorul triunghiului."
+    },
+    {
+     "term": "Unghiul dintre două bisectoare",
+     "kind": "method",
+     "text": "În triunghiul BIC, unghiurile din B și C sunt jumătăți din ∢B și ∢C. De aceea ∢BIC = 180° − {{∢B//2}} − {{∢C//2}}.",
+     "worked": [
+      {
+       "q": "În ΔABC, ∢B = 50° și ∢C = 70°. Bisectoarele lor se intersectează în I. Aflați ∢BIC.",
+       "steps": [
+        "∢IBC = 50° : 2 = 25°",
+        "∢ICB = 70° : 2 = 35°",
+        "∢BIC = 180° − 25° − 35° = 120°"
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce face bisectoarea unui unghi?",
+     "back": "Îl împarte în două unghiuri congruente.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Cum notăm punctul de concurență a bisectoarelor?",
+     "back": "I",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Față de ce este egal depărtat punctul I?",
+     "back": "Față de cele trei laturi ale triunghiului.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Cum sunt laturile triunghiului față de cercul înscris?",
+     "back": "Tangente la cerc.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Cum afli unghiul BIC format de două bisectoare?",
+     "back": "∢BIC = 180° − {{∢B//2}} − {{∢C//2}}",
+     "n": [
+      3
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "fill",
+     "q": "AD este bisectoarea unghiului BAC și ∢BAC = 86°. Câte grade are ∢BAD?",
+     "answers": [
+      "43"
+     ],
+     "check": "86 / 2",
+     "why": "86° : 2 = 43°.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "MS este bisectoarea unghiului NMP și ∢NMS = 40°30′. Câte grade are ∢NMP?",
+     "answers": [
+      "81"
+     ],
+     "check": "2 * (40 + 30/60)",
+     "why": "2 · 40°30′ = 80°60′ = 81°.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Cu ce literă notăm de obicei punctul de concurență a bisectoarelor unui triunghi?",
+     "options": [
+      "I",
+      "O",
+      "H",
+      "G"
+     ],
+     "answer": 0,
+     "why": "I este centrul cercului înscris. O, H și G se folosesc pentru alte linii importante.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Bisectoarele unghiurilor A și B ale ΔABC se intersectează în I. Atunci semidreapta CI este bisectoarea unghiului C.",
+     "answer": true,
+     "why": "Cele trei bisectoare sunt concurente.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Punctul de intersecție a bisectoarelor unui triunghi este, în orice triunghi, egal depărtat de…",
+     "options": [
+      "cele trei laturi",
+      "cele trei vârfuri",
+      "mijloacele celor trei laturi"
+     ],
+     "answer": 0,
+     "why": "I este centrul cercului înscris, care atinge toate cele trei laturi.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Într-un triunghi obtuzunghic, centrul cercului înscris se află în exteriorul triunghiului.",
+     "answer": false,
+     "why": "Bisectoarele se intersectează întotdeauna în interiorul triunghiului.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Cercul înscris în ΔABC are diametrul de 7 cm. La câți centimetri de latura AC se află centrul I?",
+     "answers": [
+      "3,5"
+     ],
+     "check": "7 / 2",
+     "why": "Distanța de la I la fiecare latură este egală cu raza: 7 : 2 = 3,5 cm.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "În ΔABC, ∢B = 64° și ∢C = 52°. Bisectoarele unghiurilor B și C se intersectează în I. Câte grade are ∢BIC?",
+     "answers": [
+      "122"
+     ],
+     "check": "180 - 64/2 - 52/2",
+     "why": "∢BIC = 180° − 32° − 26° = 122°.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "În ΔABC, ∢A = 90°, iar bisectoarele unghiurilor B și C se intersectează în I. Cât este ∢BIC?",
+     "options": [
+      "135°",
+      "90°",
+      "120°",
+      "45°"
+     ],
+     "answer": 0,
+     "check": "180 - (180 - 90)/2",
+     "why": "∢B + ∢C = 90°, jumătățile lor au suma 45°, deci ∢BIC = 135°.",
+     "n": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6-l5",
+   "number": 5,
+   "title": "Mediatoarele laturilor unui triunghi",
+   "section": "6.2 Linii importante în triunghi",
+   "pages": "p. 185-188",
+   "theory": [
+    {
+     "term": "Mediatoarea unui segment",
+     "kind": "definition",
+     "important": true,
+     "figure": "mediatoare",
+     "text": "**Mediatoarea** unui segment este dreapta **perpendiculară** pe segment care trece prin **mijlocul** lui. Orice punct de pe mediatoare este egal depărtat de capetele segmentului.",
+     "worked": [
+      {
+       "q": "M este pe mediatoarea segmentului AB, MA = 6 cm și AB = 8 cm. Aflați perimetrul ΔMAB.",
+       "steps": [
+        "MB = MA = 6 cm",
+        "P = 6 + 6 + 8 = 20 cm"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Concurența mediatoarelor",
+     "kind": "theorem",
+     "important": true,
+     "figure": "mediatoare-triunghi",
+     "text": "Mediatoarele celor trei laturi ale oricărui triunghi sunt **concurente** într-un punct notat de obicei cu **O**. Două mediatoare sunt suficiente ca să îl găsești."
+    },
+    {
+     "term": "Cercul circumscris",
+     "kind": "property",
+     "important": true,
+     "text": "Punctul O este **egal depărtat de vârfuri**: OA = OB = OC = R. Cercul cu centrul O și raza R trece prin A, B și C și se numește **cercul circumscris** triunghiului. Laturile triunghiului sunt **coarde** ale acestui cerc.",
+     "worked": [
+      {
+       "q": "O este centrul cercului circumscris ΔABC, iar ΔBOC este echilateral cu perimetrul 24 cm. Aflați OA.",
+       "steps": [
+        "OB = 24 : 3 = 8 cm",
+        "OA = OB = 8 cm, fiindcă ambele sunt raze"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Unde se află centrul cercului circumscris",
+     "kind": "classification",
+     "important": true,
+     "text": "În triunghiul **ascuțitunghic**, O este în **interior**. În triunghiul **dreptunghic**, O este **mijlocul ipotenuzei**. În triunghiul **obtuzunghic**, O este în **exterior**."
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce este mediatoarea unui segment?",
+     "back": "Dreapta perpendiculară pe segment care trece prin mijlocul lui.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce proprietate are un punct de pe mediatoarea segmentului AB?",
+     "back": "Este egal depărtat de A și de B.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Cum notăm punctul de concurență a mediatoarelor?",
+     "back": "O",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Ce cerc are centrul în O și trece prin toate vârfurile?",
+     "back": "Cercul circumscris triunghiului.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Unde este O într-un triunghi dreptunghic?",
+     "back": "În mijlocul ipotenuzei.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Unde este O într-un triunghi obtuzunghic?",
+     "back": "În exteriorul triunghiului.",
+     "n": [
+      3
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Care este definiția mediatoarei unui segment?",
+     "options": [
+      "dreapta perpendiculară pe segment care trece prin mijlocul lui",
+      "segmentul care unește un vârf cu mijlocul laturii opuse",
+      "orice dreaptă perpendiculară pe segment",
+      "semidreapta care împarte un unghi în două unghiuri congruente"
+     ],
+     "answer": 0,
+     "why": "Sunt necesare ambele condiții: perpendicularitatea și trecerea prin mijloc.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "În orice triunghi, mediatoarea unei laturi trece prin vârful opus acelei laturi.",
+     "answer": false,
+     "why": "Acest lucru se întâmplă doar când celelalte două laturi sunt congruente.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Punctul P este pe mediatoarea segmentului AB, nu pe AB. Știm că PA = 9 cm și AB = 11 cm. Câți centimetri are perimetrul ΔPAB?",
+     "answers": [
+      "29"
+     ],
+     "check": "9 + 9 + 11",
+     "why": "PB = PA = 9 cm, deci P = 9 + 9 + 11 = 29 cm.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Câte mediatoare este suficient să construiești ca să găsești punctul lor de concurență într-un triunghi?",
+     "options": [
+      "două",
+      "una",
+      "obligatoriu toate trei"
+     ],
+     "answer": 0,
+     "why": "A treia trece sigur prin punctul de intersecție a primelor două.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Punctul de concurență a mediatoarelor este, în orice triunghi, egal depărtat de…",
+     "options": [
+      "cele trei vârfuri",
+      "cele trei laturi",
+      "mijloacele celor trei laturi"
+     ],
+     "answer": 0,
+     "why": "OA = OB = OC, adică raza cercului circumscris.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "O este punctul de intersecție a mediatoarelor ΔABC, iar ΔBOC este echilateral cu perimetrul de 36 cm. Câți centimetri are segmentul AO?",
+     "answers": [
+      "12"
+     ],
+     "check": "36 / 3",
+     "why": "OB = 36 : 3 = 12 cm și AO = OB.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Laturile unui triunghi sunt tangente la cercul circumscris triunghiului.",
+     "answer": false,
+     "why": "Laturile sunt coarde ale cercului circumscris. Ele sunt tangente la cercul înscris.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "match",
+     "q": "Asociază tipul triunghiului cu poziția centrului cercului circumscris.",
+     "pairs": [
+      [
+       "ascuțitunghic",
+       "în interior"
+      ],
+      [
+       "dreptunghic",
+       "mijlocul ipotenuzei"
+      ],
+      [
+       "obtuzunghic",
+       "în exterior"
+      ]
+     ],
+     "why": "Poziția lui O depinde de cel mai mare unghi.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Un triunghi dreptunghic are ipotenuza de 14 cm. Câți centimetri are raza cercului circumscris?",
+     "answers": [
+      "7"
+     ],
+     "check": "14 / 2",
+     "why": "Centrul este mijlocul ipotenuzei, deci R = 14 : 2 = 7 cm.",
+     "n": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6-l6",
+   "number": 6,
+   "title": "Înălțimile unui triunghi",
+   "section": "6.2 Linii importante în triunghi",
+   "pages": "p. 188-190",
+   "theory": [
+    {
+     "term": "Înălțimea unui triunghi",
+     "kind": "definition",
+     "important": true,
+     "text": "**Înălțimea** din vârful A este segmentul AD, unde D este piciorul perpendicularei din A pe dreapta BC: AD ⊥ BC. Cuvântul „înălțime” înseamnă și lungimea acestui segment, adică distanța de la A la dreapta BC. Piciorul D poate cădea și pe prelungirea laturii (la triunghiul obtuzunghic)."
+    },
+    {
+     "term": "Ortocentrul",
+     "kind": "theorem",
+     "important": true,
+     "figure": "inaltimi",
+     "text": "**Dreptele** care conțin cele trei înălțimi sunt concurente. Punctul lor comun se numește **ortocentru** și se notează de obicei cu **H**."
+    },
+    {
+     "term": "Unde se află ortocentrul",
+     "kind": "classification",
+     "important": true,
+     "text": "În triunghiul **ascuțitunghic**, H este în **interior**. În triunghiul **dreptunghic**, H este chiar **vârful unghiului drept** (catetele sunt și ele înălțimi). În triunghiul **obtuzunghic**, H este în **exterior**."
+    },
+    {
+     "term": "Calcule cu unghiuri și înălțimi",
+     "kind": "method",
+     "text": "O înălțime formează unghiuri de 90°, deci apar triunghiuri dreptunghice. În ele, unghiurile ascuțite sunt complementare.",
+     "worked": [
+      {
+       "q": "În ΔABC, ∢B = 50° și ∢C = 70°. AD este înălțime, iar AE bisectoare, cu D și E pe BC. Aflați ∢DAE.",
+       "steps": [
+        "În ΔABD, dreptunghic în D: ∢BAD = 90° − 50° = 40°",
+        "∢BAC = 180° − 50° − 70° = 60°, deci ∢BAE = 30°",
+        "∢DAE = ∢BAD − ∢BAE = 40° − 30° = 10°"
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce este înălțimea din A în ΔABC?",
+     "back": "Segmentul AD, cu AD ⊥ BC și D pe dreapta BC (sau lungimea lui).",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Cum se numește punctul de concurență a dreptelor care conțin înălțimile?",
+     "back": "Ortocentru, notat H.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Unde este ortocentrul unui triunghi dreptunghic?",
+     "back": "În vârful unghiului drept.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Unde este ortocentrul unui triunghi obtuzunghic?",
+     "back": "În exteriorul triunghiului.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "AD este înălțime în ΔABC. Ce legătură este între ∢BAD și ∢B, dacă D este pe latura BC?",
+     "back": "Sunt complementare: ∢BAD = 90° − ∢B.",
+     "n": [
+      3
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "În ΔABC, D este un punct pe dreapta BC. Când este AD înălțime a triunghiului?",
+     "options": [
+      "când AD ⊥ BC",
+      "când D este mijlocul laturii BC",
+      "când AD împarte ∢BAC în două unghiuri congruente",
+      "când AD ⊥ AB"
+     ],
+     "answer": 0,
+     "why": "Înălțimea este perpendiculară pe dreapta care conține latura opusă.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "În orice triunghi, piciorul fiecărei înălțimi se află pe latura opusă, niciodată pe prelungirea ei.",
+     "answer": false,
+     "why": "În triunghiul obtuzunghic, două înălțimi au piciorul pe prelungirile laturilor.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Scrie într-un cuvânt numele punctului în care se intersectează dreptele ce conțin înălțimile unui triunghi.",
+     "answers": [
+      "ortocentru",
+      "ortocentrul"
+     ],
+     "why": "Acest punct se numește ortocentru și se notează cu H.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "match",
+     "q": "Asociază tipul triunghiului cu poziția ortocentrului.",
+     "pairs": [
+      [
+       "ascuțitunghic",
+       "în interior"
+      ],
+      [
+       "dreptunghic",
+       "vârful unghiului drept"
+      ],
+      [
+       "obtuzunghic",
+       "în exterior"
+      ]
+     ],
+     "why": "Poziția lui H depinde de felul unghiurilor.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "În triunghiul ABC, dreptunghic în A, ortocentrul este mijlocul ipotenuzei.",
+     "answer": false,
+     "why": "Ortocentrul este vârful A. Mijlocul ipotenuzei este centrul cercului circumscris.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "AD este înălțime în ΔABC, cu D pe latura BC, și ∢B = 58°. Câte grade are ∢BAD?",
+     "answers": [
+      "32"
+     ],
+     "check": "90 - 58",
+     "why": "ΔABD este dreptunghic în D: 90° − 58° = 32°.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "În ΔABC, ∢B = 40° și ∢C = 80°. AD este înălțime, AE este bisectoare, iar D și E sunt pe BC. Câte grade are ∢DAE?",
+     "answers": [
+      "20"
+     ],
+     "check": "(90 - 40) - (180 - 40 - 80)/2",
+     "why": "∢BAD = 50°, iar ∢BAE = 60° : 2 = 30°. Diferența este 20°.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "ΔABC este ascuțitunghic, ∢A = 62°, iar BM este înălțime, cu M pe AC. Cât este ∢ABM?",
+     "options": [
+      "28°",
+      "62°",
+      "31°",
+      "118°"
+     ],
+     "answer": 0,
+     "check": "90 - 62",
+     "why": "ΔABM este dreptunghic în M: ∢ABM = 90° − 62° = 28°.",
+     "n": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6-l7",
+   "number": 7,
+   "title": "Medianele unui triunghi",
+   "section": "6.2 Linii importante în triunghi",
+   "pages": "p. 191-192",
+   "theory": [
+    {
+     "term": "Mediana",
+     "kind": "definition",
+     "important": true,
+     "text": "**Mediana** este segmentul care unește un vârf al triunghiului cu **mijlocul laturii opuse**. Dacă AM este mediană, atunci BM = MC = {{BC//2}}.",
+     "worked": [
+      {
+       "q": "AM este mediană în ΔABC, BM = 3x cm și MC = (x + 8) cm. Aflați x și BC.",
+       "steps": [
+        "M este mijlocul lui BC, deci 3x = x + 8",
+        "2x = 8, deci x = 4",
+        "BM = 12 cm și BC = 24 cm"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Centrul de greutate",
+     "kind": "theorem",
+     "important": true,
+     "figure": "mediane",
+     "text": "Cele trei mediane ale oricărui triunghi sunt **concurente** într-un punct numit **centru de greutate**, notat de obicei cu **G**. El este mereu în interiorul triunghiului. O placă triunghiulară omogenă poate sta în echilibru dacă o sprijini în G."
+    },
+    {
+     "term": "Regula celor două treimi",
+     "kind": "property",
+     "important": true,
+     "text": "Punctul G se află pe fiecare mediană la **două treimi de vârf** și **o treime de latură**. Dacă AM este mediană: AG = {{2//3}} · AM, GM = {{1//3}} · AM și AG = 2 · GM. Deocamdată o poți verifica prin măsurători; demonstrația vine în clasele următoare.",
+     "worked": [
+      {
+       "q": "AM = 18 cm este mediană, iar G este centrul de greutate. Aflați AG și GM.",
+       "steps": [
+        "AG = {{2//3}} · 18 = 12 cm",
+        "GM = 18 − 12 = 6 cm"
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce este mediana unui triunghi?",
+     "back": "Segmentul care unește un vârf cu mijlocul laturii opuse.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Cum se numește punctul de concurență a medianelor?",
+     "back": "Centru de greutate, notat G.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "La ce fracție din mediană, pornind de la vârf, se află G?",
+     "back": "La {{2//3}} din mediană.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "AM este mediană. Ce relație este între AG și GM?",
+     "back": "AG = 2 · GM",
+     "n": [
+      2
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Mediana din A a ΔABC unește vârful A cu…",
+     "options": [
+      "mijlocul laturii BC",
+      "piciorul perpendicularei din A pe BC",
+      "punctul în care bisectoarea unghiului A taie BC",
+      "mijlocul laturii AB"
+     ],
+     "answer": 0,
+     "why": "Mediana ajunge în mijlocul laturii opuse.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "AM este mediană în ΔABC și BC = 17 cm. Câți centimetri are BM?",
+     "answers": [
+      "8,5"
+     ],
+     "check": "17 / 2",
+     "why": "M este mijlocul lui BC: 17 : 2 = 8,5 cm.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "AM este mediană în ΔABC, BM = 2x cm și MC = (x + 5) cm. Aflați x.",
+     "answers": [
+      "5"
+     ],
+     "check": "5 / (2 - 1)",
+     "why": "2x = x + 5, deci x = 5.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Cum se numește punctul de concurență a medianelor?",
+     "options": [
+      "centru de greutate",
+      "ortocentru",
+      "centrul cercului înscris",
+      "centrul cercului circumscris"
+     ],
+     "answer": 0,
+     "why": "El se notează cu G.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Într-un triunghi obtuzunghic, centrul de greutate se află în exteriorul triunghiului.",
+     "answer": false,
+     "why": "Medianele sunt în interiorul triunghiului, deci G este mereu în interior.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "AM este mediană, AM = 27 cm, iar G este centrul de greutate al ΔABC. Câți centimetri are AG?",
+     "answers": [
+      "18"
+     ],
+     "check": "27 * 2 / 3",
+     "why": "AG = {{2//3}} · 27 = 18 cm.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "BN este mediană în ΔABC, G este centrul de greutate și GN = 5 cm. Câți centimetri are BN?",
+     "answers": [
+      "15"
+     ],
+     "check": "5 * 3",
+     "why": "GN este o treime din BN, deci BN = 3 · 5 = 15 cm.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "CP este mediană, G este centrul de greutate și CG = 14 cm. Cât este GP?",
+     "options": [
+      "7 cm",
+      "28 cm",
+      "14 cm",
+      "21 cm"
+     ],
+     "answer": 0,
+     "check": "14 / 2",
+     "why": "CG = 2 · GP, deci GP = 7 cm.",
+     "n": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6-l8",
+   "number": 8,
+   "title": "Congruența triunghiurilor oarecare",
+   "section": "6.3 Congruența triunghiurilor",
+   "pages": "p. 193-195",
+   "theory": [
+    {
+     "term": "Triunghiuri congruente",
+     "kind": "definition",
+     "important": true,
+     "figure": "congruenta",
+     "text": "Două triunghiuri sunt **congruente** dacă pot fi suprapuse astfel încât să coincidă. Atunci au toate cele **șase elemente** corespunzătoare congruente: trei laturi și trei unghiuri. Și invers: dacă toate cele șase perechi sunt congruente, triunghiurile sunt congruente. Reamintește-ți: segmentele congruente au aceeași lungime, iar unghiurile congruente au aceeași măsură."
+    },
+    {
+     "term": "Ordinea literelor contează",
+     "kind": "rule",
+     "important": true,
+     "text": "În ΔABC ≡ ΔMNP, vârfurile se corespund **pe poziții**: A cu M, B cu N, C cu P. De aici: AB ≡ MN, BC ≡ NP, AC ≡ MP. Poți schimba ordinea literelor numai **în același fel** în ambii membri.",
+     "examples": [
+      "ΔABC ≡ ΔMNP este același lucru cu ΔACB ≡ ΔMPN."
+     ]
+    },
+    {
+     "term": "Ce aflăm dintr-o congruență",
+     "kind": "method",
+     "text": "Scrii perechile de elemente corespunzătoare, apoi folosești valorile cunoscute dintr-un triunghi pentru celălalt.",
+     "worked": [
+      {
+       "q": "ΔABC ≡ ΔMNP, AB = 7 cm, MP = 5 cm și BC = 9 cm. Aflați perimetrul ΔMNP.",
+       "steps": [
+        "MN = AB = 7 cm",
+        "NP = BC = 9 cm",
+        "P = 7 + 9 + 5 = 21 cm"
+       ]
+      },
+      {
+       "q": "ΔABC ≡ ΔMNP, ∢A = 80° și ∢N ≡ ∢P. Aflați ∢B.",
+       "steps": [
+        "∢M = ∢A = 80°",
+        "∢N = ∢P = (180° − 80°) : 2 = 50°",
+        "∢B = ∢N = 50°"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Atenție la afirmațiile inverse",
+     "kind": "tip",
+     "text": "Triunghiurile congruente au **același perimetru**. Invers nu este adevărat: perimetre egale nu garantează congruența. La fel, trei unghiuri respectiv congruente nu garantează congruența, pentru că triunghiurile pot avea mărimi diferite."
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Când sunt două triunghiuri congruente?",
+     "back": "Când au toate laturile și unghiurile corespunzătoare respectiv congruente (coincid prin suprapunere).",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Din ΔABC ≡ ΔMNP, cu ce latură este congruentă BC?",
+     "back": "BC ≡ NP",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Din ΔABC ≡ ΔMNP, cu ce unghi este congruent ∢C?",
+     "back": "∢C ≡ ∢P",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Ce poți spune despre perimetrele a două triunghiuri congruente?",
+     "back": "Sunt egale.",
+     "n": [
+      2,
+      3
+     ]
+    },
+    {
+     "front": "Două triunghiuri au perimetre egale. Sunt neapărat congruente?",
+     "back": "Nu.",
+     "n": [
+      3
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Conform definiției, două triunghiuri sunt congruente dacă…",
+     "options": [
+      "au toate laturile și toate unghiurile corespunzătoare respectiv congruente",
+      "au același perimetru",
+      "au unghiurile respectiv congruente",
+      "au câte o latură congruentă"
+     ],
+     "answer": 0,
+     "why": "Celelalte condiții nu garantează că triunghiurile se suprapun.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Din ΔABC ≡ ΔDEF, câte perechi de elemente corespunzătoare congruente (laturi și unghiuri) obținem în total?",
+     "answers": [
+      "6"
+     ],
+     "check": "3 + 3",
+     "why": "Trei perechi de laturi și trei perechi de unghiuri.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "match",
+     "q": "Știm că ΔABC ≡ ΔRST. Asociază elementele corespunzătoare.",
+     "pairs": [
+      [
+       "AB",
+       "RS"
+      ],
+      [
+       "BC",
+       "ST"
+      ],
+      [
+       "AC",
+       "RT"
+      ],
+      [
+       "∢B",
+       "∢S"
+      ]
+     ],
+     "why": "A corespunde lui R, B lui S, iar C lui T.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care scriere spune același lucru ca ΔABC ≡ ΔMNP?",
+     "options": [
+      "ΔCAB ≡ ΔPMN",
+      "ΔCAB ≡ ΔMNP",
+      "ΔACB ≡ ΔMNP",
+      "ΔBAC ≡ ΔPMN"
+     ],
+     "answer": 0,
+     "why": "Se păstrează perechile C cu P, A cu M și B cu N.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Pentru un triunghi ABC avem ΔABC ≡ ΔACB. Ce rezultă sigur?",
+     "options": [
+      "AB ≡ AC",
+      "AB ≡ BC",
+      "AC ≡ BC",
+      "∢A = 90°"
+     ],
+     "answer": 0,
+     "why": "Corespondența este A cu A, B cu C, C cu B, deci AB ≡ AC: triunghiul este isoscel.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "ΔABC ≡ ΔDEF, AB = 6 cm, EF = 11 cm și AC = 8 cm. Câți centimetri are perimetrul ΔDEF?",
+     "answers": [
+      "25"
+     ],
+     "check": "6 + 11 + 8",
+     "why": "DE = AB = 6 cm și DF = AC = 8 cm, deci P = 6 + 11 + 8 = 25 cm.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "ΔABC ≡ ΔMNP, ∢A = 65° și ∢P = 45°. Cât este ∢B?",
+     "options": [
+      "70°",
+      "65°",
+      "45°",
+      "110°"
+     ],
+     "answer": 0,
+     "check": "180 - 65 - 45",
+     "why": "∢C = ∢P = 45°, deci ∢B = 180° − 65° − 45° = 70°.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Dacă două triunghiuri au același perimetru, atunci sunt sigur congruente.",
+     "answer": false,
+     "why": "De exemplu, laturile 3, 4, 5 și 4, 4, 4 dau ambele perimetrul 12, dar triunghiurile nu sunt congruente.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Două triunghiuri congruente au întotdeauna același perimetru.",
+     "answer": true,
+     "why": "Au laturile respectiv congruente, deci și suma lor este aceeași.",
+     "n": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6-l9",
+   "number": 9,
+   "title": "Criterii de congruență a triunghiurilor",
+   "section": "6.3 Congruența triunghiurilor",
+   "pages": "p. 196-199",
+   "theory": [
+    {
+     "term": "Criteriul LLL",
+     "kind": "theorem",
+     "important": true,
+     "figure": "congruenta",
+     "text": "Nu trebuie să verifici toate cele șase elemente: ajung trei bine alese. **LLL**: dacă două triunghiuri au **cele trei laturi** respectiv congruente, atunci sunt congruente."
+    },
+    {
+     "term": "Criteriul LUL",
+     "kind": "theorem",
+     "important": true,
+     "text": "Dacă două triunghiuri au **două laturi și unghiul format de ele** respectiv congruente, atunci sunt congruente. Unghiul trebuie să fie chiar cel dintre cele două laturi.",
+     "examples": [
+      "AB ≡ MN, AC ≡ MP și ∢A ≡ ∢M ⇒ ΔABC ≡ ΔMNP"
+     ]
+    },
+    {
+     "term": "Criteriul ULU",
+     "kind": "theorem",
+     "important": true,
+     "text": "Dacă două triunghiuri au **o latură și cele două unghiuri alăturate ei** respectiv congruente, atunci sunt congruente.",
+     "examples": [
+      "∢A ≡ ∢M, AB ≡ MN și ∢B ≡ ∢N ⇒ ΔABC ≡ ΔMNP"
+     ]
+    },
+    {
+     "term": "Congruențe ascunse în desen",
+     "kind": "tip",
+     "text": "Caută elemente pe care enunțul nu le spune direct: o **latură comună** (este congruentă cu ea însăși) sau un **unghi comun**, precum și **unghiurile opuse la vârf**, care sunt congruente.",
+     "worked": [
+      {
+       "q": "Segmentele AB și CD au același mijloc M, iar C nu este pe dreapta AB. Arătați că ΔMAC ≡ ΔMBD.",
+       "steps": [
+        "MA ≡ MB, deoarece M este mijlocul lui AB",
+        "∢AMC ≡ ∢BMD (opuse la vârf)",
+        "MC ≡ MD, deoarece M este mijlocul lui CD",
+        "Din criteriul LUL: ΔMAC ≡ ΔMBD"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Ce nu este criteriu",
+     "kind": "tip",
+     "text": "Trei unghiuri respectiv congruente **nu** sunt de ajuns. Două laturi și un unghi care **nu** este cel dintre ele nu formează, în general, un criteriu."
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce spune criteriul LLL?",
+     "back": "Trei laturi respectiv congruente ⇒ triunghiuri congruente.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Care unghi trebuie să fie congruent în criteriul LUL?",
+     "back": "Unghiul format de cele două laturi.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Ce unghiuri se folosesc în criteriul ULU?",
+     "back": "Cele două unghiuri alăturate laturii.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Numește două feluri de elemente congruente pe care le poți găsi singur în desen.",
+     "back": "Latura comună și unghiurile opuse la vârf (sau un unghi comun).",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "UUU (trei unghiuri congruente) este criteriu de congruență?",
+     "back": "Nu.",
+     "n": [
+      4
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "match",
+     "q": "Asociază datele cunoscute în două triunghiuri cu criteriul potrivit.",
+     "pairs": [
+      [
+       "trei laturi",
+       "LLL"
+      ],
+      [
+       "2 laturi, unghiul dintre ele",
+       "LUL"
+      ],
+      [
+       "o latură, unghiurile alăturate",
+       "ULU"
+      ]
+     ],
+     "why": "Numele criteriului arată ce elemente se compară: L = latură, U = unghi.",
+     "n": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "În ΔABC și ΔDEF avem AB ≡ DE, BC ≡ EF și AC ≡ DF. După ce criteriu sunt congruente?",
+     "options": [
+      "LLL",
+      "LUL",
+      "ULU"
+     ],
+     "answer": 0,
+     "why": "Sunt date toate cele trei perechi de laturi.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "În ΔABC și ΔDEF știm că AB ≡ DE și ∢A ≡ ∢D. Ce mai trebuie să știm ca să aplicăm LUL?",
+     "options": [
+      "AC ≡ DF",
+      "BC ≡ EF",
+      "∢B ≡ ∢E",
+      "∢C ≡ ∢F"
+     ],
+     "answer": 0,
+     "why": "Unghiul A trebuie să fie format de AB și AC.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "În ΔABC și ΔDEF știm că AB ≡ DE și ∢A ≡ ∢D. Ce mai trebuie să știm ca să aplicăm direct ULU?",
+     "options": [
+      "∢B ≡ ∢E",
+      "AC ≡ DF",
+      "BC ≡ EF",
+      "AB ≡ EF"
+     ],
+     "answer": 0,
+     "why": "Unghiurile alăturate laturii AB sunt ∢A și ∢B.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "classify",
+     "q": "Se compară ΔABC cu ΔMNP. Ce criteriu folosești pentru fiecare set de date?",
+     "categories": [
+      "LLL",
+      "LUL",
+      "ULU"
+     ],
+     "items": [
+      {
+       "t": "AB≡MN, AC≡MP, ∢A≡∢M",
+       "c": 1
+      },
+      {
+       "t": "BC≡NP, ∢B≡∢N, ∢C≡∢P",
+       "c": 2
+      },
+      {
+       "t": "AB≡MN, BC≡NP, ∢B≡∢N",
+       "c": 1
+      },
+      {
+       "t": "AB≡MN, BC≡NP, AC≡MP",
+       "c": 0
+      },
+      {
+       "t": "AC≡MP, ∢A≡∢M, ∢C≡∢P",
+       "c": 2
+      }
+     ],
+     "why": "Numără laturile și unghiurile date și verifică poziția lor.",
+     "n": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Segmentele AB și CD au același mijloc M, iar C nu este pe dreapta AB. Ce justificare arată că ΔMAC ≡ ΔMBD?",
+     "options": [
+      "LUL: MA ≡ MB, ∢AMC ≡ ∢BMD (opuse la vârf), MC ≡ MD",
+      "LLL: MA ≡ MB, MC ≡ MD, AC ≡ BD (dat în enunț)",
+      "ULU: ∢A ≡ ∢B (dat în enunț), MA ≡ MB, ∢AMC ≡ ∢BMD",
+      "LUL: MA ≡ MB, ∢AMC ≡ ∢AMD, MC ≡ MD"
+     ],
+     "answer": 0,
+     "why": "Enunțul nu spune nimic direct despre AC și BD sau despre ∢A și ∢B, dar unghiurile opuse la vârf sunt congruente.",
+     "n": [
+      3,
+      1
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Punctele B și C sunt de o parte și de alta a dreptei AD, AB ≡ AC și DB ≡ DC. Atunci ΔABD ≡ ΔACD.",
+     "answer": true,
+     "why": "AD este latură comună, deci se aplică LLL.",
+     "n": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Dacă două triunghiuri au unghiurile respectiv congruente, atunci sunt sigur congruente.",
+     "answer": false,
+     "why": "Pot avea aceeași formă, dar mărimi diferite.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care set de date NU garantează că ΔABC ≡ ΔMNP?",
+     "options": [
+      "∢A ≡ ∢M, ∢B ≡ ∢N, ∢C ≡ ∢P",
+      "AB ≡ MN, BC ≡ NP, AC ≡ MP",
+      "AB ≡ MN, ∢B ≡ ∢N, BC ≡ NP",
+      "∢B ≡ ∢N, BC ≡ NP, ∢C ≡ ∢P"
+     ],
+     "answer": 0,
+     "why": "Primul set conține doar unghiuri. Celelalte sunt LLL, LUL și ULU.",
+     "n": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6-l10",
+   "number": 10,
+   "title": "Criteriile de congruență pentru triunghiuri dreptunghice",
+   "section": "6.3 Congruența triunghiurilor",
+   "pages": "p. 200-203",
+   "theory": [
+    {
+     "term": "Cazul CC (catetă – catetă)",
+     "kind": "theorem",
+     "important": true,
+     "text": "Triunghiurile dreptunghice au deja o pereche de unghiuri congruente: unghiurile drepte. Dacă **catetele** sunt respectiv congruente, triunghiurile sunt congruente. Cazul provine din **LUL**.",
+     "examples": [
+      "∢A = ∢M = 90°, AB ≡ MN, AC ≡ MP ⇒ ΔABC ≡ ΔMNP"
+     ]
+    },
+    {
+     "term": "Cazul CU (catetă – unghi ascuțit)",
+     "kind": "theorem",
+     "important": true,
+     "text": "Dacă au câte o **catetă** și câte un **unghi ascuțit** respectiv congruente, triunghiurile sunt congruente. Unghiul trebuie să aibă aceeași poziție față de catetă în ambele triunghiuri: alăturat în amândouă sau opus în amândouă. Cazul se bazează pe ULU și pe faptul că unghiurile ascuțite sunt complementare.",
+     "worked": [
+      {
+       "q": "În triunghiurile dreptunghice ABC și MNP (∢A = ∢M = 90°), ∢B = ∢N = 35°. Cât sunt ∢C și ∢P?",
+       "steps": [
+        "Unghiurile ascuțite sunt complementare",
+        "∢C = 90° − 35° = 55°",
+        "∢P = 90° − 35° = 55°, deci ∢C ≡ ∢P"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Cazul IU (ipotenuză – unghi ascuțit)",
+     "kind": "theorem",
+     "important": true,
+     "text": "Dacă au **ipotenuzele** congruente și câte un **unghi ascuțit** congruent, triunghiurile sunt congruente.",
+     "examples": [
+      "∢A = ∢M = 90°, BC ≡ NP, ∢B ≡ ∢N ⇒ ΔABC ≡ ΔMNP"
+     ]
+    },
+    {
+     "term": "Cazul IC (ipotenuză – catetă)",
+     "kind": "theorem",
+     "important": true,
+     "text": "Dacă au **ipotenuzele** congruente și câte o **catetă** congruentă, triunghiurile sunt congruente. Ideea: poți construi un singur fel de triunghi dreptunghic cu o catetă de 4 cm și ipotenuza de 5 cm (unghi drept în A, AB = 4 cm, apoi cercul cu centrul B și raza 5 cm taie cealaltă latură a unghiului în C).",
+     "examples": [
+      "∢A = ∢M = 90°, BC ≡ NP, AB ≡ MN ⇒ ΔABC ≡ ΔMNP"
+     ]
+    },
+    {
+     "term": "Când poți folosi aceste cazuri",
+     "kind": "tip",
+     "text": "CC, CU, IU și IC se aplică **numai triunghiurilor dreptunghice**. Întâi spui că ambele triunghiuri au un unghi de 90°, apoi alegi cazul după datele pe care le ai: ce laturi sunt catete și care este ipotenuza."
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Din ce criteriu general provine cazul CC?",
+     "back": "Din LUL.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce înseamnă CU?",
+     "back": "Catetă – unghi ascuțit.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Ce înseamnă IU?",
+     "back": "Ipotenuză – unghi ascuțit.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Ce înseamnă IC?",
+     "back": "Ipotenuză – catetă.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Pentru ce triunghiuri sunt valabile CC, CU, IU și IC?",
+     "back": "Doar pentru triunghiuri dreptunghice.",
+     "n": [
+      4
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "match",
+     "q": "ΔDEF și ΔPQR sunt dreptunghice în D și, respectiv, în P. Asociază datele cu cazul de congruență.",
+     "pairs": [
+      [
+       "DE≡PQ, DF≡PR",
+       "CC"
+      ],
+      [
+       "DF≡PR, ∢E≡∢Q",
+       "CU"
+      ],
+      [
+       "EF≡QR, ∢E≡∢Q",
+       "IU"
+      ],
+      [
+       "EF≡QR, DE≡PQ",
+       "IC"
+      ]
+     ],
+     "why": "EF și QR sunt ipotenuzele, iar celelalte laturi sunt catete.",
+     "n": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Cazul de congruență CC este forma pe care o ia, la triunghiurile dreptunghice, criteriul…",
+     "options": [
+      "LUL",
+      "ULU",
+      "LLL"
+     ],
+     "answer": 0,
+     "why": "Unghiul drept este cuprins între cele două catete.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "ΔABC și ΔMNP au ∢A = ∢M = 90°, AB ≡ MN și ∢B ≡ ∢N. Ce caz de congruență se aplică?",
+     "options": [
+      "CU",
+      "CC",
+      "IU",
+      "IC"
+     ],
+     "answer": 0,
+     "why": "AB este catetă, iar ∢B este unghi ascuțit.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "ΔMNP este dreptunghic în M și ∢N = 35°. Câte grade are ∢P?",
+     "answers": [
+      "55"
+     ],
+     "check": "90 - 35",
+     "why": "Unghiurile ascuțite sunt complementare.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "ΔABC și ΔMNP sunt dreptunghice în A și M și au BC ≡ NP. Ce mai trebuie ca să aplici cazul IU?",
+     "options": [
+      "∢B ≡ ∢N",
+      "AB ≡ MN",
+      "AC ≡ MP",
+      "∢A ≡ ∢M"
+     ],
+     "answer": 0,
+     "why": "IU cere un unghi ascuțit. ∢A și ∢M sunt unghiurile drepte.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Două triunghiuri dreptunghice au ipotenuzele congruente și câte o catetă congruentă. Ce caz folosești?",
+     "options": [
+      "IC",
+      "IU",
+      "CC",
+      "CU"
+     ],
+     "answer": 0,
+     "why": "I = ipotenuză, C = catetă.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "ΔABC și ΔMNP sunt dreptunghice în A și M, AB = MN = 9 cm, BC = NP = 15 cm și AC = 12 cm. Câți centimetri are perimetrul ΔMNP?",
+     "answers": [
+      "36"
+     ],
+     "check": "9 + 15 + 12",
+     "why": "Din cazul IC, triunghiurile sunt congruente, deci MP = AC = 12 cm.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Două triunghiuri dreptunghice care au ipotenuzele congruente sunt sigur congruente, fără alte informații.",
+     "answer": false,
+     "why": "Mai este necesar un unghi ascuțit (IU) sau o catetă (IC).",
+     "n": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Cazul de congruență IC poate fi aplicat oricăror două triunghiuri, chiar dacă nu sunt dreptunghice.",
+     "answer": false,
+     "why": "Numai triunghiurile dreptunghice au ipotenuză și catete.",
+     "n": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6-l11",
+   "number": 11,
+   "title": "Metoda triunghiurilor congruente",
+   "section": "6.3 Congruența triunghiurilor",
+   "pages": "p. 203-205",
+   "theory": [
+    {
+     "term": "Propoziție, axiomă, teoremă",
+     "kind": "definition",
+     "text": "O **propoziție** matematică este o afirmație adevărată sau falsă. O **axiomă** este acceptată ca adevărată, fără demonstrație. O **teoremă** este o afirmație adevărată pe care o demonstrăm. Multe teoreme au forma „Dacă **ipoteza**, atunci **concluzia**”."
+    },
+    {
+     "term": "Teorema reciprocă",
+     "kind": "definition",
+     "important": true,
+     "text": "Schimbând între ele ipoteza și concluzia (sau o parte din ipoteză) obținem o **reciprocă**. Ea **nu este automat adevărată**: trebuie demonstrată. Când sunt adevărate atât teorema directă, cât și reciproca, le putem uni cu **„dacă și numai dacă”**.",
+     "examples": [
+      "Directă (adevărată): dacă două unghiuri sunt opuse la vârf, atunci sunt congruente.",
+      "Reciprocă (falsă): dacă două unghiuri sunt congruente, atunci sunt opuse la vârf."
+     ]
+    },
+    {
+     "term": "Metoda triunghiurilor congruente",
+     "kind": "method",
+     "important": true,
+     "text": "Ca să arăți că două segmente (sau două unghiuri) sunt congruente: **1.** alegi două triunghiuri care le conțin, câte unul în fiecare; **2.** demonstrezi cu un criteriu că triunghiurile sunt congruente; **3.** deduci că segmentele (unghiurile) corespunzătoare sunt congruente.",
+     "worked": [
+      {
+       "q": "Punctele A și D sunt de o parte și de alta a dreptei BC, AB ≡ DB și AC ≡ DC. Arătați că ∢BAC ≡ ∢BDC.",
+       "steps": [
+        "Alegem ΔABC și ΔDBC",
+        "AB ≡ DB și AC ≡ DC din ipoteză, iar BC este latură comună",
+        "Din criteriul LLL: ΔABC ≡ ΔDBC",
+        "Deci ∢BAC ≡ ∢BDC"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Laturi și unghiuri opuse în triunghiuri congruente",
+     "kind": "property",
+     "text": "În **două triunghiuri congruente**, la laturi corespunzătoare congruente se opun unghiuri congruente și invers. Regula ajută să găsești corect perechile. Nu o folosi pentru triunghiuri despre care nu știi că sunt congruente.",
+     "examples": [
+      "Dacă ΔABC ≡ ΔMNP, laturii AB îi este opus ∢C, iar laturii MN îi este opus ∢P: ∢C ≡ ∢P."
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce este o axiomă?",
+     "back": "O afirmație acceptată ca adevărată, fără demonstrație.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Cum se numesc cele două părți ale unei teoreme de forma „Dacă…, atunci…”?",
+     "back": "Ipoteza și concluzia.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Cum formezi reciproca unei teoreme?",
+     "back": "Schimbi concluzia cu ipoteza (sau cu o parte din ea).",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Care sunt cei trei pași ai metodei triunghiurilor congruente?",
+     "back": "Alegi triunghiurile, demonstrezi că sunt congruente, deduci congruența cerută.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Ce se opune la laturi corespunzătoare congruente în triunghiuri congruente?",
+     "back": "Unghiuri congruente.",
+     "n": [
+      3
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Ce este o axiomă?",
+     "options": [
+      "o afirmație acceptată ca adevărată fără demonstrație",
+      "o afirmație care trebuie demonstrată",
+      "o afirmație falsă",
+      "un exemplu de calcul"
+     ],
+     "answer": 0,
+     "why": "Axiomele sunt punctul de plecare al demonstrațiilor.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "În teorema „Dacă un triunghi este echilateral, atunci fiecare unghi al său are 60°”, care este ipoteza?",
+     "options": [
+      "triunghiul este echilateral",
+      "fiecare unghi are 60°",
+      "suma unghiurilor este 180°",
+      "triunghiul are trei unghiuri"
+     ],
+     "answer": 0,
+     "why": "Ipoteza este partea care urmează după „Dacă”.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care este reciproca afirmației „Dacă un triunghi este echilateral, atunci este isoscel”?",
+     "options": [
+      "Dacă un triunghi este isoscel, atunci este echilateral.",
+      "Dacă un triunghi nu este echilateral, atunci nu este isoscel.",
+      "Dacă un triunghi nu este isoscel, atunci nu este echilateral.",
+      "Orice triunghi echilateral este isoscel."
+     ],
+     "answer": 0,
+     "why": "În reciprocă, ipoteza și concluzia își schimbă locurile. Aici reciproca este falsă.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Reciproca unei teoreme este întotdeauna adevărată.",
+     "answer": false,
+     "why": "Unghiurile opuse la vârf sunt congruente, dar două unghiuri congruente nu sunt neapărat opuse la vârf.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "match",
+     "q": "Asociază fiecare pas al metodei cu ce faci în el.",
+     "pairs": [
+      [
+       "Pasul 1",
+       "alegem triunghiurile"
+      ],
+      [
+       "Pasul 2",
+       "dovedim că sunt congruente"
+      ],
+      [
+       "Pasul 3",
+       "deducem concluzia"
+      ]
+     ],
+     "why": "Aceasta este ordinea metodei triunghiurilor congruente.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Segmentele AB și CD au mijlocul comun M, iar C nu este pe dreapta AB. Ai demonstrat că ΔMAC ≡ ΔMBD. Ce rezultă direct?",
+     "options": [
+      "AC ≡ BD",
+      "AC ≡ AD",
+      "AC ⊥ BD",
+      "MA ≡ MC"
+     ],
+     "answer": 0,
+     "why": "AC și BD sunt laturi corespunzătoare.",
+     "n": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Știm că ΔABC ≡ ΔMNP. Ce unghiuri se opun laturilor corespunzătoare AC și MP?",
+     "options": [
+      "∢B și ∢N",
+      "∢A și ∢M",
+      "∢C și ∢P",
+      "∢B și ∢P"
+     ],
+     "answer": 0,
+     "why": "Laturii AC i se opune ∢B, iar laturii MP i se opune ∢N.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "ΔCDS ≡ ΔEFT, ∢D = 61° și ∢S = 67°. Câte grade are unghiul din ΔEFT opus laturii FT?",
+     "answers": [
+      "52"
+     ],
+     "check": "180 - 61 - 67",
+     "why": "Laturii FT i se opune ∢E, iar ∢E ≡ ∢C = 180° − 61° − 67° = 52°.",
+     "n": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6-l12",
+   "number": 12,
+   "title": "Bisectoarea unui unghi și mediatoarea unui segment",
+   "section": "6.4 Aplicații ale triunghiurilor congruente",
+   "pages": "p. 206-209",
+   "theory": [
+    {
+     "term": "Punctele de pe bisectoarea unui unghi",
+     "kind": "theorem",
+     "important": true,
+     "text": "Un punct **din interiorul** unui unghi este pe bisectoare **dacă și numai dacă** este **egal depărtat de laturile** unghiului. Așadar, bisectoarea este mulțimea punctelor din interiorul unghiului aflate la distanțe egale de laturi. Demonstrație: cu perpendicularele MP și MQ pe laturi apar două triunghiuri dreptunghice cu ipotenuza comună OM. Pentru teorema directă folosim **IU**, iar pentru reciprocă **IC**.",
+     "worked": [
+      {
+       "q": "M este pe bisectoarea unui unghi. Distanțele lui la laturi sunt (2x + 1) cm și (x + 4) cm. Aflați distanțele.",
+       "steps": [
+        "Distanțele sunt egale: 2x + 1 = x + 4",
+        "x = 3",
+        "Fiecare distanță este 2 · 3 + 1 = 7 cm"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Punctele de pe mediatoarea unui segment",
+     "kind": "theorem",
+     "important": true,
+     "figure": "mediatoare",
+     "text": "Un punct P din plan este pe mediatoarea segmentului AB **dacă și numai dacă** PA ≡ PB. Deci mediatoarea este mulțimea punctelor egal depărtate de capetele segmentului. Pentru P în afara dreptei AB, notăm cu M mijlocul lui AB și comparăm triunghiurile PMA și PMB. Teorema directă se demonstrează cu **CC**, iar reciproca cu **LLL**."
+    },
+    {
+     "term": "De ce bisectoarele sunt concurente",
+     "kind": "method",
+     "text": "Fie I intersecția bisectoarelor unghiurilor A și B. Din bisectoarea lui A, I este egal depărtat de AB și AC. Din bisectoarea lui B, I este egal depărtat de AB și BC. Deci I este egal depărtat de AC și BC. Fiind în interiorul unghiului C, I este și pe bisectoarea lui."
+    },
+    {
+     "term": "De ce mediatoarele sunt concurente",
+     "kind": "method",
+     "text": "Fie O intersecția mediatoarelor laturilor AB și BC. Atunci OA = OB și OB = OC. Rezultă OA = OC, deci O este și pe mediatoarea laturii AC. De aceea OA = OB = OC.",
+     "examples": [
+      "Dacă OB = 5 cm, atunci OA = OC = 5 cm."
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Când este un punct din interiorul unui unghi pe bisectoare?",
+     "back": "Când este egal depărtat de laturile unghiului.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Când este un punct M pe mediatoarea segmentului AB?",
+     "back": "Când MA ≡ MB.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Ce proprietate folosim ca să arătăm că bisectoarele unui triunghi sunt concurente?",
+     "back": "Egala depărtare a punctelor de pe bisectoare față de laturi, în ambele sensuri.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "O este pe mediatoarele laturilor AB și BC. De ce este și pe mediatoarea lui AC?",
+     "back": "Din OA = OB și OB = OC rezultă OA = OC.",
+     "n": [
+      3
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "fill",
+     "q": "M este pe bisectoarea unghiului xOy. Distanța de la M la Ox este (3x − 2) cm, iar la Oy este (x + 6) cm. Câți centimetri are fiecare distanță?",
+     "answers": [
+      "10"
+     ],
+     "check": "3 * ((6 + 2) / (3 - 1)) - 2",
+     "why": "3x − 2 = x + 6, deci x = 4, iar distanța este 10 cm.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "M este pe bisectoarea unghiului xOy, MP ⊥ Ox și MQ ⊥ Oy, cu P pe Ox și Q pe Oy. Ce caz arată că ΔMPO ≡ ΔMQO?",
+     "options": [
+      "IU",
+      "IC",
+      "CC"
+     ],
+     "answer": 0,
+     "why": "OM este ipotenuză comună, iar ∢MOP ≡ ∢MOQ, fiindcă OM este bisectoare.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "M este în interiorul unghiului xOy, MP ⊥ Ox, MQ ⊥ Oy, cu P pe Ox, Q pe Oy și MP ≡ MQ. Ce caz arată că ΔMPO ≡ ΔMQO?",
+     "options": [
+      "IC",
+      "IU",
+      "CU"
+     ],
+     "answer": 0,
+     "why": "Știm ipotenuza comună OM și catetele MP ≡ MQ.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "M este pe mediatoarea segmentului AB, MA = (2x + 3) cm și MB = (x + 8) cm. Câți centimetri are MA?",
+     "answers": [
+      "13"
+     ],
+     "check": "2 * (8 - 3) + 3",
+     "why": "2x + 3 = x + 8, deci x = 5 și MA = 13 cm.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Dacă PA ≡ PB, atunci punctul P se află pe mediatoarea segmentului AB.",
+     "answer": true,
+     "why": "Aceasta este reciproca din teorema mediatoarei.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "classify",
+     "q": "Pe ce linie se află punctul cu proprietatea dată?",
+     "categories": [
+      "bisectoare",
+      "mediatoare"
+     ],
+     "items": [
+      {
+       "t": "egal depărtat de capetele lui AB",
+       "c": 1
+      },
+      {
+       "t": "în ∢xOy, egal depărtat de laturi",
+       "c": 0
+      },
+      {
+       "t": "RM = RN, pentru segmentul MN",
+       "c": 1
+      },
+      {
+       "t": "în ∢B, la 2 cm de ambele laturi",
+       "c": 0
+      }
+     ],
+     "why": "Bisectoarea se leagă de laturile unui unghi, iar mediatoarea de capetele unui segment.",
+     "n": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "I este intersecția bisectoarelor unghiurilor A și B ale ΔABC. De ce se află I și pe bisectoarea unghiului C?",
+     "options": [
+      "I este în ∢C și egal depărtat de laturile AC și BC",
+      "I este egal depărtat de vârfurile A și B",
+      "I este mijlocul unei laturi",
+      "orice punct din interiorul triunghiului este pe bisectoarea lui C"
+     ],
+     "answer": 0,
+     "why": "Distanțele de la I la AC și BC sunt amândouă egale cu distanța la AB.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "O este intersecția mediatoarelor laturilor AB și BC ale ΔABC, iar OB = 6,5 cm. Câți centimetri are suma OA + OC?",
+     "answers": [
+      "13"
+     ],
+     "check": "6.5 + 6.5",
+     "why": "OA = OB = OC = 6,5 cm.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "O este intersecția mediatoarelor laturilor AB și BC. Din ce egalitate rezultă că O este pe mediatoarea laturii AC?",
+     "options": [
+      "OA = OC",
+      "OA = AC",
+      "AB = BC",
+      "OB = AC"
+     ],
+     "answer": 0,
+     "why": "Un punct egal depărtat de A și de C este pe mediatoarea lui AC.",
+     "n": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6-l13",
+   "number": 13,
+   "title": "Proprietăți ale triunghiului isoscel",
+   "section": "6.4 Aplicații ale triunghiurilor congruente",
+   "pages": "p. 209-211",
+   "theory": [
+    {
+     "term": "Unghiurile de la bază",
+     "kind": "theorem",
+     "important": true,
+     "figure": "isoscel",
+     "text": "Un triunghi este isoscel **dacă și numai dacă** are **două unghiuri congruente**. Dacă AB ≡ AC, atunci unghiurile alăturate bazei BC sunt congruente: ∢B ≡ ∢C. Reciproc, dacă ∢B ≡ ∢C, atunci AB ≡ AC.",
+     "worked": [
+      {
+       "q": "ΔABC are AB ≡ AC și ∢A = 48°. Aflați ∢B și ∢C.",
+       "steps": [
+        "∢B ≡ ∢C",
+        "∢B = (180° − 48°) : 2 = 66°",
+        "∢C = 66°"
+       ]
+      },
+      {
+       "q": "ΔABC are AB ≡ AC și ∢B = 48°. Aflați ∢A.",
+       "steps": [
+        "∢C = ∢B = 48°",
+        "∢A = 180° − 2 · 48° = 84°"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Liniile importante din vârful opus bazei",
+     "kind": "theorem",
+     "important": true,
+     "text": "Într-un triunghi isoscel cu baza BC, **bisectoarea** unghiului A, **mediana** din A, **înălțimea** din A și **mediatoarea** bazei BC se află pe **aceeași dreaptă**. Proprietatea nu este valabilă, în general, pentru liniile care pleacă din B sau din C.",
+     "examples": [
+      "Dacă AB ≡ AC și AD ⊥ BC, cu D pe BC, atunci BD = DC și ∢BAD ≡ ∢CAD."
+     ]
+    },
+    {
+     "term": "Cum arătăm că un triunghi este isoscel",
+     "kind": "method",
+     "text": "Poți arăta că are **două laturi** congruente sau **două unghiuri** congruente. Mai poți folosi liniile importante: dacă **două dintre ele se suprapun** (de exemplu, mediana din A este și înălțime), triunghiul este isoscel, iar baza este latura corespunzătoare, BC."
+    },
+    {
+     "term": "Analizează toate cazurile",
+     "kind": "tip",
+     "text": "Dacă nu se spune care este baza, verifică toate variantele. Pentru laturi, aplică inegalitatea triunghiului. Pentru unghiuri, ține cont că unghiurile de la bază sunt mereu **ascuțite**.",
+     "worked": [
+      {
+       "q": "Un triunghi isoscel are laturi de 4 cm și 9 cm. Aflați perimetrul.",
+       "steps": [
+        "Varianta 4, 4, 9: 4 + 4 = 8 < 9, imposibil",
+        "Varianta 9, 9, 4: 9 + 4 > 9, posibil",
+        "P = 9 + 9 + 4 = 22 cm"
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce unghiuri sunt congruente într-un triunghi isoscel?",
+     "back": "Cele alăturate bazei.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Un triunghi are două unghiuri congruente. Ce fel de triunghi este?",
+     "back": "Isoscel.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce linii din vârful opus bazei se suprapun în triunghiul isoscel?",
+     "back": "Bisectoarea, mediana, înălțimea și mediatoarea bazei (toate pe aceeași dreaptă).",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Mediana din A este și bisectoare. Ce concluzie tragi?",
+     "back": "ΔABC este isoscel cu baza BC.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Poate un unghi de la baza unui triunghi isoscel să fie obtuz?",
+     "back": "Nu. Unghiurile de la bază sunt ascuțite.",
+     "n": [
+      3
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "fill",
+     "q": "Într-un triunghi isoscel, unghiul opus bazei are 52°. Câte grade are un unghi de la bază?",
+     "answers": [
+      "64"
+     ],
+     "check": "(180 - 52) / 2",
+     "why": "(180° − 52°) : 2 = 64°.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Într-un triunghi isoscel, un unghi de la bază are 71°. Câte grade are unghiul opus bazei?",
+     "answers": [
+      "38"
+     ],
+     "check": "180 - 2 * 71",
+     "why": "180° − 2 · 71° = 38°.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "În ΔDEF, ∢D = 70° și ∢F = 40°. Dacă triunghiul este isoscel, care este baza lui?",
+     "options": [
+      "DE",
+      "EF",
+      "DF",
+      "triunghiul nu este isoscel"
+     ],
+     "answer": 0,
+     "why": "∢E = 70° = ∢D, deci baza este latura DE, la care sunt alăturate aceste unghiuri.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "În ΔABC, AB ≡ AC, AD este bisectoarea unghiului A, D este pe BC și BC = 13 cm. Câți centimetri are BD?",
+     "answers": [
+      "6,5"
+     ],
+     "check": "13 / 2",
+     "why": "Bisectoarea din A este și mediană: BD = 13 : 2 = 6,5 cm.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "În ΔABC, AB ≡ AC, AD este înălțime, D este pe BC și ∢B = 57°. Câte grade are ∢CAD?",
+     "answers": [
+      "33"
+     ],
+     "check": "90 - 57",
+     "why": "∢BAD = 90° − 57° = 33°, iar AD este și bisectoare.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "În orice triunghi isoscel cu baza BC, mediana din B este și înălțime.",
+     "answer": false,
+     "why": "Suprapunerea este garantată pentru liniile din A, vârful opus bazei BC.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Punctul D este pe latura BC. Care informație arată sigur că ΔABC este isoscel cu baza BC?",
+     "options": [
+      "mediana din A este și înălțime",
+      "AD este mediană",
+      "∢A ≡ ∢B",
+      "AD este înălțime"
+     ],
+     "answer": 0,
+     "why": "Două linii importante din A se suprapun. O singură linie nu spune nimic, iar ∢A ≡ ∢B ar da baza AB.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Un triunghi isoscel are două laturi de 5 cm și 11 cm. Câți centimetri are perimetrul?",
+     "answers": [
+      "27"
+     ],
+     "check": "11 + 11 + 5",
+     "why": "Varianta 5, 5, 11 nu există (5 + 5 < 11), deci laturile sunt 11, 11, 5.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Un unghi al unui triunghi isoscel are 110°. Cât au celelalte două unghiuri?",
+     "options": [
+      "35° și 35°",
+      "70° și 70°",
+      "55° și 55°",
+      "110° și 40°"
+     ],
+     "answer": 0,
+     "why": "Unghiul obtuz nu poate fi la bază, deci celelalte sunt (180° − 110°) : 2 = 35°.",
+     "n": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6-l14",
+   "number": 14,
+   "title": "Proprietăți ale triunghiului echilateral",
+   "section": "6.4 Aplicații ale triunghiurilor congruente",
+   "pages": "p. 211-214",
+   "theory": [
+    {
+     "term": "Unghiurile de 60°",
+     "kind": "theorem",
+     "important": true,
+     "figure": "echilateral",
+     "text": "Într-un triunghi echilateral toate unghiurile sunt congruente și au **60°**. Reciproc, dacă un triunghi are toate unghiurile congruente, atunci este **echilateral**.",
+     "worked": [
+      {
+       "q": "ΔABC este echilateral. O paralelă la BC taie laturile AB și AC în M și N. Arătați că ΔAMN este echilateral.",
+       "steps": [
+        "MN ∥ BC, deci ∢AMN ≡ ∢ABC (corespondente)",
+        "La fel, ∢ANM ≡ ∢ACB",
+        "∢AMN = ∢ANM = 60° și ∢MAN = 60°",
+        "ΔAMN are toate unghiurile congruente, deci este echilateral"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Isoscel cu un unghi de 60°",
+     "kind": "theorem",
+     "important": true,
+     "text": "Un triunghi **isoscel** care are un unghi de **60°** este **echilateral**, indiferent dacă acel unghi este la bază sau opus bazei.",
+     "examples": [
+      "AB ≡ AC = 4 cm și ∢A = 60° ⇒ BC = 4 cm"
+     ]
+    },
+    {
+     "term": "Liniile importante în triunghiul echilateral",
+     "kind": "property",
+     "important": true,
+     "text": "Din **fiecare vârf**, bisectoarea, mediana, înălțimea și mediatoarea laturii opuse se află pe aceeași dreaptă. De aceea centrul cercului înscris (I), centrul cercului circumscris (O), centrul de greutate (G) și ortocentrul (H) **coincid**."
+    },
+    {
+     "term": "Cum arătăm că un triunghi este echilateral",
+     "kind": "method",
+     "text": "Variante: **trei laturi** congruente; **toate unghiurile** congruente; triunghi **isoscel cu un unghi de 60°**; sau, pentru **două vârfuri**, câte două linii importante care se suprapun. O singură astfel de suprapunere arată doar că triunghiul este isoscel."
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Cât are fiecare unghi al unui triunghi echilateral?",
+     "back": "60°",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce este un triunghi isoscel cu un unghi de 60°?",
+     "back": "Un triunghi echilateral.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Ce se întâmplă cu punctele I, O, G, H într-un triunghi echilateral?",
+     "back": "Coincid.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Din câte vârfuri trebuie să se suprapună linii importante ca să concluzionezi că triunghiul e echilateral?",
+     "back": "Din cel puțin două vârfuri.",
+     "n": [
+      3
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "fill",
+     "q": "Câte grade are un unghi exterior al unui triunghi echilateral?",
+     "answers": [
+      "120"
+     ],
+     "check": "180 - 180/3",
+     "why": "Unghiul triunghiului are 60°, deci cel exterior are 120°.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "classify",
+     "q": "Datele de mai jos arată un triunghi echilateral?",
+     "categories": [
+      "echilateral",
+      "nu este echilateral"
+     ],
+     "items": [
+      {
+       "t": "∢A = ∢B = 60°",
+       "c": 0
+      },
+      {
+       "t": "AB=AC=4 cm, BC=40 mm",
+       "c": 0
+      },
+      {
+       "t": "∢D = ∢E = 2·∢F",
+       "c": 1
+      },
+      {
+       "t": "GH=GI=4 cm, P=13 cm",
+       "c": 1
+      },
+      {
+       "t": "∢L = ∢M și MN = LM",
+       "c": 0
+      }
+     ],
+     "why": "În al treilea caz unghiurile sunt 72°, 72°, 36°, iar în al patrulea HI = 5 cm. În ultimul, ∢L = ∢M dă NL = NM, deci toate laturile sunt egale.",
+     "n": [
+      0,
+      3
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Un triunghi isoscel care are un unghi de 60° este echilateral.",
+     "answer": true,
+     "why": "Oriunde ar fi unghiul de 60°, rezultă că toate unghiurile au 60°.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "În ΔDEF, DE = DF = 7 cm și ∢D = 60°. Câți centimetri are perimetrul?",
+     "answers": [
+      "21"
+     ],
+     "check": "3 * 7",
+     "why": "Triunghiul este echilateral, deci P = 3 · 7 = 21 cm.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Într-un triunghi echilateral, centrul cercului circumscris coincide cu centrul de greutate.",
+     "answer": true,
+     "why": "Mediatoarele și medianele sunt pe aceleași drepte.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "ABC este triunghi echilateral și AD este înălțime, cu D pe BC. Câte grade are ∢BAD?",
+     "answers": [
+      "30"
+     ],
+     "check": "60 / 2",
+     "why": "Înălțimea este și bisectoare: 60° : 2 = 30°.",
+     "n": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "ΔABC este echilateral cu latura de 9 cm, iar AD este bisectoare, cu D pe BC. Câți centimetri are BD?",
+     "answers": [
+      "4,5"
+     ],
+     "check": "9 / 2",
+     "why": "Bisectoarea este și mediană: BD = 9 : 2 = 4,5 cm.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care informație garantează că ΔABC este echilateral?",
+     "options": [
+      "∢A = ∢B = 60°",
+      "AB ≡ AC",
+      "mediana din A este și înălțime",
+      "∢B ≡ ∢C"
+     ],
+     "answer": 0,
+     "why": "Rezultă și ∢C = 60°. Celelalte arată doar că triunghiul este isoscel.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Dacă într-un triunghi mediana și înălțimea dintr-un singur vârf coincid, triunghiul este sigur echilateral.",
+     "answer": false,
+     "why": "Din această informație rezultă doar că triunghiul este isoscel.",
+     "n": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6-l15",
+   "number": 15,
+   "title": "Triunghiul dreptunghic. Teorema lui Pitagora",
+   "section": "6.4 Aplicații ale triunghiurilor congruente",
+   "pages": "p. 214-217",
+   "theory": [
+    {
+     "term": "Cateta opusă unghiului de 30°",
+     "kind": "theorem",
+     "important": true,
+     "text": "Într-un triunghi dreptunghic, cateta **opusă unui unghi de 30°** este **jumătate din ipotenuză**. Dacă ∢A = 90° și ∢B = 30°, atunci AC = {{BC//2}}.",
+     "worked": [
+      {
+       "q": "ΔABC are ∢A = 90°, ∢C = 30° și BC = 16 cm. Aflați AB.",
+       "steps": [
+        "AB este opusă unghiului C, de 30°",
+        "AB = {{BC//2}} = 16 : 2 = 8 cm"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Reciproca teoremei unghiului de 30°",
+     "kind": "theorem",
+     "text": "Dacă un triunghi are un unghi de 30°, iar latura opusă lui este **jumătate** din altă latură, atunci triunghiul este **dreptunghic**. Unghiul drept se opune laturii mai lungi din relație.",
+     "examples": [
+      "∢B = 30° și AC = {{BC//2}} ⇒ ∢A = 90°"
+     ]
+    },
+    {
+     "term": "Mediana corespunzătoare ipotenuzei",
+     "kind": "theorem",
+     "important": true,
+     "text": "Într-un triunghi dreptunghic, mediana dusă din vârful unghiului drept este **jumătate din ipotenuză**: dacă ∢A = 90° și AM este mediană, atunci AM = BM = CM = {{BC//2}}. De aceea M este centrul cercului circumscris."
+    },
+    {
+     "term": "Reciproca teoremei medianei",
+     "kind": "theorem",
+     "text": "Dacă într-un triunghi o mediană are lungimea egală cu **jumătate din latura** pe care cade, atunci triunghiul este **dreptunghic**, cu unghiul drept în vârful din care pleacă mediana.",
+     "examples": [
+      "AM mediană și AM = {{BC//2}} ⇒ ∢A = 90°"
+     ]
+    },
+    {
+     "term": "Teorema lui Pitagora",
+     "kind": "theorem",
+     "important": true,
+     "figure": "dreptunghic-pitagora",
+     "text": "Într-un triunghi dreptunghic, **pătratul ipotenuzei** este egal cu **suma pătratelor catetelor**. Dacă ∢A = 90°, atunci BC^2 = AB^2 + AC^2, adică a^2 = b^2 + c^2.",
+     "worked": [
+      {
+       "q": "Catetele au 8 cm și 6 cm. Aflați ipotenuza.",
+       "steps": [
+        "Notăm ipotenuza cu x: x^2 = 8^2 + 6^2 = 64 + 36 = 100",
+        "100 = 10^2, deci ipotenuza are 10 cm"
+       ]
+      },
+      {
+       "q": "Ipotenuza are 13 cm, iar o catetă are 5 cm. Aflați cealaltă catetă.",
+       "steps": [
+        "Notăm cateta cu y: y^2 = 13^2 − 5^2 = 169 − 25 = 144",
+        "144 = 12^2, deci cateta are 12 cm"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Reciproca teoremei lui Pitagora",
+     "kind": "theorem",
+     "important": true,
+     "text": "Dacă într-un triunghi pătratul unei laturi este egal cu suma pătratelor celorlalte două, triunghiul este **dreptunghic**, iar unghiul drept se opune acelei laturi. Verifici cu **cea mai lungă** latură. Numerele naturale care respectă relația se numesc **numere pitagoreice**.",
+     "examples": [
+      "(3, 4, 5): 3^2 + 4^2 = 5^2",
+      "(5, 12, 13): 5^2 + 12^2 = 13^2",
+      "(6, 8, 10): 6^2 + 8^2 = 10^2"
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Cât este cateta opusă unghiului de 30°?",
+     "back": "Jumătate din ipotenuză.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "∢B = 30° și AC = {{BC//2}}. Ce unghi are 90°?",
+     "back": "∢A",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Cât este mediana corespunzătoare ipotenuzei?",
+     "back": "Jumătate din ipotenuză.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "AM este mediană și AM = {{BC//2}}. Ce concluzie tragi?",
+     "back": "Triunghiul este dreptunghic în A.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Ce spune teorema lui Pitagora?",
+     "back": "Pătratul ipotenuzei = suma pătratelor catetelor.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "front": "Cum verifici dacă trei lungimi dau un triunghi dreptunghic?",
+     "back": "Compari pătratul celei mai mari cu suma pătratelor celorlalte două.",
+     "n": [
+      5
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "fill",
+     "q": "ΔABC are ∢A = 90°, ∢B = 30° și BC = 18 cm. Câți centimetri are AC?",
+     "answers": [
+      "9"
+     ],
+     "check": "18 / 2",
+     "why": "AC este opusă unghiului de 30°, deci AC = 18 : 2 = 9 cm.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "ΔABC are ∢A = 90°, ∢C = 30° și AB = 6 cm. Cât este ipotenuza BC?",
+     "options": [
+      "12 cm",
+      "3 cm",
+      "6 cm",
+      "9 cm"
+     ],
+     "answer": 0,
+     "check": "6 * 2",
+     "why": "AB este opusă unghiului C, deci BC = 2 · 6 = 12 cm.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "În ΔDEF avem ∢E = 30°, DF = 5 cm și EF = 10 cm. Ce rezultă?",
+     "options": [
+      "∢D = 90°",
+      "∢F = 90°",
+      "ΔDEF este echilateral",
+      "ΔDEF este isoscel cu DE ≡ DF"
+     ],
+     "answer": 0,
+     "why": "Latura DF, opusă unghiului de 30°, este jumătate din EF, deci unghiul opus lui EF, ∢D, este drept.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "ΔABC este dreptunghic în A, AM este mediană și BC = 17 cm. Câți centimetri are AM?",
+     "answers": [
+      "8,5"
+     ],
+     "check": "17 / 2",
+     "why": "Mediana corespunzătoare ipotenuzei este jumătate din ea.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "În ΔABC, M este mijlocul laturii BC și AM = BM = CM. Câte grade are ∢BAC?",
+     "answers": [
+      "90"
+     ],
+     "check": "180 / 2",
+     "why": "AM = {{BC//2}}, deci, din reciproca teoremei medianei, ∢BAC = 90°.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Un triunghi dreptunghic are catetele de 9 cm și 12 cm. Câți centimetri are ipotenuza?",
+     "answers": [
+      "15"
+     ],
+     "check": "gcd(9, 12) * 5",
+     "why": "9^2 + 12^2 = 81 + 144 = 225 = 15^2.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Un triunghi dreptunghic are ipotenuza de 26 cm și o catetă de 10 cm. Câți centimetri are cealaltă catetă?",
+     "answers": [
+      "24"
+     ],
+     "check": "gcd(26, 10) * 12",
+     "why": "26^2 − 10^2 = 676 − 100 = 576 = 24^2.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Într-un triunghi dreptunghic cu catetele de 3 cm și 4 cm, ipotenuza are 3 + 4 = 7 cm.",
+     "answer": false,
+     "check": "3**2 + 4**2 == 7**2",
+     "why": "Se adună pătratele: 9 + 16 = 25 = 5^2, deci ipotenuza are 5 cm.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "classify",
+     "q": "Sunt aceste lungimi (în cm) laturile unui triunghi dreptunghic?",
+     "categories": [
+      "dreptunghic",
+      "nu este dreptunghic"
+     ],
+     "items": [
+      {
+       "t": "6, 8, 10",
+       "c": 0
+      },
+      {
+       "t": "5, 12, 13",
+       "c": 0
+      },
+      {
+       "t": "4, 5, 6",
+       "c": 1
+      },
+      {
+       "t": "9, 12, 15",
+       "c": 0
+      },
+      {
+       "t": "7, 8, 9",
+       "c": 1
+      },
+      {
+       "t": "2, 3, 4",
+       "c": 1
+      }
+     ],
+     "why": "Verifică dacă pătratul celei mai mari lungimi este suma pătratelor celorlalte două.",
+     "n": [
+      5
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "În ΔMNP, MN = 8 cm, NP = 17 cm și MP = 15 cm. Ce se poate spune?",
+     "options": [
+      "este dreptunghic în M",
+      "este dreptunghic în N",
+      "este dreptunghic în P",
+      "nu este dreptunghic"
+     ],
+     "answer": 0,
+     "why": "8^2 + 15^2 = 64 + 225 = 289 = 17^2, iar laturii NP i se opune ∢M.",
+     "n": [
+      5
+     ]
+    }
+   ]
+  }
+ ]
+}

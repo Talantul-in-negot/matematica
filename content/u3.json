@@ -1,0 +1,471 @@
+{
+"unit": {"id": "u3", "number": 3, "title": "Mulțimea numerelor întregi", "summary": "Descoperi numerele negative, înveți să le compari și să calculezi cu ele, apoi rezolvi ecuații, inecuații și probleme în ℤ."},
+"lessons": [
+{
+"id": "u3-l1", "number": 1,
+"title": "Mulțimea numerelor întregi. Reprezentarea pe axa numerelor",
+"section": "3.1 Mulțimea numerelor întregi. Reprezentare, comparare, ordonare",
+"pages": "p. 64-66",
+"theory": [
+{"term": "Numere pozitive și numere negative", "kind": "definition",
+"text": "Uneori numerele naturale nu ajung: trebuie să arătăm și în ce parte ne aflăm față de un reper. Temperaturile de sub 0 °C sau adâncimile de sub nivelul mării se scriu cu **numere negative**, care au semnul −. Reperul este numărul 0.",
+"examples": ["7 grade sub zero: −7 °C", "200 de metri sub nivelul mării: −200 m", "3 grade peste zero: +3 °C"]},
+{"term": "Mulțimea numerelor întregi, ℤ", "kind": "definition", "important": true,
+"text": "Numerele întregi pozitive formează mulțimea ℤ_{+} = {+1, +2, +3, …} = ℕ^*. Numerele întregi negative formează mulțimea ℤ_{−} = {…, −3, −2, −1}. Împreună cu 0, ele formează **mulțimea numerelor întregi**: ℤ = ℤ_{−} ∪ {0} ∪ ℤ_{+}. Numărul 0 nu este nici pozitiv, nici negativ. Orice număr natural este și număr întreg: ℕ ⊂ ℤ. Semnul + se poate omite: +5 = 5. Cu ℤ^* notăm mulțimea numerelor întregi nenule.",
+"examples": ["−9 ∈ ℤ_{−}", "4 ∈ ℤ_{+}", "0 ∈ ℤ, dar 0 ∉ ℤ_{+} și 0 ∉ ℤ_{−}", "2,5 ∉ ℤ"]},
+{"term": "Reprezentarea pe axa numerelor", "kind": "method", "important": true,
+"text": "Axa numerelor are o **origine** O (punctul de coordonată 0), o **unitate de măsură** și un **sens pozitiv**, de la stânga la dreapta. Numărul pozitiv n se află la n unități în dreapta originii. Numărul negativ −n se află la n unități în stânga originii. Scriem M(−3) și citim: punctul M are coordonata −3.",
+"examples": ["A(4) este la 4 unități în dreapta originii", "B(−4) este la 4 unități în stânga originii"],
+"figure": "axa-numere"},
+{"term": "Numere întregi opuse", "kind": "definition", "important": true,
+"text": "Două puncte de pe axă, simetrice față de origine, au drept coordonate două **numere opuse**. Opusul numărului a se notează −a. Opusul unui număr pozitiv este negativ, iar opusul unui număr negativ este pozitiv. Opusul lui 0 este chiar 0. Deci −(−a) = a.",
+"examples": ["Opusul lui 6 este −6", "Opusul lui −11 este 11", "−(−8) = 8"],
+"worked": [{"q": "Punctul A are coordonata −5. Ce coordonată are simetricul lui A față de origine?", "steps": ["A(−5) este la 5 unități în stânga originii.", "Simetricul lui este tot la 5 unități de origine, dar în dreapta.", "Coordonata lui este +5, adică opusul lui −5."]}]}
+],
+"flashcards": [
+{"front": "Ce numere formează mulțimea ℤ?", "back": "Numerele întregi negative, numărul 0 și numerele întregi pozitive: ℤ = {…, −2, −1, 0, 1, 2, …}.", "n": [1]},
+{"front": "Este 0 pozitiv sau negativ?", "back": "Nici pozitiv, nici negativ.", "n": [1]},
+{"front": "Cu ce mulțime este egală ℤ_{+}?", "back": "ℤ_{+} = ℕ^*, adică numerele naturale nenule.", "n": [1]},
+{"front": "Unde se află pe axă un număr negativ?", "back": "În stânga originii.", "n": [2]},
+{"front": "Ce sunt numerele opuse?", "back": "Coordonatele a două puncte simetrice față de origine, de exemplu 3 și −3.", "n": [3]},
+{"front": "Cât este opusul lui 0?", "back": "0", "n": [3]},
+{"front": "Cum notezi o temperatură de 4 grade sub zero?", "back": "−4 °C", "n": [0]}
+],
+"quiz": [
+{"type": "mcq", "q": "Un scafandru se află la 18 metri sub nivelul mării. Dacă nivelul mării corespunde lui 0, ce număr arată poziția lui, în metri?", "options": ["18", "−18", "0", "−81"], "answer": 1, "check": "0 - 18", "why": "Sub nivelul de referință folosim numere negative: −18.", "n": [0]},
+{"type": "tf", "q": "Mulțimea ℕ este inclusă în mulțimea ℤ.", "answer": true, "why": "Orice număr natural este și număr întreg.", "n": [1]},
+{"type": "mcq", "q": "Care propoziție este adevărată?", "options": ["0 ∈ ℤ_{+}", "−4 ∈ ℕ", "−12 ∈ ℤ", "1,5 ∈ ℤ"], "answer": 2, "why": "−12 este număr întreg negativ. Numărul 0 nu este pozitiv, −4 nu este natural, iar 1,5 nu este întreg.", "n": [1]},
+{"type": "classify", "q": "Grupează numerele întregi.", "categories": ["pozitiv", "negativ", "nici pozitiv, nici negativ"], "items": [{"t": "−7", "c": 1}, {"t": "+13", "c": 0}, {"t": "0", "c": 2}, {"t": "25", "c": 0}, {"t": "−100", "c": 1}], "why": "Numerele cu semnul − (diferite de 0) sunt negative, numerele nenule fără semn sau cu + sunt pozitive, iar 0 nu este nici pozitiv, nici negativ.", "n": [1]},
+{"type": "mcq", "q": "Punctul P se află pe axa numerelor la 6 unități în stânga originii. Care este coordonata lui?", "options": ["6", "−6", "0", "−5"], "answer": 1, "check": "0 - 6", "why": "În stânga originii coordonatele sunt negative.", "n": [2]},
+{"type": "fill", "q": "Câte unități de măsură sunt pe axă între punctele A(−3) și B(4)?", "answers": ["7"], "check": "4 - (-3)", "why": "De la −3 la 0 sunt 3 unități, iar de la 0 la 4 încă 4 unități: 3 + 4 = 7.", "n": [2]},
+{"type": "fill", "q": "Care este opusul numărului −27?", "answers": ["27", "+27"], "check": "-(-27)", "why": "Opusul unui număr negativ este numărul pozitiv aflat la aceeași distanță de origine.", "n": [3]},
+{"type": "tf", "q": "Opusul unui număr întreg este întotdeauna un număr negativ.", "answer": false, "why": "Opusul unui număr negativ este pozitiv, iar opusul lui 0 este 0.", "n": [3]},
+{"type": "match", "q": "Asociază fiecare număr cu opusul lui.", "pairs": [["9", "−9"], ["−15", "15"], ["0", "0"], ["−(−2)", "−2"]], "why": "Opusul își schimbă semnul. Cum −(−2) = 2, opusul său este −2.", "n": [3]}
+]
+},
+{
+"id": "u3-l2", "number": 2,
+"title": "Modulul unui număr întreg. Compararea și ordonarea numerelor întregi",
+"section": "3.1 Mulțimea numerelor întregi. Reprezentare, comparare, ordonare",
+"pages": "p. 66-69",
+"theory": [
+{"term": "Modulul (valoarea absolută)", "kind": "definition", "important": true,
+"text": "**Modulul** numărului întreg a, notat |a|, este distanța pe axă de la origine până la punctul de coordonată a. Se mai numește **valoarea absolută** a lui a.",
+"examples": ["|5| = 5", "|−5| = 5", "|0| = 0"],
+"worked": [{"q": "Aflați numerele întregi x pentru care |x| = 8.", "steps": ["Căutăm punctele aflate la 8 unități de origine.", "Sunt două: unul în dreapta și unul în stânga.", "x = 8 sau x = −8."]}],
+"figure": "axa-numere"},
+{"term": "Proprietățile modulului", "kind": "property",
+"text": "Modulul nu este niciodată negativ: |x| ≥ 0, iar |x| = 0 numai când x = 0. Dacă x ≥ 0, atunci |x| = x. Dacă x ≤ 0, atunci |x| = −x (adică opusul lui x, care nu este negativ). Numerele opuse au același modul: |−x| = |x|.",
+"examples": ["|13| = 13", "|−13| = −(−13) = 13"]},
+{"term": "Compararea cu ajutorul axei", "kind": "rule", "important": true,
+"text": "Pentru două numere întregi a și b are loc exact una dintre relațiile a < b, a = b sau a > b. Dintre două numere, este **mai mic** cel aflat mai la **stânga** pe axă. Scrierea a ≤ b înseamnă a < b sau a = b.",
+"examples": ["−2 < 1, pentru că −2 este în stânga lui 1", "−6 < −4"]},
+{"term": "Reguli de comparare", "kind": "rule", "important": true,
+"text": "Orice număr negativ este mai mic decât 0 și decât orice număr pozitiv. Dintre două numere **pozitive**, este mai mare cel cu modulul mai mare. Dintre două numere **negative**, este mai mare cel cu modulul **mai mic**.",
+"examples": ["−100 < 1", "34 > 29", "−8 > −15, pentru că |−8| < |−15|"]},
+{"term": "Ordonarea numerelor întregi", "kind": "method",
+"text": "A ordona **crescător** înseamnă a scrie numerele astfel încât fiecare să fie mai mic sau egal cu următorul. La ordonarea **descrescătoare**, fiecare este mai mare sau egal cu următorul. Relațiile <, >, ≤ și ≥ sunt tranzitive: de exemplu, dacă a < b și b < c, atunci a < c.",
+"worked": [{"q": "Ordonați crescător numerele 6, −14, 0, −3, 9.", "steps": ["Începem cu negativele: |−14| > |−3|, deci −14 < −3.", "Urmează 0.", "Apoi pozitivele: 6 < 9.", "Rezultat: −14 < −3 < 0 < 6 < 9."]}]}
+],
+"flashcards": [
+{"front": "Ce este modulul unui număr întreg?", "back": "Distanța de la origine la punctul care reprezintă numărul pe axă.", "n": [0]},
+{"front": "Poate fi modulul un număr negativ?", "back": "Nu. |x| ≥ 0 pentru orice număr întreg x.", "n": [1]},
+{"front": "Cât este |x| dacă x < 0?", "back": "|x| = −x, adică opusul lui x (un număr pozitiv).", "n": [1]},
+{"front": "Care dintre două numere de pe axă este mai mic?", "back": "Cel aflat mai la stânga.", "n": [2]},
+{"front": "Cum compari două numere negative?", "back": "Este mai mare cel care are modulul mai mic.", "n": [3]},
+{"front": "Ce înseamnă să ordonezi crescător?", "back": "Să scrii numerele de la cel mai mic la cel mai mare.", "n": [4]}
+],
+"quiz": [
+{"type": "fill", "q": "Calculați |−46|.", "answers": ["46"], "check": "abs(-46)", "why": "Punctul de coordonată −46 este la 46 de unități de origine.", "n": [0]},
+{"type": "mcq", "q": "Care sunt toate numerele întregi cu modulul egal cu 12?", "options": ["numai 12", "numai −12", "−12 și 12", "0 și 12"], "answer": 2, "why": "Două puncte de pe axă sunt la distanța 12 de origine: 12 și −12.", "n": [0]},
+{"type": "tf", "q": "Există un număr întreg x pentru care |x| = −3.", "answer": false, "why": "Modulul este o distanță, deci nu poate fi negativ.", "n": [1]},
+{"type": "mcq", "q": "Dacă x este un număr întreg negativ, atunci |x| este egal cu:", "options": ["x", "−x", "0", "−|x|"], "answer": 1, "why": "Pentru x < 0, |x| = −x. De exemplu, dacă x = −4, atunci −x = 4.", "n": [1]},
+{"type": "tf", "q": "−19 > −7", "answer": false, "check": "-19 > -7", "why": "−19 este în stânga lui −7 pe axă, deci −19 < −7.", "n": [2, 3]},
+{"type": "mcq", "q": "Care este cel mai mare dintre numerele −25, −4, −11, −40?", "options": ["−40", "−25", "−11", "−4"], "answer": 3, "check": "max(-25, -4, -11, -40)", "why": "Dintre numere negative, cel mai mare are modulul cel mai mic.", "n": [3]},
+{"type": "mcq", "q": "Care șir este ordonat crescător?", "options": ["0, −2, 5, −9", "−9, −2, 0, 5", "−2, −9, 0, 5", "5, 0, −2, −9"], "answer": 1, "why": "−9 < −2 < 0 < 5.", "n": [4]},
+{"type": "fill", "q": "Care este cel mai mic număr întreg x pentru care |x| ≤ 5?", "answers": ["-5"], "check": "min(-5, 5)", "why": "Numerele cu |x| ≤ 5 sunt cele de la −5 până la 5.", "n": [0, 2]},
+{"type": "classify", "q": "Compară fiecare număr cu −10.", "categories": ["mai mic decât −10", "mai mare decât −10"], "items": [{"t": "−12", "c": 0}, {"t": "−9", "c": 1}, {"t": "−101", "c": 0}, {"t": "0", "c": 1}, {"t": "3", "c": 1}], "why": "Numerele aflate în stânga lui −10 sunt mai mici, cele din dreapta sunt mai mari.", "n": [2, 3]},
+{"type": "fill", "q": "Câte numere întregi sunt strict mai mari decât −6 și strict mai mici decât 2?", "answers": ["7"], "check": "2 - (-6) - 1", "why": "Sunt −5, −4, −3, −2, −1, 0 și 1.", "n": [4]}
+]
+},
+{
+"id": "u3-l3", "number": 3,
+"title": "Adunarea și scăderea numerelor întregi. Proprietăți",
+"section": "3.2 Operații cu numere întregi",
+"pages": "p. 70-73",
+"theory": [
+{"term": "Adunarea numerelor cu același semn", "kind": "rule", "important": true,
+"text": "Gândește-te la o plimbare pe axă: un termen pozitiv te duce spre dreapta, unul negativ spre stânga. Când ambii termeni au **același semn**, **aduni modulele** și păstrezi semnul comun.",
+"examples": ["(+4) + (+9) = +13", "(−4) + (−9) = −13"],
+"figure": "axa-numere"},
+{"term": "Adunarea numerelor cu semne diferite", "kind": "rule", "important": true,
+"text": "Când termenii au **semne diferite**, din modulul mai mare **scazi** modulul mai mic. Suma primește semnul termenului cu **modulul mai mare**. Suma a două numere opuse este 0.",
+"examples": ["(−15) + (+6) = −9", "(+15) + (−6) = +9", "(−7) + (+7) = 0"],
+"worked": [{"q": "Calculați (+18) + (−31).", "steps": ["Termenii au semne diferite.", "Modulele sunt |+18| = 18 și |−31| = 31.", "Scădem: 31 − 18 = 13.", "Modulul mai mare îl are −31, deci suma este negativă: −13."]}]},
+{"term": "Proprietățile adunării", "kind": "property",
+"text": "Pentru orice numere întregi a, b, c: adunarea este **comutativă** (a + b = b + a) și **asociativă** ((a + b) + c = a + (b + c)); 0 este **element neutru** (a + 0 = 0 + a = a); fiecare număr are un **opus**, cu a + (−a) = 0.",
+"worked": [{"q": "Calculați cât mai ușor (−47) + (+19) + (−53).", "steps": ["Schimbăm ordinea și grupăm: [(−47) + (−53)] + (+19).", "(−47) + (−53) = −100.", "(−100) + (+19) = −81."]}]},
+{"term": "Scăderea numerelor întregi", "kind": "definition", "important": true,
+"text": "A scădea un număr înseamnă **a aduna opusul lui**: a − b = a + (−b). În ℤ scăderea se poate face întotdeauna, iar diferența este tot un număr întreg.",
+"worked": [{"q": "Calculați (−6) − (−14).", "steps": ["Opusul lui −14 este +14.", "(−6) − (−14) = (−6) + (+14).", "14 − 6 = 8, iar semnul este +. Rezultatul este 8."]}]}
+],
+"flashcards": [
+{"front": "Cum aduni două numere cu același semn?", "back": "Aduni modulele și păstrezi semnul comun.", "n": [0]},
+{"front": "Cum aduni două numere cu semne diferite?", "back": "Scazi modulul mai mic din cel mai mare și pui semnul numărului cu modulul mai mare.", "n": [1]},
+{"front": "Cât este suma a două numere opuse?", "back": "0", "n": [1, 2]},
+{"front": "Care este elementul neutru al adunării în ℤ?", "back": "0, pentru că a + 0 = a.", "n": [2]},
+{"front": "Ce spune comutativitatea adunării?", "back": "a + b = b + a", "n": [2]},
+{"front": "Cum transformi o scădere în adunare?", "back": "a − b = a + (−b): aduni opusul scăzătorului.", "n": [3]}
+],
+"quiz": [
+{"type": "fill", "q": "Calculați (−23) + (−18).", "answers": ["-41"], "check": "(-23) + (-18)", "why": "Același semn: 23 + 18 = 41 și păstrăm semnul −.", "n": [0]},
+{"type": "mcq", "q": "Calculați (−52) + (+30).", "options": ["−82", "22", "−22", "82"], "answer": 2, "check": "(-52) + 30", "why": "52 − 30 = 22, iar semnul este al lui −52.", "n": [1]},
+{"type": "tf", "q": "Suma dintre un număr pozitiv și un număr negativ este întotdeauna negativă.", "answer": false, "why": "Semnul depinde de modulul mai mare. De exemplu, 9 + (−2) = 7.", "n": [1]},
+{"type": "fill", "q": "Dimineața au fost −8 °C, iar până la prânz temperatura a crescut cu 13 °C. Câte grade Celsius au fost la prânz?", "answers": ["5", "+5"], "check": "-8 + 13", "why": "(−8) + (+13) = 5.", "n": [1]},
+{"type": "match", "q": "Asociază fiecare egalitate cu proprietatea folosită.", "pairs": [["a + b = b + a", "comutativitate"], ["(a + b) + c = a + (b + c)", "asociativitate"], ["a + 0 = a", "element neutru"], ["a + (−a) = 0", "număr opus"]], "why": "Acestea sunt proprietățile adunării în ℤ.", "n": [2]},
+{"type": "fill", "q": "Calculați folosind proprietățile adunării: (−64) + (+29) + (+64).", "answers": ["29", "+29"], "check": "(-64) + 29 + 64", "why": "Numerele −64 și 64 sunt opuse, deci suma lor este 0. Rămâne 29.", "n": [2]},
+{"type": "mcq", "q": "Calculați 9 − (+17).", "options": ["26", "8", "−8", "−26"], "answer": 2, "check": "9 - 17", "why": "9 − (+17) = 9 + (−17) = −8.", "n": [3]},
+{"type": "fill", "q": "Calculați (−35) − (−50).", "answers": ["15", "+15"], "check": "(-35) - (-50)", "why": "(−35) + (+50) = 15.", "n": [3]},
+{"type": "fill", "q": "Completați cu numărul potrivit: −12 − ? = −20.", "answers": ["8", "+8"], "check": "-12 - (-20)", "why": "Scăzătorul este diferența dintre descăzut și rezultat: −12 − (−20) = 8. Verificare: −12 − 8 = −20.", "n": [3]},
+{"type": "mcq", "q": "Care este suma tuturor numerelor întregi x pentru care |x| ≤ 4?", "options": ["0", "20", "10", "−10"], "answer": 0, "check": "sum(-4, -3, -2, -1, 0, 1, 2, 3, 4)", "why": "Numerele se grupează în perechi de opuse, iar fiecare pereche are suma 0.", "n": [2]}
+]
+},
+{
+"id": "u3-l4", "number": 4,
+"title": "Înmulțirea numerelor întregi. Proprietăți",
+"section": "3.2 Operații cu numere întregi",
+"pages": "p. 73-76",
+"theory": [
+{"term": "Regula semnelor la înmulțire", "kind": "rule", "important": true,
+"text": "Produsul a două numere cu **același semn** este **pozitiv**. Produsul a două numere cu **semne diferite** este **negativ**. Pe scurt: (+) · (+) = (+), (−) · (−) = (+), (+) · (−) = (−), (−) · (+) = (−).",
+"examples": ["(−5) · (−6) = +30", "(+5) · (−6) = −30"]},
+{"term": "Cum calculezi un produs", "kind": "method",
+"text": "Stabilești mai întâi semnul, apoi înmulțești modulele. Dacă un factor este 0, produsul este 0. Înmulțirea unui număr cu −1 dă opusul lui: (−1) · a = −a. Un număr **nenegativ** este un număr pozitiv sau egal cu 0.",
+"examples": ["(−1) · 9 = −9", "(−1) · (−9) = 9", "(−250) · 0 = 0"],
+"worked": [{"q": "Calculați (−14) · (+6).", "steps": ["Semne diferite, deci produsul este negativ.", "|−14| · |+6| = 14 · 6 = 84.", "(−14) · (+6) = −84."]}]},
+{"term": "Produsul mai multor factori", "kind": "tip",
+"text": "Dacă niciun factor nu este 0, numără factorii negativi. Un număr **par** de factori negativi dă un produs pozitiv, iar un număr **impar** dă un produs negativ.",
+"worked": [{"q": "Calculați (−2) · (−3) · (−5).", "steps": ["Sunt 3 factori negativi (număr impar), deci produsul este negativ.", "2 · 3 · 5 = 30.", "Rezultatul este −30."]}]},
+{"term": "Proprietățile înmulțirii", "kind": "property",
+"text": "Înmulțirea numerelor întregi este **comutativă** (a · b = b · a) și **asociativă** ((a · b) · c = a · (b · c)), iar 1 este **element neutru** (a · 1 = 1 · a = a). Aceste proprietăți te ajută să grupezi factorii convenabil.",
+"worked": [{"q": "Calculați cât mai ușor (−25) · (+17) · (−4).", "steps": ["Grupăm: [(−25) · (−4)] · 17.", "(−25) · (−4) = 100.", "100 · 17 = 1700."]}]},
+{"term": "Distributivitatea", "kind": "property", "important": true,
+"text": "Înmulțirea este distributivă față de adunare și scădere: a · (b + c) = a · b + a · c și a · (b − c) = a · b − a · c. Citită de la dreapta la stânga, formula înseamnă **scoaterea factorului comun**.",
+"worked": [{"q": "Calculați (−7) · 36 + (−7) · 64.", "steps": ["Factorul comun este −7.", "(−7) · (36 + 64) = (−7) · 100.", "Rezultatul este −700."]}]}
+],
+"flashcards": [
+{"front": "Ce semn are produsul a două numere negative?", "back": "Plus: produsul este pozitiv.", "n": [0]},
+{"front": "Ce semn are produsul a două numere cu semne diferite?", "back": "Minus: produsul este negativ.", "n": [0]},
+{"front": "Cât este (−1) · a?", "back": "−a, adică opusul lui a.", "n": [1]},
+{"front": "Când este pozitiv un produs de mai mulți factori nenuli?", "back": "Când numărul factorilor negativi este par.", "n": [2]},
+{"front": "Care este elementul neutru al înmulțirii?", "back": "1", "n": [3]},
+{"front": "Scrie distributivitatea înmulțirii față de adunare.", "back": "a · (b + c) = a · b + a · c", "n": [4]}
+],
+"quiz": [
+{"type": "classify", "q": "Fără să calculezi, grupează produsele după semn.", "categories": ["pozitiv", "negativ", "zero"], "items": [{"t": "(−8) · (−3)", "c": 0}, {"t": "(−8) · 3", "c": 1}, {"t": "8 · (−3)", "c": 1}, {"t": "(−8) · 0", "c": 2}, {"t": "8 · 3", "c": 0}], "why": "Același semn dă plus, semne diferite dau minus, iar un factor 0 face produsul 0.", "n": [0, 1]},
+{"type": "fill", "q": "Calculați (−9) · (−12).", "answers": ["108", "+108"], "check": "(-9) * (-12)", "why": "Ambii factori sunt negativi, deci produsul este pozitiv: 9 · 12 = 108.", "n": [0, 1]},
+{"type": "mcq", "q": "Calculați (+15) · (−6).", "options": ["90", "−90", "9", "−21"], "answer": 1, "check": "15 * (-6)", "why": "Semne diferite: −(15 · 6) = −90.", "n": [1]},
+{"type": "fill", "q": "Calculați (−1) · (−2) · (−3) · (−4).", "answers": ["24", "+24"], "check": "(-1) * (-2) * (-3) * (-4)", "why": "Sunt 4 factori negativi (număr par), deci produsul este +24.", "n": [2]},
+{"type": "tf", "q": "Produsul a cinci numere întregi negative este un număr negativ.", "answer": true, "why": "5 este impar, deci produsul are semnul −.", "n": [2]},
+{"type": "match", "q": "Asociază fiecare egalitate cu proprietatea folosită.", "pairs": [["a · b = b · a", "comutativitate"], ["(a · b) · c = a · (b · c)", "asociativitate"], ["a · 1 = a", "element neutru"], ["a · (b + c) = a · b + a · c", "distributivitate"]], "why": "Acestea sunt proprietățile înmulțirii în ℤ.", "n": [3, 4]},
+{"type": "fill", "q": "Calculați grupând convenabil: (−5) · (−37) · (−20).", "answers": ["-3700"], "check": "(-5) * (-37) * (-20)", "why": "(−5) · (−20) = 100, iar 100 · (−37) = −3700.", "n": [3]},
+{"type": "mcq", "q": "Calculați (−4) · [(+9) − (−6)].", "options": ["−12", "60", "−60", "−30"], "answer": 2, "check": "(-4) * (9 - (-6))", "why": "(+9) − (−6) = 15, apoi (−4) · 15 = −60.", "n": [4]},
+{"type": "fill", "q": "Știind că a = −6 și b + c = −15, calculați a · b + a · c.", "answers": ["90", "+90"], "check": "(-6) * (-15)", "why": "a · b + a · c = a · (b + c) = (−6) · (−15) = 90.", "n": [4]}
+]
+},
+{
+"id": "u3-l5", "number": 5,
+"title": "Împărțirea numerelor întregi",
+"section": "3.2 Operații cu numere întregi",
+"pages": "p. 76-78",
+"theory": [
+{"term": "Câtul a două numere întregi", "kind": "definition", "important": true,
+"text": "În această lecție împărțim numai când |b| este divizor al lui |a| și b ≠ 0, adică deîmpărțitul este multiplu al împărțitorului. Atunci **a : b** este numărul întreg c pentru care a = b · c. Împărțirea se verifică prin înmulțire.",
+"examples": ["(−28) : 4 = −7, pentru că 4 · (−7) = −28"],
+"worked": [{"q": "Aflați numărul întreg c pentru care 36 = (−9) · c.", "steps": ["c = 36 : (−9).", "|36| : |−9| = 36 : 9 = 4.", "Produsul cu −9 trebuie să fie pozitiv, deci c = −4.", "Verificare: (−9) · (−4) = 36."]}]},
+{"term": "Regula semnelor la împărțire", "kind": "rule", "important": true,
+"text": "Regula este aceeași ca la înmulțire. Dacă numerele au **același semn**, câtul este **pozitiv**. Dacă au **semne diferite**, câtul este **negativ**. Modulul câtului este |a| : |b|.",
+"examples": ["(−45) : (−5) = 9", "(+45) : (−5) = −9", "(−45) : (+5) = −9"]},
+{"term": "Cazuri speciale", "kind": "property", "important": true,
+"text": "Pentru orice număr întreg a ≠ 0: 0 : a = 0; a : a = 1; a : (−a) = −1. Pentru orice număr întreg a: a : 1 = a și a : (−1) = −a. **Împărțirea la 0 nu are sens!**",
+"examples": ["0 : (−6) = 0", "17 : (−1) = −17", "(−23) : 23 = −1"]},
+{"term": "Proprietăți utile ale împărțirii", "kind": "property",
+"text": "Când toate câturile din dreapta sunt numere întregi și împărțitorii sunt nenuli: (a + b) : c = a : c + b : c; (a − b) : c = a : c − b : c; (a · b) : (c · d) = (a : c) · (b : d). De asemenea, dacă a = b, atunci a : c = b : c.",
+"worked": [{"q": "Calculați (−84 + 36) : (−12).", "steps": ["Împărțim fiecare termen: (−84) : (−12) + 36 : (−12).", "7 + (−3) = 4.", "Verificare: (−48) : (−12) = 4."]}]}
+],
+"flashcards": [
+{"front": "Ce înseamnă a : b = c, cu b ≠ 0?", "back": "Că a = b · c.", "n": [0]},
+{"front": "Ce semn are câtul a două numere negative?", "back": "Plus: câtul este pozitiv.", "n": [1]},
+{"front": "Ce semn are câtul a două numere cu semne diferite?", "back": "Minus.", "n": [1]},
+{"front": "Cât este 0 : a, pentru a ≠ 0?", "back": "0", "n": [2]},
+{"front": "Se poate împărți un număr la 0?", "back": "Nu. Împărțirea la 0 nu are sens.", "n": [2]},
+{"front": "Cu ce este egal (a + b) : c, când a : c și b : c sunt întregi?", "back": "a : c + b : c", "n": [3]}
+],
+"quiz": [
+{"type": "fill", "q": "Aflați numărul întreg m pentru care (−8) · m = 96.", "answers": ["-12"], "check": "96 / (-8)", "why": "m = 96 : (−8) = −12.", "n": [0]},
+{"type": "mcq", "q": "Prin ce înmulțire verifici că (−72) : (+6) = −12?", "options": ["6 · (−12) = −72", "(−6) · (−12) = 72", "(−72) · 6 = −12", "6 · 12 = 72"], "answer": 0, "why": "Împărțitorul înmulțit cu câtul trebuie să dea deîmpărțitul.", "n": [0]},
+{"type": "fill", "q": "Calculați (−132) : (−11).", "answers": ["12", "+12"], "check": "(-132) / (-11)", "why": "Același semn dă cât pozitiv: 132 : 11 = 12.", "n": [1]},
+{"type": "mcq", "q": "Calculați 150 : (−6).", "options": ["25", "−25", "−24", "144"], "answer": 1, "check": "150 / (-6)", "why": "Semne diferite: −(150 : 6) = −25.", "n": [1]},
+{"type": "mcq", "q": "Calculați (−240) : (−8) : (−5).", "options": ["6", "−6", "−150", "150"], "answer": 1, "check": "(-240) / (-8) / (-5)", "why": "De la stânga la dreapta: (−240) : (−8) = 30, apoi 30 : (−5) = −6.", "n": [1]},
+{"type": "match", "q": "Asociază fiecare calcul cu rezultatul lui.", "pairs": [["0 : (−14)", "0"], ["(−14) : (−14)", "1"], ["(−14) : 14", "−1"], ["(−14) : (−1)", "14"], ["(−14) : 1", "−14"]], "why": "Folosim cazurile speciale ale împărțirii.", "n": [2]},
+{"type": "tf", "q": "Calculul (−5) : 0 are rezultatul 0.", "answer": false, "why": "Împărțirea la 0 nu are sens.", "n": [2]},
+{"type": "fill", "q": "Știind că a · x + a · y = −143 și a = −13, calculați x + y.", "answers": ["11", "+11"], "check": "(-143) / (-13)", "why": "a · (x + y) = −143, deci x + y = (−143) : (−13) = 11.", "n": [0, 1]},
+{"type": "mcq", "q": "Care egalitate este corectă?", "options": ["(−60 + 24) : (−6) = (−60) : (−6) + 24", "(−60 + 24) : (−6) = (−60) : (−6) + 24 : (−6)", "(−60 + 24) : (−6) = (−60) : (−6) − 24 : (−6)", "(−60 + 24) : (−6) = −60 + 24 : (−6)"], "answer": 1, "why": "La împărțirea unei sume la un număr, împărțim fiecare termen: 10 + (−4) = 6.", "n": [3]},
+{"type": "fill", "q": "Știind că a : c = −9 și b : c = 4, cu a, b, c numere întregi și c ≠ 0, calculați (a − b) : c.", "answers": ["-13"], "check": "-9 - 4", "why": "(a − b) : c = a : c − b : c = −9 − 4 = −13.", "n": [3]}
+]
+},
+{
+"id": "u3-l6", "number": 6,
+"title": "Puterea cu exponent natural a unui număr întreg. Reguli de calcul",
+"section": "3.2 Operații cu numere întregi",
+"pages": "p. 79-81",
+"theory": [
+{"term": "Puterea unui număr întreg", "kind": "definition", "important": true,
+"text": "Pentru un număr întreg a și un număr natural n ≥ 2, a^n = a · a · … · a (n factori egali cu a). Numărul a este **baza**, iar n este **exponentul**.",
+"examples": ["(−3)^4 = (−3) · (−3) · (−3) · (−3) = 81", "(−7) · (−7) · (−7) = (−7)^3"]},
+{"term": "Cazuri speciale", "kind": "property",
+"text": "a^1 = a pentru orice număr întreg a. a^0 = 1 pentru orice a ≠ 0. 0^n = 0 pentru orice număr natural n ≠ 0. Scrierea **0^0 nu are sens**. În plus, 1^n = 1 pentru orice număr natural n.",
+"examples": ["(−15)^1 = −15", "(−15)^0 = 1", "0^9 = 0"]},
+{"term": "Semnul unei puteri", "kind": "rule", "important": true,
+"text": "O bază negativă ridicată la un exponent **par** (nenul) dă un rezultat **pozitiv**, iar la un exponent **impar** dă un rezultat **negativ**. Deci (−a)^n = a^n când n este par și (−a)^n = −a^n când n este impar. Atenție la paranteze: în −2^4 semnul minus nu face parte din bază!",
+"examples": ["(−1)^{20} = 1", "(−1)^{21} = −1", "(−2)^4 = 16, dar −2^4 = −16"],
+"worked": [{"q": "Calculați (−5)^3 și (−5)^2.", "steps": ["Exponentul 3 este impar: (−5)^3 = −5^3 = −125.", "Exponentul 2 este par: (−5)^2 = 5^2 = 25."]}]},
+{"term": "Reguli de calcul cu puteri", "kind": "rule", "important": true,
+"text": "Pentru baze nenule: a^m · a^n = a^{m+n}; a^m : a^n = a^{m−n}, dacă m ≥ n; (a^m)^n = a^{m·n}; (a · b)^m = a^m · b^m; (a : b)^m = a^m : b^m, dacă a : b este număr întreg.",
+"worked": [{"q": "Scrieți ca o singură putere: (−2)^{11} : [(−2)^2]^4.", "steps": ["[(−2)^2]^4 = (−2)^{2·4} = (−2)^8.", "(−2)^{11} : (−2)^8 = (−2)^{11−8}.", "Rezultatul este (−2)^3 = −8."]}]},
+{"term": "Compararea puterilor", "kind": "method",
+"text": "Stabilește mai întâi **semnul** fiecărei puteri: un număr negativ este mai mic decât unul pozitiv. Dacă au același semn, compară modulele (la puteri negative, cea cu modulul mai mare este mai mică). Modulele se compară ca puterile naturale: aducându-le la aceeași bază sau la același exponent.",
+"worked": [{"q": "Comparați (−3)^5 cu (−3)^2.", "steps": ["(−3)^5 este negativ, pentru că 5 este impar.", "(−3)^2 este pozitiv, pentru că 2 este par.", "Deci (−3)^5 < (−3)^2."]}]}
+],
+"flashcards": [
+{"front": "În puterea (−6)^3, care este baza și care este exponentul?", "back": "Baza este −6, iar exponentul este 3.", "n": [0]},
+{"front": "Cât este a^0, pentru a ≠ 0?", "back": "1", "n": [1]},
+{"front": "Ce poți spune despre 0^0?", "back": "Nu are sens.", "n": [1]},
+{"front": "Ce semn are o putere cu baza negativă și exponent impar?", "back": "Minus.", "n": [2]},
+{"front": "Prin ce diferă (−3)^2 de −3^2?", "back": "(−3)^2 = 9, iar −3^2 = −9.", "n": [2]},
+{"front": "Cu ce este egal a^m · a^n?", "back": "a^{m+n}", "n": [3]},
+{"front": "Cu ce este egal (a^m)^n?", "back": "a^{m·n}", "n": [3]},
+{"front": "Ce verifici mai întâi când compari două puteri de numere întregi?", "back": "Semnul fiecărei puteri.", "n": [4]}
+],
+"quiz": [
+{"type": "mcq", "q": "Cum scrii ca putere produsul (−4) · (−4) · (−4) · (−4) · (−4)?", "options": ["(−4)^5", "−4 · 5", "5^{−4}", "(−4)^4"], "answer": 0, "why": "Sunt 5 factori egali cu −4.", "n": [0]},
+{"type": "fill", "q": "Calculați (−37)^0.", "answers": ["1"], "check": "(-37) ** 0", "why": "Orice număr nenul ridicat la puterea 0 dă 1.", "n": [1]},
+{"type": "fill", "q": "Calculați (−2)^5.", "answers": ["-32"], "check": "(-2) ** 5", "why": "Exponentul este impar: −2^5 = −32.", "n": [2]},
+{"type": "mcq", "q": "Calculați −7^2.", "options": ["49", "−14", "−49", "14"], "answer": 2, "check": "-(7 ** 2)", "why": "Fără paranteze, exponentul acționează numai asupra lui 7: −7^2 = −49.", "n": [2]},
+{"type": "fill", "q": "Calculați (−1)^{50} + (−1)^{33}.", "answers": ["0"], "check": "(-1) ** 50 + (-1) ** 33", "why": "1 + (−1) = 0.", "n": [2]},
+{"type": "mcq", "q": "Scris ca o singură putere, (−5)^6 · (−5)^3 este:", "options": ["(−5)^{18}", "25^9", "(−5)^3", "(−5)^9"], "answer": 3, "why": "La înmulțirea puterilor cu aceeași bază adunăm exponenții: 6 + 3 = 9.", "n": [3]},
+{"type": "match", "q": "Asociază fiecare calcul cu rezultatul scris ca putere.", "pairs": [["(−3)^8 : (−3)^2", "(−3)^6"], ["[(−3)^4]^3", "(−3)^{12}"], ["(−3)^4 · (−3)^3", "(−3)^7"], ["(−3)^5 · 2^5", "(−6)^5"]], "why": "Folosim regulile de calcul cu puteri.", "n": [3]},
+{"type": "fill", "q": "Aflați numărul natural n pentru care [(−6)^3]^4 : (−6)^n = (−6)^5.", "answers": ["7"], "check": "3 * 4 - 5", "why": "12 − n = 5, deci n = 7.", "n": [3]},
+{"type": "tf", "q": "(−4)^{10} < (−4)^{11}", "answer": false, "check": "(-4) ** 10 < (-4) ** 11", "why": "(−4)^{10} este pozitiv, iar (−4)^{11} este negativ.", "n": [4]},
+{"type": "mcq", "q": "Care dintre numerele următoare este cel mai mic?", "options": ["(−2)^6", "(−2)^7", "(−2)^3", "(−2)^0"], "answer": 1, "why": "Sunt negative (−2)^7 = −128 și (−2)^3 = −8. Dintre ele, −128 are modulul mai mare, deci este mai mic.", "n": [4]}
+]
+},
+{
+"id": "u3-l7", "number": 7,
+"title": "Calcule cu adunări și scăderi folosind proprietățile operațiilor",
+"section": "3.2 Operații cu numere întregi",
+"pages": "p. 81-82",
+"theory": [
+{"term": "Opusul unei sume", "kind": "property", "important": true,
+"text": "Opusul unei sume este egal cu suma opușilor termenilor: −(a + b) = (−a) + (−b) = −a − b. Explicația: −(a + b) = (−1) · (a + b), apoi aplicăm distributivitatea.",
+"examples": ["−(7 + 5) = −7 − 5 = −12", "−(−9 + 4) = 9 − 4 = 5"]},
+{"term": "Paranteza cu minus în față", "kind": "rule", "important": true,
+"text": "Când elimini o paranteză care are în față semnul **−**, **schimbi semnele tuturor termenilor** din paranteză. De exemplu, a − (b + c) = a − b − c și a − (b − c) = a − b + c.",
+"worked": [{"q": "Calculați 20 − (12 − 30 + 5).", "steps": ["Schimbăm toate semnele din paranteză: 20 − 12 + 30 − 5.", "20 − 12 = 8.", "8 + 30 = 38.", "38 − 5 = 33."]}]},
+{"term": "Paranteza cu plus în față și scrierea fără paranteze", "kind": "rule",
+"text": "Dacă în fața parantezei este **+**, termenii își **păstrează semnele**: a + (−b + c) = a − b + c. Pentru un singur număr în paranteză: +(+a) devine +a; +(−a) devine −a; −(+a) devine −a; −(−a) devine +a.",
+"worked": [{"q": "Calculați 14 + (−9) − (+11) − (−8).", "steps": ["Scriem fără paranteze: 14 − 9 − 11 + 8.", "Adunăm termenii cu plus: 14 + 8 = 22.", "Adunăm modulele termenilor cu minus: 9 + 11 = 20.", "22 − 20 = 2."]}]},
+{"term": "Gruparea convenabilă a termenilor", "kind": "tip",
+"text": "Într-o sumă poți schimba ordinea termenilor, dar fiecare termen se mută **împreună cu semnul lui**. Caută numere opuse, sume rotunde sau perechi care dau același rezultat.",
+"worked": [{"q": "Calculați 1 − 2 + 3 − 4 + … + 19 − 20.", "steps": ["Grupăm câte doi termeni: (1 − 2) + (3 − 4) + … + (19 − 20).", "Fiecare pereche este egală cu −1.", "Sunt 10 perechi, deci suma este −10."]}]}
+],
+"flashcards": [
+{"front": "Cu ce este egal −(a + b)?", "back": "−a − b", "n": [0]},
+{"front": "Ce se întâmplă când elimini o paranteză cu minus în față?", "back": "Toți termenii din paranteză își schimbă semnul.", "n": [1]},
+{"front": "Cu ce este egal a − (b − c)?", "back": "a − b + c", "n": [1]},
+{"front": "Ce se întâmplă când elimini o paranteză cu plus în față?", "back": "Termenii își păstrează semnele.", "n": [2]},
+{"front": "Cu ce este egal −(−a)?", "back": "+a", "n": [2]},
+{"front": "Ce trebuie să muți odată cu un termen când schimbi ordinea într-o sumă?", "back": "Semnul din fața lui.", "n": [3]}
+],
+"quiz": [
+{"type": "mcq", "q": "Cu ce este egal −(x + 9)?", "options": ["−x + 9", "x − 9", "−x − 9", "x + 9"], "answer": 2, "why": "Opusul unei sume este suma opușilor.", "n": [0]},
+{"type": "fill", "q": "Știind că a + b = −14, calculați (−a) + (−b).", "answers": ["14", "+14"], "check": "-(-14)", "why": "(−a) + (−b) = −(a + b) = −(−14) = 14.", "n": [0]},
+{"type": "mcq", "q": "Eliminând paranteza din x − (y − z), obținem:", "options": ["x − y − z", "x − y + z", "x + y − z", "x + y + z"], "answer": 1, "why": "Minusul din față schimbă semnele: y devine −y, iar −z devine +z.", "n": [1]},
+{"type": "fill", "q": "Calculați 8 − (15 − 27).", "answers": ["20", "+20"], "check": "8 - (15 - 27)", "why": "8 − 15 + 27 = 20.", "n": [1]},
+{"type": "tf", "q": "Pentru orice numere întregi x, y, z are loc egalitatea x + (−y + z) = x − y + z.", "answer": true, "why": "Plusul din fața parantezei nu schimbă semnele.", "n": [2]},
+{"type": "match", "q": "Asociază fiecare scriere cu forma fără paranteze.", "pairs": [["5 + (−a)", "5 − a"], ["5 − (−a)", "5 + a"], ["−5 + (+a)", "−5 + a"], ["−5 − (+a)", "−5 − a"]], "why": "Semne alăturate diferite dau minus, iar semne alăturate la fel dau plus.", "n": [2]},
+{"type": "fill", "q": "Calculați −23 + (−18) − (−40) + (+6).", "answers": ["5", "+5"], "check": "-23 + (-18) - (-40) + 6", "why": "−23 − 18 + 40 + 6 = −41 + 46 = 5.", "n": [2, 3]},
+{"type": "fill", "q": "Calculați 1 − 2 + 3 − 4 + … + 59 − 60.", "answers": ["-30"], "check": "(60 // 2) * (1 - 2)", "why": "Sunt 30 de perechi, fiecare egală cu −1.", "n": [3]},
+{"type": "mcq", "q": "Calculați 57 − 98 − 57 + 100.", "options": ["−2", "2", "198", "114"], "answer": 1, "check": "57 - 98 - 57 + 100", "why": "57 și −57 se anulează, apoi −98 + 100 = 2.", "n": [3]},
+{"type": "fill", "q": "Calculați 12 − [−7 + (3 − 10 + 4) − 5].", "answers": ["27", "+27"], "check": "12 - (-7 + (3 - 10 + 4) - 5)", "why": "3 − 10 + 4 = −3, apoi −7 − 3 − 5 = −15 și 12 − (−15) = 27.", "n": [1, 2]}
+]
+},
+{
+"id": "u3-l8", "number": 8,
+"title": "Ordinea efectuării operațiilor și folosirea parantezelor",
+"section": "3.2 Operații cu numere întregi",
+"pages": "p. 83-84",
+"theory": [
+{"term": "Ordinea operațiilor", "kind": "rule", "important": true,
+"text": "În ℤ ordinea este aceeași ca în ℕ. Mai întâi **puterile** (ordinul III), apoi **înmulțirile și împărțirile** (ordinul II), iar la final **adunările și scăderile** (ordinul I). Operațiile de același ordin se fac de la stânga la dreapta, în ordinea în care apar.",
+"examples": ["(−24) : 6 · (−2) = (−4) · (−2) = 8"],
+"worked": [{"q": "Calculați 6 − 4 · (−5) + (−18) : 3.", "steps": ["Înmulțirea și împărțirea: 4 · (−5) = −20 și (−18) : 3 = −6.", "Obținem 6 − (−20) + (−6).", "6 + 20 − 6 = 20."]}]},
+{"term": "Folosirea parantezelor", "kind": "method", "important": true,
+"text": "Calculează întâi ce este în parantezele **rotunde** ( ). După ce acestea dispar, parantezele **pătrate** [ ] devin rotunde, iar **acoladele** { } devin pătrate. Continui la fel până nu mai sunt paranteze. În interiorul fiecărei paranteze respecți ordinea operațiilor.",
+"worked": [{"q": "Calculați 2 · [7 − 3 · (10 − 48 : 4)].", "steps": ["În paranteza rotundă facem întâi împărțirea: 48 : 4 = 12.", "10 − 12 = −2.", "2 · (7 − 3 · (−2)) = 2 · (7 + 6).", "2 · 13 = 26."]}]},
+{"term": "Puteri care simplifică un calcul", "kind": "tip",
+"text": "Puterile se pot calcula la început sau pe parcurs. Uneori e mai ușor să nu calculezi numere mari, ci să aduci puterile la aceeași bază și să aplici regulile de calcul cu puteri.",
+"worked": [{"q": "Calculați (−8)^5 : 2^{13} − 7.", "steps": ["(−8)^5 = −8^5 = −(2^3)^5 = −2^{15}.", "−2^{15} : 2^{13} = −2^2 = −4.", "−4 − 7 = −11."]}]}
+],
+"flashcards": [
+{"front": "Ce operații se efectuează primele într-un calcul fără paranteze?", "back": "Ridicările la putere.", "n": [0]},
+{"front": "În ce ordine faci operațiile de același ordin?", "back": "De la stânga la dreapta.", "n": [0]},
+{"front": "Ce paranteze rezolvi primele?", "back": "Cele rotunde.", "n": [1]},
+{"front": "Ce devin parantezele pătrate după ce dispar cele rotunde?", "back": "Paranteze rotunde. Acoladele devin pătrate.", "n": [1]},
+{"front": "Când ajută să aduci puterile la aceeași bază?", "back": "Când numerele ar ieși foarte mari, dar se pot simplifica prin regulile de calcul cu puteri.", "n": [2]}
+],
+"quiz": [
+{"type": "mcq", "q": "Calculați 5 + 3 · (−4).", "options": ["−32", "−7", "17", "32"], "answer": 1, "check": "5 + 3 * (-4)", "why": "Întâi înmulțirea: 3 · (−4) = −12, apoi 5 − 12 = −7.", "n": [0]},
+{"type": "fill", "q": "Calculați (−60) : 5 · (−3).", "answers": ["36", "+36"], "check": "(-60) / 5 * (-3)", "why": "De la stânga la dreapta: −12 · (−3) = 36.", "n": [0]},
+{"type": "fill", "q": "Calculați −4^2 + (−3)^3 : 9.", "answers": ["-19"], "check": "-(4 ** 2) + (-3) ** 3 / 9", "why": "−16 + (−27) : 9 = −16 − 3 = −19.", "n": [0]},
+{"type": "mcq", "q": "Ce calcul se efectuează primul în 40 − 2 · [5 + 3 · (7 − 9)]?", "options": ["40 − 2", "5 + 3", "3 · 7", "7 − 9"], "answer": 3, "why": "Începem cu paranteza rotundă.", "n": [1]},
+{"type": "fill", "q": "Calculați 40 − 2 · [5 + 3 · (7 − 9)].", "answers": ["42", "+42"], "check": "40 - 2 * (5 + 3 * (7 - 9))", "why": "7 − 9 = −2; 5 + 3 · (−2) = −1; 40 − 2 · (−1) = 42.", "n": [1]},
+{"type": "mcq", "q": "Calculați −3 · {10 − [4 − (2 − 11)]}.", "options": ["−9", "9", "−69", "27"], "answer": 1, "check": "-3 * (10 - (4 - (2 - 11)))", "why": "2 − 11 = −9; 4 − (−9) = 13; 10 − 13 = −3; −3 · (−3) = 9.", "n": [1]},
+{"type": "fill", "q": "Calculați (−2)^{15} : (−2)^{12} − (−5)^2.", "answers": ["-33"], "check": "(-2) ** 15 / (-2) ** 12 - (-5) ** 2", "why": "(−2)^3 − 25 = −8 − 25 = −33.", "n": [2]},
+{"type": "fill", "q": "Calculați 9^4 : (−3)^7.", "answers": ["-3"], "check": "9 ** 4 / (-3) ** 7", "why": "9^4 = 3^8, iar (−3)^7 = −3^7. Câtul este −3.", "n": [2]},
+{"type": "tf", "q": "Calculul 24 : (−4) − 2 are rezultatul −4.", "answer": false, "check": "24 / (-4) - 2 == -4", "why": "Întâi împărțirea: −6 − 2 = −8. Scăderea nu se face înaintea împărțirii.", "n": [0]}
+]
+},
+{
+"id": "u3-l9", "number": 9,
+"title": "Ecuații în mulțimea numerelor întregi",
+"section": "3.3 Ecuații, inecuații și probleme în ℤ",
+"pages": "p. 85-88",
+"theory": [
+{"term": "Ecuație, soluție, mulțimea soluțiilor", "kind": "definition", "important": true,
+"text": "O **ecuație** este o egalitate cu o necunoscută x, în care vrem să aflăm valorile lui x dintr-o mulțime D, numită **domeniu**. O **soluție** este un număr din D care face egalitatea adevărată. A rezolva ecuația înseamnă să găsești **mulțimea S** a tuturor soluțiilor, iar S ⊂ D. Partea din stânga semnului = este **membrul stâng**, iar cea din dreapta este **membrul drept**.",
+"worked": [{"q": "Rezolvați ecuația x^2 = 4 · x, unde x ∈ D = {−4, 0, 2, 4}.", "steps": ["x = −4: 16 = −16, fals.", "x = 0: 0 = 0, adevărat.", "x = 2: 4 = 8, fals.", "x = 4: 16 = 16, adevărat.", "S = {0, 4}."]}]},
+{"term": "Ecuații echivalente și transformări", "kind": "rule", "important": true,
+"text": "Două ecuații sunt **echivalente** dacă au același domeniu și aceleași soluții. Obții o ecuație echivalentă dacă **aduni sau scazi** același număr întreg în ambii membri ori dacă **înmulțești sau împarți** ambii membri cu același număr întreg **nenul** (la împărțire, în ℤ, atunci când câturile sunt numere întregi).",
+"worked": [{"q": "Rezolvați în ℤ ecuația −4 · x + 7 = −21.", "steps": ["Scădem 7 din ambii membri: −4 · x = −28.", "Împărțim ambii membri la −4: x = 7.", "Verificare: −4 · 7 + 7 = −21.", "S = {7}."]}]},
+{"term": "Necunoscuta în ambii membri", "kind": "method",
+"text": "Adu termenii cu x într-un membru și numerele în celălalt, folosind transformările de mai sus. Dacă sunt paranteze, desfă-le mai întâi. La final verifică soluția în ecuația de la început.",
+"worked": [{"q": "Rezolvați în ℤ ecuația 3 · (x − 2) = x − 14.", "steps": ["Desfacem paranteza: 3x − 6 = x − 14.", "Scădem x din ambii membri: 2x − 6 = −14.", "Adunăm 6: 2x = −8.", "Împărțim la 2: x = −4, deci S = {−4}."]}]},
+{"term": "Domeniul contează", "kind": "property",
+"text": "Ecuația ax = b, cu a ≠ 0, are soluție în ℤ numai dacă |a| divide |b|, iar atunci x = b : a. Dacă schimbi domeniul, se poate schimba și mulțimea soluțiilor.",
+"examples": ["x + 5 = 2: în ℕ avem S = ∅, iar în ℤ avem S = {−3}", "2x = 7: în ℤ avem S = ∅"]},
+{"term": "Produs egal cu zero", "kind": "property",
+"text": "Dacă a și b sunt numere întregi și a · b = 0, atunci a = 0 sau b = 0. La fel pentru mai mulți factori: cel puțin unul este 0.",
+"worked": [{"q": "Rezolvați în ℤ ecuația (x + 6) · (x − 1) = 0.", "steps": ["x + 6 = 0 sau x − 1 = 0.", "x = −6 sau x = 1.", "S = {−6, 1}."]}]},
+{"term": "Ecuații cu modul", "kind": "method",
+"text": "Dacă a > 0, ecuația |x| = a are soluțiile a și −a. Dacă a = 0, singura soluție este 0. Dacă a < 0, nu există soluții. Când în modul este o expresie, ea poate fi egală cu a sau cu −a.",
+"worked": [{"q": "Rezolvați în ℤ ecuația |x − 3| = 5.", "steps": ["x − 3 = 5 sau x − 3 = −5.", "x = 8 sau x = −2.", "S = {−2, 8}."]}]}
+],
+"flashcards": [
+{"front": "Ce este o soluție a unei ecuații?", "back": "Un număr din domeniu care, pus în locul necunoscutei, face egalitatea adevărată.", "n": [0]},
+{"front": "Când sunt două ecuații echivalente?", "back": "Când au același domeniu și aceleași soluții.", "n": [1]},
+{"front": "Cu ce număr nu ai voie să înmulțești ambii membri, dacă vrei o ecuație echivalentă?", "back": "Cu 0.", "n": [1]},
+{"front": "Care este un ultim pas util după rezolvarea unei ecuații?", "back": "Verificarea soluției în ecuația inițială.", "n": [2]},
+{"front": "Când are ecuația ax = b (a ≠ 0) soluție în ℤ?", "back": "Când |a| divide |b|.", "n": [3]},
+{"front": "Ce deduci din a · b = 0?", "back": "a = 0 sau b = 0.", "n": [4]},
+{"front": "Câte soluții întregi are |x| = 9?", "back": "Două: −9 și 9.", "n": [5]}
+],
+"quiz": [
+{"type": "mcq", "q": "Care dintre ecuații are soluția x = −3?", "options": ["x + 8 = 11", "5 − x = 8", "2 · x = 6", "x − 3 = 0"], "answer": 1, "why": "5 − (−3) = 8, deci egalitatea este adevărată.", "n": [0]},
+{"type": "fill", "q": "Rezolvați în ℤ ecuația x − 9 = −15. Scrieți valoarea lui x.", "answers": ["-6"], "check": "-15 + 9", "why": "Adunăm 9 în ambii membri: x = −6.", "n": [1]},
+{"type": "fill", "q": "Rezolvați în ℤ ecuația −5 · x − 8 = 37. Scrieți valoarea lui x.", "answers": ["-9"], "check": "(37 + 8) / (-5)", "why": "−5x = 45, deci x = −9.", "n": [1]},
+{"type": "tf", "q": "Dacă înmulțim ambii membri ai unei ecuații cu 0, obținem întotdeauna o ecuație echivalentă.", "answer": false, "why": "Se obține 0 = 0, o egalitate adevărată pentru orice x. Factorul trebuie să fie nenul.", "n": [1]},
+{"type": "fill", "q": "Rezolvați în ℤ ecuația 5 · x + 4 = 2 · x − 17. Scrieți valoarea lui x.", "answers": ["-7"], "check": "(-17 - 4) / (5 - 2)", "why": "3x = −21, deci x = −7.", "n": [2]},
+{"type": "mcq", "q": "Care este mulțimea soluțiilor ecuației x + 10 = 6, cu x ∈ ℕ?", "options": ["{−4}", "{4}", "∅", "{16}"], "answer": 2, "why": "x = −4 nu este număr natural, deci în ℕ ecuația nu are soluții.", "n": [3]},
+{"type": "mcq", "q": "Care ecuație are soluție în ℤ?", "options": ["3 · x = −14", "−4 · x = 22", "6 · x = −42", "5 · x = 12"], "answer": 2, "why": "6 divide 42, deci x = −7. În celelalte cazuri câtul nu este întreg.", "n": [3]},
+{"type": "mcq", "q": "Care este mulțimea soluțiilor în ℤ ale ecuației (x − 5) · (x + 2) = 0?", "options": ["{−5, 2}", "{−2, 5}", "{5}", "{−2, −5}"], "answer": 1, "why": "x − 5 = 0 sau x + 2 = 0, deci x = 5 sau x = −2.", "n": [4]},
+{"type": "mcq", "q": "Care este mulțimea soluțiilor în ℤ ale ecuației |x + 4| = 6?", "options": ["{2}", "{−10, 2}", "{−2, 10}", "∅"], "answer": 1, "why": "x + 4 = 6 dă x = 2, iar x + 4 = −6 dă x = −10.", "n": [5]},
+{"type": "tf", "q": "Ecuația |x| + 8 = 3 nu are soluții în ℤ.", "answer": true, "why": "Ar însemna |x| = −5, dar modulul nu poate fi negativ.", "n": [5]}
+]
+},
+{
+"id": "u3-l10", "number": 10,
+"title": "Inecuații în mulțimea numerelor întregi",
+"section": "3.3 Ecuații, inecuații și probleme în ℤ",
+"pages": "p. 88-91",
+"theory": [
+{"term": "Inecuație și soluțiile ei", "kind": "definition", "important": true,
+"text": "O **inecuație** este o inegalitate (cu <, >, ≤ sau ≥) cu o necunoscută x dintr-un domeniu D. O **soluție** este un număr din D pentru care inegalitatea este adevărată. A rezolva inecuația înseamnă să afli mulțimea S a tuturor soluțiilor. Două inecuații sunt **echivalente** dacă au același domeniu și aceleași soluții.",
+"worked": [{"q": "Rezolvați inecuația x^2 > 5, unde x ∈ D = {−3, −1, 2, 4}.", "steps": ["x = −3: 9 > 5, adevărat.", "x = −1: 1 > 5, fals.", "x = 2: 4 > 5, fals.", "x = 4: 16 > 5, adevărat.", "S = {−3, 4}."]}]},
+{"term": "Adunarea și scăderea în inecuații", "kind": "rule",
+"text": "Poți aduna sau scădea același număr întreg în ambii membri, iar sensul inegalității **se păstrează**. În plus, două inegalități de același fel se pot aduna membru cu membru: dacă a ≤ b și c ≤ d, atunci a + c ≤ b + d.",
+"worked": [{"q": "Rezolvați în ℤ inecuația x + 7 < 2.", "steps": ["Scădem 7 din ambii membri: x < −5.", "S = {…, −8, −7, −6}."]}]},
+{"term": "Înmulțirea și împărțirea în inecuații", "kind": "rule", "important": true,
+"text": "Dacă înmulțești sau împarți ambii membri cu un număr **pozitiv**, sensul inegalității **se păstrează**. Dacă înmulțești sau împarți cu un număr **negativ**, sensul **se inversează**: < devine >, iar ≤ devine ≥. La împărțire, în ℤ, folosești regula atunci când câturile sunt întregi.",
+"examples": ["2 < 5, dar 2 · (−3) > 5 · (−3), adică −6 > −15"],
+"worked": [{"q": "Rezolvați în ℤ inecuația −3 · x + 2 ≤ 14.", "steps": ["Scădem 2: −3x ≤ 12.", "Împărțim la −3 și inversăm sensul: x ≥ −4.", "S = {−4, −3, −2, −1, 0, …}."]}]},
+{"term": "Soluții întregi și domeniu", "kind": "method",
+"text": "După ce ajungi la o formă simplă, de exemplu x > −3, alegi numai numerele din domeniu. O inecuație poate avea o infinitate de soluții în ℤ, dar un număr finit în altă mulțime. Dacă ai două condiții, soluțiile trebuie să le respecte **pe amândouă**.",
+"worked": [{"q": "Aflați numerele naturale x pentru care 2 · x − 3 < 6.", "steps": ["2x < 9.", "Căutăm numere naturale cu dublul mai mic decât 9.", "Cum 2 · 4 = 8 < 9, iar 2 · 5 = 10 > 9, obținem S = {0, 1, 2, 3, 4}."]}],
+"figure": "axa-numere"},
+{"term": "Inecuații cu modul", "kind": "method",
+"text": "Pentru un număr natural a ≠ 0, |x| < a înseamnă că x este la o distanță de origine mai mică decât a, adică −a < x < a. La fel, |x| ≤ a înseamnă −a ≤ x ≤ a.",
+"worked": [{"q": "Aflați numerele întregi x pentru care |x| < 3.", "steps": ["−3 < x < 3.", "S = {−2, −1, 0, 1, 2}."]}]}
+],
+"flashcards": [
+{"front": "Ce este o inecuație?", "back": "O inegalitate cu o necunoscută, pentru care căutăm valorile din domeniu care o fac adevărată.", "n": [0]},
+{"front": "Ce se întâmplă cu sensul inegalității când aduni același număr în ambii membri?", "back": "Se păstrează.", "n": [1]},
+{"front": "Ce se întâmplă când împarți o inecuație la un număr negativ?", "back": "Sensul inegalității se inversează.", "n": [2]},
+{"front": "Ce se întâmplă când înmulțești o inecuație cu un număr pozitiv?", "back": "Sensul inegalității se păstrează.", "n": [2]},
+{"front": "Care sunt soluțiile din ℤ_{−} ale inecuației x > −4?", "back": "−3, −2 și −1.", "n": [3]},
+{"front": "Ce înseamnă |x| ≤ 6?", "back": "−6 ≤ x ≤ 6", "n": [4]}
+],
+"quiz": [
+{"type": "mcq", "q": "Care număr este soluție a inecuației x + 9 < 4?", "options": ["−5", "−4", "−6", "0"], "answer": 2, "why": "−6 + 9 = 3 < 4. Pentru x = −5 obținem −5 + 9 = 4, iar 4 < 4 este fals.", "n": [0, 1]},
+{"type": "mcq", "q": "Care sunt soluțiile inecuației x − 6 > −10, cu x ∈ ℤ?", "options": ["numerele întregi mai mari decât −4", "numerele întregi mai mici decât −4", "numerele întregi mai mari decât −16", "numai numărul −3"], "answer": 0, "why": "Adunăm 6 în ambii membri și obținem x > −4.", "n": [1]},
+{"type": "tf", "q": "Dacă a < b, atunci a · (−2) < b · (−2).", "answer": false, "why": "Înmulțirea cu un număr negativ inversează sensul: a · (−2) > b · (−2).", "n": [2]},
+{"type": "mcq", "q": "Din −5 · x < 35 rezultă:", "options": ["x < −7", "x > −7", "x > 7", "x < 7"], "answer": 1, "why": "Împărțim la −5 și inversăm sensul: x > −7.", "n": [2]},
+{"type": "fill", "q": "Care este cel mai mare număr întreg x pentru care 4 · x + 5 ≤ 29?", "answers": ["6"], "check": "(29 - 5) // 4", "why": "4x ≤ 24, deci x ≤ 6.", "n": [2]},
+{"type": "fill", "q": "Care este cel mai mic număr întreg x pentru care −2 · x ≤ 18?", "answers": ["-9"], "check": "18 / (-2)", "why": "Împărțim la −2 și inversăm sensul: x ≥ −9.", "n": [2]},
+{"type": "mcq", "q": "Care este mulțimea soluțiilor inecuației x + 2 ≤ 5, cu x ∈ ℕ?", "options": ["{0, 1, 2, 3}", "{1, 2, 3}", "{0, 1, 2}", "{3}"], "answer": 0, "why": "x ≤ 3, iar numerele naturale care respectă condiția sunt 0, 1, 2 și 3.", "n": [3]},
+{"type": "fill", "q": "Câte numere întregi x verifică în același timp x ≥ −5 și x < 3?", "answers": ["8"], "check": "3 - (-5)", "why": "Sunt −5, −4, −3, −2, −1, 0, 1 și 2.", "n": [3]},
+{"type": "fill", "q": "Câte numere întregi x verifică |x| < 6?", "answers": ["11"], "check": "2 * 6 - 1", "why": "Sunt numerele de la −5 la 5: în total 11.", "n": [4]},
+{"type": "classify", "q": "Care numere sunt soluții ale inecuației |x| ≤ 3?", "categories": ["soluție", "nu este soluție"], "items": [{"t": "−4", "c": 1}, {"t": "−3", "c": 0}, {"t": "0", "c": 0}, {"t": "2", "c": 0}, {"t": "5", "c": 1}], "why": "Soluțiile întregi sunt numerele de la −3 până la 3.", "n": [4]}
+]
+},
+{
+"id": "u3-l11", "number": 11,
+"title": "Probleme care se rezolvă cu ecuații sau inecuații",
+"section": "3.3 Ecuații, inecuații și probleme în ℤ",
+"pages": "p. 91-92",
+"theory": [
+{"term": "Etapele rezolvării unei probleme", "kind": "method", "important": true,
+"text": "1) Stabilești **necunoscuta** și scrii în limbaj matematic legăturile dintre mărimi. 2) Scrii **ecuația** sau **inecuația**. 3) O **rezolvi**. 4) **Interpretezi** soluția, ținând cont de domeniul în care o cauți. 5) Formulezi **concluzia**. Este util să verifici rezultatul în textul problemei.",
+"worked": [{"q": "Dacă la triplul unui număr întreg adunăm 17, obținem −10. Care este numărul?", "steps": ["Notăm numărul cu x.", "Scriem ecuația: 3x + 17 = −10.", "3x = −27, deci x = −9.", "Verificare: 3 · (−9) + 17 = −10.", "Numărul este −9."]}]},
+{"term": "Din cuvinte în limbaj matematic", "kind": "tip",
+"text": "Dacă x este un număr întreg: dublul lui este 2 · x; „cu 5 mai mare decât x” este x + 5; „cu 5 mai mic decât x” este x − 5; opusul lui este −x. „De trei ori mai mic” arată o împărțire la 3, iar „cu 3 mai mic” arată o scădere.",
+"worked": [{"q": "Ioana are cu 3 ani mai mult decât Vlad, iar împreună au 27 de ani. Câți ani are Vlad?", "steps": ["Notăm vârsta lui Vlad cu x. Ioana are x + 3 ani.", "x + (x + 3) = 27.", "2x + 3 = 27, deci 2x = 24 și x = 12.", "Vlad are 12 ani, iar Ioana are 15 ani: 12 + 15 = 27."]}]},
+{"term": "Numere întregi consecutive", "kind": "method",
+"text": "Două numere întregi consecutive diferă prin 1. Trei numere consecutive se pot scrie x, x + 1, x + 2. Uneori e mai comod să notezi numărul din mijloc cu x: x − 1, x, x + 1.",
+"worked": [{"q": "Suma a trei numere întregi consecutive este −24. Aflați numerele.", "steps": ["Le notăm x − 1, x, x + 1.", "Suma este 3x, deci 3x = −24.", "x = −8.", "Numerele sunt −9, −8 și −7."]}]},
+{"term": "Probleme cu inecuații", "kind": "method", "important": true,
+"text": "Expresia **cel puțin** se scrie cu ≥, iar **cel mult** cu ≤. „Mai mult de” se scrie cu >, iar „mai puțin de” cu <. Când soluția trebuie să fie un număr întreg, alegi cu atenție primul sau ultimul număr care respectă inegalitatea.",
+"worked": [{"q": "Andrei are 40 de lei și vrea o minge de 125 de lei. În 4 săptămâni pune deoparte aceeași sumă, un număr întreg de lei. Care este cea mai mică sumă săptămânală care îi ajunge?", "steps": ["Notăm suma săptămânală cu x.", "40 + 4x ≥ 125.", "4x ≥ 85.", "4 · 21 = 84 este prea puțin, iar 4 · 22 = 88 ajunge.", "Trebuie să economisească cel puțin 22 de lei pe săptămână."]}]}
+],
+"flashcards": [
+{"front": "Care este primul pas într-o problemă rezolvată cu o ecuație?", "back": "Stabilești necunoscuta și o notezi, de exemplu cu x.", "n": [0]},
+{"front": "De ce interpretezi soluția la final?", "back": "Ca să vezi dacă se află în domeniul cerut și dacă se potrivește cu problema.", "n": [0]},
+{"front": "Cum scrii „cu 7 mai mic decât x”?", "back": "x − 7", "n": [1]},
+{"front": "Cum scrii trei numere întregi consecutive?", "back": "x, x + 1, x + 2 (sau x − 1, x, x + 1).", "n": [2]},
+{"front": "Ce semn corespunde expresiei „cel puțin”?", "back": "≥", "n": [3]},
+{"front": "Ce semn corespunde expresiei „cel mult”?", "back": "≤", "n": [3]}
+],
+"quiz": [
+{"type": "fill", "q": "Dacă înmulțim un număr întreg cu −4, obținem același rezultat ca atunci când îl adunăm cu 35. Care este numărul?", "answers": ["-7"], "check": "35 / (-4 - 1)", "why": "−4x = x + 35, deci −5x = 35 și x = −7.", "n": [0]},
+{"type": "mcq", "q": "„Dublul unui număr întreg x, micșorat cu 8, este egal cu opusul numărului.” Care ecuație corespunde?", "options": ["2x − 8 = x", "2x − 8 = −x", "2 · (x − 8) = −x", "8 − 2x = −x"], "answer": 1, "why": "Dublul micșorat cu 8 este 2x − 8, iar opusul lui x este −x.", "n": [0, 1]},
+{"type": "match", "q": "Asociază fiecare formulare cu expresia potrivită.", "pairs": [["triplul lui x", "3 · x"], ["cu 3 mai mare decât x", "x + 3"], ["cu 3 mai mic decât x", "x − 3"], ["opusul lui x", "−x"]], "why": "Atenție la diferența dintre „de 3 ori” și „cu 3”.", "n": [1]},
+{"type": "fill", "q": "Mara și Radu au împreună 96 de lei. Mara are de 3 ori mai mulți bani decât Radu. Câți lei are Radu?", "answers": ["24"], "check": "96 / (3 + 1)", "why": "x + 3x = 96, deci 4x = 96 și x = 24.", "n": [0, 1]},
+{"type": "fill", "q": "Suma a cinci numere întregi consecutive este −60. Care este cel mai mic dintre ele?", "answers": ["-14"], "check": "-60 / 5 - 2", "why": "Numărul din mijloc este −60 : 5 = −12. Numerele sunt −14, −13, −12, −11, −10.", "n": [2]},
+{"type": "mcq", "q": "Suma a patru numere întregi consecutive este −18. Care sunt numerele?", "options": ["−6, −5, −4, −3", "−5, −4, −3, −2", "3, 4, 5, 6", "−7, −6, −5, −4"], "answer": 0, "why": "x + (x + 1) + (x + 2) + (x + 3) = −18, deci 4x = −24 și x = −6.", "n": [2]},
+{"type": "mcq", "q": "„Dublul numărului întreg x, adunat cu 5, este cel mult 19.” Care inecuație corespunde?", "options": ["2x + 5 < 19", "2x + 5 ≥ 19", "2x + 5 ≤ 19", "2 · (x + 5) ≤ 19"], "answer": 2, "why": "„Cel mult 19” înseamnă mai mic sau egal cu 19.", "n": [3]},
+{"type": "fill", "q": "O elevă are 30 de lei și vrea un rucsac de 110 lei. În 3 luni economisește aceeași sumă, un număr întreg de lei. Câți lei trebuie să pună deoparte lunar, cel puțin?", "answers": ["27"], "check": "(110 - 30 + 3 - 1) // 3", "why": "30 + 3x ≥ 110, deci 3x ≥ 80. Cum 3 · 26 = 78 nu ajunge, iar 3 · 27 = 81 ajunge, x = 27.", "n": [3]},
+{"type": "tf", "q": "Într-o problemă în care x reprezintă numărul de elevi dintr-o clasă, x = −25 poate fi răspunsul.", "answer": false, "why": "Un număr de elevi trebuie să fie număr natural. Soluția se interpretează ținând cont de domeniu.", "n": [0]}
+]
+}
+]
+}

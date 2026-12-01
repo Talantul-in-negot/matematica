@@ -1,0 +1,2228 @@
+{
+ "unit": {
+  "id": "u2",
+  "number": 2,
+  "title": "Rapoarte. Proporții",
+  "summary": "Compari mărimi cu ajutorul rapoartelor, lucrezi cu proporții și procente, organizezi date și calculezi probabilități."
+ },
+ "lessons": [
+  {
+   "id": "u2-l1",
+   "number": 1,
+   "title": "Rapoarte",
+   "section": "2.1 Rapoarte. Proporții. Regula de trei simplă",
+   "pages": "p. 37-40",
+   "theory": [
+    {
+     "term": "Raportul a două numere",
+     "kind": "definition",
+     "important": true,
+     "text": "Raportul dintre numărul a și numărul b, cu b ≠ 0, se scrie {{a//b}} și înseamnă câtul a : b. Numerele a și b sunt **termenii raportului**, iar rezultatul împărțirii este **valoarea raportului**. Ordinea contează: raportul dintre a și b nu este același lucru cu raportul dintre b și a.",
+     "examples": [
+      "Raportul dintre 12 și 4 este {{12//4}}, iar valoarea lui este 3.",
+      "Raportul dintre 3 și 4 este {{3//4}}, iar valoarea lui este 0,75."
+     ],
+     "worked": [
+      {
+       "q": "Scrieți raportul dintre numerele 14 și 35 și aflați valoarea lui.",
+       "steps": [
+        "Primul număr se scrie sus, al doilea jos: {{14//35}}",
+        "Simplificăm cu 7: {{14//35}} = {{2//5}}",
+        "Valoarea raportului este 2 : 5 = 0,4"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Raport procentual",
+     "kind": "definition",
+     "text": "Un raport de forma {{p//100}} se numește **raport procentual**. Se notează p% și se citește „p la sută” sau „p procente”. Orice raport poate fi scris ca raport procentual, de obicei prin amplificare sau simplificare, până când numitorul devine 100.",
+     "examples": [
+      "{{1//4}} = {{25//100}} = 25%",
+      "{{60//200}} = {{30//100}} = 30%"
+     ],
+     "worked": [
+      {
+       "q": "Scrieți {{7//20}} ca raport procentual.",
+       "steps": [
+        "Căutăm numitorul 100: 20 · 5 = 100",
+        "Amplificăm cu 5: {{7//20}} = {{35//100}}",
+        "{{35//100}} = 35%"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Raportul a două mărimi de același fel",
+     "kind": "rule",
+     "important": true,
+     "text": "Raportul a două mărimi este raportul numerelor care le exprimă măsurile. Dacă mărimile sunt **de același fel** (două lungimi, două mase, două durate), măsurile trebuie scrise în **aceeași unitate de măsură**. Rezultatul este un număr fără unitate și arată de câte ori o mărime este mai mare sau mai mică decât cealaltă.",
+     "worked": [
+      {
+       "q": "Aflați raportul dintre 40 cm și 2 m.",
+       "steps": [
+        "Folosim aceeași unitate: 2 m = 200 cm",
+        "Raportul este {{40//200}}",
+        "{{40//200}} = {{1//5}}"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Raportul a două mărimi diferite",
+     "kind": "definition",
+     "text": "Raportul a două mărimi **diferite**, care depind una de alta, dă o mărime nouă, cu unitatea ei de măsură. De exemplu, dacă un mobil parcurge distanța d în timpul t, **viteza medie** este v = {{d//t}}. Pentru d în kilometri și t în ore obținem km/h; pentru d în metri și t în secunde obținem m/s.",
+     "examples": [
+      "100 m în 20 s: viteza medie este {{100//20}} = 5 m/s."
+     ],
+     "worked": [
+      {
+       "q": "O mașină parcurge 150 km în 2 ore și 30 de minute. Aflați viteza medie.",
+       "steps": [
+        "Scriem timpul în ore: 2 h 30 min = 2,5 h",
+        "v = {{150//2,5}}",
+        "v = 60 km/h"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Valoarea raportului nu se schimbă",
+     "kind": "property",
+     "text": "Dacă fracția care reprezintă un raport se **amplifică** sau se **simplifică** cu un număr nenul, valoarea raportului rămâne aceeași.",
+     "examples": [
+      "{{6//8}} = {{3//4}} = {{30//40}} = 0,75"
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce este raportul dintre numerele a și b, cu b ≠ 0?",
+     "back": "{{a//b}}, adică valoarea câtului a : b.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Cum se numesc numerele a și b din raportul {{a//b}}?",
+     "back": "Termenii raportului.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce înseamnă p%?",
+     "back": "Raportul procentual {{p//100}}.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Ce faci înainte de a scrie raportul a două lungimi?",
+     "back": "Le exprimi în aceeași unitate de măsură.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Care este formula vitezei medii?",
+     "back": "v = {{d//t}} (distanța împărțită la timp).",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Ce se întâmplă cu valoarea unui raport când îl amplifici sau îl simplifici?",
+     "back": "Nu se schimbă (numărul folosit trebuie să fie nenul).",
+     "n": [
+      4
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Care este raportul dintre numărul 5 și numărul 8?",
+     "options": [
+      "{{5//8}}",
+      "{{8//5}}",
+      "{{5//13}}",
+      "{{3//8}}"
+     ],
+     "answer": 0,
+     "check": "5/8",
+     "why": "Primul număr numit este deasupra liniei de fracție, al doilea dedesubt.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Scrieți, ca fracție ireductibilă, valoarea raportului dintre numerele 18 și 24.",
+     "answers": [
+      "3/4"
+     ],
+     "exact": true,
+     "check": "18/24",
+     "why": "{{18//24}} se simplifică cu 6 și devine {{3//4}}.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "În raportul {{7//11}}, cum se numesc numerele 7 și 11?",
+     "options": [
+      "termenii raportului",
+      "valorile raportului",
+      "mezii raportului",
+      "factorii raportului"
+     ],
+     "answer": 0,
+     "why": "Numerele care formează un raport sunt termenii lui.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Raportul {{3//20}} se scrie sub forma p%. Cât este p?",
+     "answers": [
+      "15"
+     ],
+     "check": "3*100/20",
+     "why": "Amplificăm cu 5: {{3//20}} = {{15//100}} = 15%.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care este raportul dintre 30 cm și 1,5 m?",
+     "options": [
+      "{{1//5}}",
+      "20",
+      "5",
+      "{{1//50}}"
+     ],
+     "answer": 0,
+     "check": "30/150",
+     "why": "1,5 m = 150 cm, deci raportul este {{30//150}} = {{1//5}}.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Scrieți, ca fracție ireductibilă, raportul dintre 45 de minute și 2 ore.",
+     "answers": [
+      "3/8"
+     ],
+     "exact": true,
+     "check": "45/(2*60)",
+     "why": "2 ore = 120 de minute, iar {{45//120}} = {{3//8}}.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Un tren parcurge 210 km în 2 ore și 30 de minute. Care este viteza lui medie, în km/h?",
+     "answers": [
+      "84"
+     ],
+     "check": "210/2.5",
+     "why": "2 h 30 min = 2,5 h, iar 210 : 2,5 = 84.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "classify",
+     "q": "Grupează perechile de mărimi.",
+     "categories": [
+      "de același fel",
+      "diferite"
+     ],
+     "items": [
+      {
+       "t": "5 m și 30 cm",
+       "c": 0
+      },
+      {
+       "t": "2 kg și 500 g",
+       "c": 0
+      },
+      {
+       "t": "120 km și 2 h",
+       "c": 1
+      },
+      {
+       "t": "30 lei și 4 kg",
+       "c": 1
+      },
+      {
+       "t": "40 min și 1 h",
+       "c": 0
+      }
+     ],
+     "why": "De același fel sunt două lungimi, două mase sau două durate, chiar dacă au unități diferite.",
+     "n": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Dacă amplificăm raportul {{4//9}} cu 7, valoarea lui devine de 7 ori mai mare.",
+     "answer": false,
+     "check": "(4*7)/(9*7) == 7*(4/9)",
+     "why": "La amplificare se înmulțesc ambii termeni, deci valoarea rămâne aceeași.",
+     "n": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-l2",
+   "number": 2,
+   "title": "Proporții",
+   "section": "2.1 Rapoarte. Proporții. Regula de trei simplă",
+   "pages": "p. 40-43",
+   "theory": [
+    {
+     "term": "Proporția",
+     "kind": "definition",
+     "important": true,
+     "text": "**Proporția** este egalitatea a două rapoarte: {{a//b}} = {{c//d}}, unde a, b, c, d sunt numere nenule, numite **termenii proporției**. Numerele a și d sunt **extremii**, iar b și c sunt **mezii**.",
+     "examples": [
+      "{{2//5}} = {{6//15}} este o proporție: extremii sunt 2 și 15, mezii sunt 5 și 6."
+     ]
+    },
+    {
+     "term": "Proprietatea fundamentală a proporției",
+     "kind": "theorem",
+     "important": true,
+     "text": "În orice proporție, **produsul extremilor este egal cu produsul mezilor**. Este adevărat și invers: pentru numere nenule, dacă a · d = b · c, atunci se poate scrie proporția {{a//b}} = {{c//d}}. Pe scurt: {{a//b}} = {{c//d}} ⇔ a · d = b · c.",
+     "examples": [
+      "Din 3 · 14 = 7 · 6 obținem proporția {{3//7}} = {{6//14}}."
+     ],
+     "worked": [
+      {
+       "q": "Formează rapoartele {{4//6}} și {{10//15}} o proporție?",
+       "steps": [
+        "Calculăm 4 · 15 = 60",
+        "Calculăm 6 · 10 = 60",
+        "Produsele sunt egale, deci {{4//6}} = {{10//15}} este o proporție."
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Aflarea unui termen necunoscut",
+     "kind": "method",
+     "important": true,
+     "text": "Dacă știi trei termeni ai unei proporții, îl poți afla pe al patrulea.\n**Un extrem** = produsul mezilor : celălalt extrem.\n**Un mez** = produsul extremilor : celălalt mez.",
+     "worked": [
+      {
+       "q": "Aflați x din {{x//8}} = {{3,5//4}}.",
+       "steps": [
+        "x este extrem",
+        "x = {{8 · 3,5//4}}",
+        "x = {{28//4}} = 7"
+       ]
+      },
+      {
+       "q": "Aflați y din {{10//y}} = {{4//18}}.",
+       "steps": [
+        "y este mez",
+        "y = {{10 · 18//4}}",
+        "y = {{180//4}} = 45"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Proporții derivate cu aceiași termeni",
+     "kind": "rule",
+     "text": "Din proporția {{a//b}} = {{c//d}} obținem alte proporții, cu aceiași termeni:\n• schimbăm **mezii** între ei: {{a//c}} = {{b//d}};\n• schimbăm **extremii** între ei: {{d//b}} = {{c//a}};\n• **inversăm** ambele rapoarte: {{b//a}} = {{d//c}}.",
+     "examples": [
+      "Din {{2//3}} = {{8//12}} obținem {{2//8}} = {{3//12}}, {{12//3}} = {{8//2}} și {{3//2}} = {{12//8}}."
+     ]
+    },
+    {
+     "term": "Proporții derivate cu termeni modificați",
+     "kind": "rule",
+     "text": "Din {{a//b}} = {{c//d}} mai obținem:\n• {{a+b//b}} = {{c+d//d}} și {{a//a+b}} = {{c//c+d}};\n• {{a−b//b}} = {{c−d//d}} și {{a//a−b}} = {{c//c−d}}, dacă a > b și c > d;\n• {{a//b}} = {{a+c//b+d}};\n• {{a//b}} = {{a−c//b−d}}, dacă a > c și b > d.\nPutem și să amplificăm un singur raport cu un număr m ≠ 0 sau să înmulțim cu m ambii numărători (ori ambii numitori).",
+     "worked": [
+      {
+       "q": "Știind că {{x//y}} = {{2//5}}, calculați {{x+y//y}} și {{y−x//y}}.",
+       "steps": [
+        "Adunăm numitorul la numărător în ambele rapoarte: {{x+y//y}} = {{2+5//5}} = {{7//5}}",
+        "Inversăm proporția: {{y//x}} = {{5//2}}",
+        "Cum y > x, folosim forma cu diferența: {{y//y−x}} = {{5//5−2}} = {{5//3}}",
+        "Inversăm din nou: {{y−x//y}} = {{3//5}}"
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce este o proporție?",
+     "back": "Egalitatea a două rapoarte.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "În {{a//b}} = {{c//d}}, care sunt extremii și care sunt mezii?",
+     "back": "Extremii: a și d. Mezii: b și c.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Care este proprietatea fundamentală a proporției?",
+     "back": "Produsul extremilor este egal cu produsul mezilor: a · d = b · c.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Cum afli un extrem necunoscut?",
+     "back": "Împarți produsul mezilor la celălalt extrem.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Cum afli un mez necunoscut?",
+     "back": "Împarți produsul extremilor la celălalt mez.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Ce obții din {{a//b}} = {{c//d}} dacă schimbi mezii între ei?",
+     "back": "{{a//c}} = {{b//d}}",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Dacă {{a//b}} = {{c//d}}, cu ce este egal {{a+b//b}}?",
+     "back": "Cu {{c+d//d}}.",
+     "n": [
+      4
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "În proporția {{4//10}} = {{6//15}}, care sunt mezii?",
+     "options": [
+      "10 și 6",
+      "4 și 15",
+      "4 și 6",
+      "10 și 15"
+     ],
+     "answer": 0,
+     "why": "În {{a//b}} = {{c//d}}, mezii sunt b și c, adică aici 10 și 6.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care pereche de rapoarte formează o proporție?",
+     "options": [
+      "{{3//8}} și {{9//24}}",
+      "{{2//5}} și {{4//15}}",
+      "{{5//6}} și {{10//18}}",
+      "{{4//7}} și {{7//4}}"
+     ],
+     "answer": 0,
+     "why": "3 · 24 = 72 și 8 · 9 = 72. La celelalte perechi, cele două produse sunt diferite.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Se știe că {{a//7}} = {{9//b}}, cu a și b nenule. Cât este a · b?",
+     "answers": [
+      "63"
+     ],
+     "check": "7*9",
+     "why": "Produsul extremilor a · b este egal cu produsul mezilor 7 · 9 = 63.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Din egalitatea 3 · 20 = 5 · 12 se poate forma proporția {{3//5}} = {{12//20}}.",
+     "answer": true,
+     "check": "3/5 == 12/20",
+     "why": "3 și 20 sunt extremii, iar 5 și 12 sunt mezii.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Aflați x din proporția {{x//12}} = {{5//4}}.",
+     "answers": [
+      "15"
+     ],
+     "check": "12*5/4",
+     "why": "x este extrem: x = 12 · 5 : 4 = 15.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Aflați y din proporția {{8//y}} = {{6//21}}.",
+     "options": [
+      "28",
+      "{{16//7}}",
+      "{{63//4}}",
+      "23"
+     ],
+     "answer": 0,
+     "check": "8*21/6",
+     "why": "y este mez: y = 8 · 21 : 6 = 28.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Aflați x din proporția {{0,4//x}} = {{2//15}}.",
+     "answers": [
+      "3"
+     ],
+     "check": "0.4*15/2",
+     "why": "x = 0,4 · 15 : 2 = 6 : 2 = 3.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Ce proporție obținem din {{a//b}} = {{c//d}} dacă schimbăm mezii între ei?",
+     "options": [
+      "{{a//c}} = {{b//d}}",
+      "{{a//d}} = {{b//c}}",
+      "{{a//c}} = {{d//b}}",
+      "{{b//a}} = {{c//d}}"
+     ],
+     "answer": 0,
+     "why": "Mezii b și c își schimbă locurile, iar extremii a și d rămân pe loc.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Știind că {{x//y}} = {{3//8}}, scrieți ca fracție ireductibilă valoarea raportului {{x+y//y}}.",
+     "answers": [
+      "11/8"
+     ],
+     "exact": true,
+     "check": "(3+8)/8",
+     "why": "{{x+y//y}} = {{3+8//8}} = {{11//8}}.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "match",
+     "q": "Știind că {{x//y}} = {{2//5}}, asociază fiecare raport cu valoarea lui.",
+     "pairs": [
+      [
+       "{{x+y//y}}",
+       "{{7//5}}"
+      ],
+      [
+       "{{y−x//y}}",
+       "{{3//5}}"
+      ],
+      [
+       "{{y//x}}",
+       "{{5//2}}"
+      ],
+      [
+       "{{x//x+y}}",
+       "{{2//7}}"
+      ]
+     ],
+     "why": "Folosim proporțiile derivate; o verificare rapidă se poate face cu x = 2 și y = 5.",
+     "n": [
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-l3",
+   "number": 3,
+   "title": "Șir de rapoarte egale",
+   "section": "2.1 Rapoarte. Proporții. Regula de trei simplă",
+   "pages": "p. 44-45",
+   "theory": [
+    {
+     "term": "Șir de rapoarte egale",
+     "kind": "definition",
+     "important": true,
+     "text": "Trei sau mai multe rapoarte care au **aceeași valoare** formează un **șir de rapoarte egale**: {{a_1//b_1}} = {{a_2//b_2}} = {{a_3//b_3}} = … = {{a_n//b_n}}, unde toți numitorii sunt nenuli.",
+     "examples": [
+      "{{1//3}} = {{2//6}} = {{5//15}} = {{20//60}}"
+     ]
+    },
+    {
+     "term": "Metoda cu valoarea comună k",
+     "kind": "method",
+     "important": true,
+     "text": "Notăm cu **k** valoarea comună a rapoartelor. Dacă {{a//m}} = {{b//n}} = k, atunci a = m · k și b = n · k. Înlocuim aceste scrieri în informația din problemă (o diferență, o sumă etc.) și aflăm k.",
+     "worked": [
+      {
+       "q": "Aflați a și b știind că {{a//3}} = {{b//7}} și b − a = 24.",
+       "steps": [
+        "{{a//3}} = {{b//7}} = k, deci a = 3 · k și b = 7 · k",
+        "7 · k − 3 · k = 24, deci 4 · k = 24",
+        "k = 6",
+        "a = 18 și b = 42"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Proprietatea șirului de rapoarte egale",
+     "kind": "property",
+     "important": true,
+     "text": "Într-un șir de rapoarte egale, dacă adunăm toți numărătorii și, separat, toți numitorii, obținem un raport egal cu cele din șir:\n{{a_1//b_1}} = {{a_2//b_2}} = … = {{a_n//b_n}} = {{a_1 + a_2 + … + a_n//b_1 + b_2 + … + b_n}}\n(suma numitorilor trebuie să fie nenulă). Proprietatea ajută mult când știi **suma** numerelor.",
+     "worked": [
+      {
+       "q": "Aflați x, y, z știind că {{x//3}} = {{y//4}} = {{z//5}} și x + y + z = 96.",
+       "steps": [
+        "{{x//3}} = {{y//4}} = {{z//5}} = {{x + y + z//3 + 4 + 5}}",
+        "{{96//12}} = 8",
+        "x = 3 · 8 = 24",
+        "y = 4 · 8 = 32",
+        "z = 5 · 8 = 40"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Completarea termenilor necunoscuți",
+     "kind": "method",
+     "text": "Alege din șir raportul în care cunoști **ambii termeni**. Apoi formează, pe rând, câte o proporție între el și fiecare raport care are un termen necunoscut.",
+     "worked": [
+      {
+       "q": "Aflați x, y, z din {{2//7}} = {{x//21}} = {{8//y}} = {{z//35}}.",
+       "steps": [
+        "Din {{2//7}} = {{x//21}} obținem x = 2 · 21 : 7 = 6",
+        "Din {{2//7}} = {{8//y}} obținem y = 7 · 8 : 2 = 28",
+        "Din {{2//7}} = {{z//35}} obținem z = 2 · 35 : 7 = 10"
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce este un șir de rapoarte egale?",
+     "back": "Trei sau mai multe rapoarte care au aceeași valoare.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Dacă {{a//5}} = k, cum scrii numărul a?",
+     "back": "a = 5 · k",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Cu ce raport sunt egale rapoartele dintr-un șir de rapoarte egale?",
+     "back": "Cu suma numărătorilor supra suma numitorilor (dacă suma numitorilor este nenulă).",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Știi suma numerelor dintr-un șir de rapoarte egale. Ce folosești?",
+     "back": "Proprietatea șirului: aduni numărătorii și, separat, numitorii.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Cum completezi termenii necunoscuți dintr-un șir?",
+     "back": "Formezi proporții cu raportul în care cunoști ambii termeni.",
+     "n": [
+      3
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "tf",
+     "q": "{{2//3}} = {{6//9}} = {{10//15}} este un șir de rapoarte egale.",
+     "answer": true,
+     "check": "2/3 == 6/9 and 2/3 == 10/15",
+     "why": "{{6//9}} și {{10//15}} se simplifică amândouă la {{2//3}}.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care raport poate continua șirul de rapoarte egale {{3//4}} = {{9//12}}?",
+     "options": [
+      "{{15//20}}",
+      "{{13//14}}",
+      "{{12//15}}",
+      "{{4//3}}"
+     ],
+     "answer": 0,
+     "check": "3/4",
+     "why": "{{15//20}} se simplifică cu 5 și devine {{3//4}}. Dacă aduni același număr la ambii termeni, valoarea se poate schimba.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Dacă {{x//2}} = {{y//3}} = {{z//7}} = k, care scriere este corectă?",
+     "options": [
+      "x = 2 · k, y = 3 · k, z = 7 · k",
+      "x = {{k//2}}, y = {{k//3}}, z = {{k//7}}",
+      "x = k + 2, y = k + 3, z = k + 7",
+      "x = 7 · k, y = 3 · k, z = 2 · k"
+     ],
+     "answer": 0,
+     "why": "Din {{x//2}} = k rezultă x = 2 · k, și la fel pentru y și z.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Se știe că {{a//5}} = {{b//8}} și b − a = 21. Aflați a.",
+     "answers": [
+      "35"
+     ],
+     "check": "5*21/(8-5)",
+     "why": "a = 5k și b = 8k, deci 3k = 21, k = 7 și a = 35.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Se știe că {{a//4}} = {{b//9}} = 6. Calculați a + b.",
+     "answers": [
+      "78"
+     ],
+     "check": "4*6 + 9*6",
+     "why": "a = 4 · 6 = 24 și b = 9 · 6 = 54.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Se știe că {{x//m}} = {{y//n}} = {{z//p}} = {{2//7}} și m + n + p ≠ 0. Cât este {{x+y+z//m+n+p}}?",
+     "options": [
+      "{{2//7}}",
+      "{{6//7}}",
+      "{{2//21}}",
+      "{{7//2}}"
+     ],
+     "answer": 0,
+     "check": "2/7",
+     "why": "Raportul sumelor este egal cu fiecare raport din șir.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Se știe că {{a//2}} = {{b//5}} = {{c//9}} și a + b + c = 80. Aflați c.",
+     "answers": [
+      "45"
+     ],
+     "check": "9*80/(2+5+9)",
+     "why": "Valoarea comună este {{80//16}} = 5, deci c = 9 · 5 = 45.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Dacă {{x//4}} = {{y//6}} și x + y = 50, atunci x = 25.",
+     "answer": false,
+     "check": "4*50/(4+6) == 25",
+     "why": "Valoarea comună este {{50//10}} = 5, deci x = 20 și y = 30.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "În șirul {{4//9}} = {{x//27}} = {{20//y}}, calculați x + y.",
+     "answers": [
+      "57"
+     ],
+     "check": "4*27/9 + 9*20/4",
+     "why": "x = 4 · 27 : 9 = 12 și y = 9 · 20 : 4 = 45, deci x + y = 57.",
+     "n": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-l4",
+   "number": 4,
+   "title": "Mărimi direct și invers proporționale",
+   "section": "2.1 Rapoarte. Proporții. Regula de trei simplă",
+   "pages": "p. 46-48",
+   "theory": [
+    {
+     "term": "Mărimi direct proporționale",
+     "kind": "definition",
+     "important": true,
+     "text": "Două mărimi sunt **direct proporționale** dacă cresc sau scad în același timp, **de același număr de ori**. Dacă una se dublează, și cealaltă se dublează. Atenție: nu este de ajuns ca amândouă să crească.",
+     "examples": [
+      "La același preț pe kilogram, cantitatea de mere și suma plătită.",
+      "La o viteză care nu se schimbă, timpul de mers și distanța parcursă."
+     ]
+    },
+    {
+     "term": "Proporționalitate directă între mulțimi",
+     "kind": "definition",
+     "important": true,
+     "text": "O **mulțime ordonată** are elementele scrise într-o ordine stabilită. Mulțimile ordonate {a_1, a_2, …, a_n} și {b_1, b_2, …, b_n} sunt în relație de **proporționalitate directă** dacă se poate forma șirul de rapoarte egale {{a_1//b_1}} = {{a_2//b_2}} = … = {{a_n//b_n}} = k. Valoarea comună k, nenulă, se numește **coeficient de proporționalitate**.",
+     "worked": [
+      {
+       "q": "Sunt în proporționalitate directă mulțimile {3, 5, 9} și {12, 20, 36}?",
+       "steps": [
+        "{{3//12}} = {{1//4}}",
+        "{{5//20}} = {{1//4}}",
+        "{{9//36}} = {{1//4}}",
+        "Da, iar coeficientul de proporționalitate este k = {{1//4}}."
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Mărimi invers proporționale",
+     "kind": "definition",
+     "important": true,
+     "text": "Două mărimi sunt **invers proporționale** dacă, atunci când una **crește** de un număr de ori, cealaltă **scade** de același număr de ori.",
+     "examples": [
+      "Pentru același drum, viteza și timpul: la viteză dublă, timpul se înjumătățește.",
+      "Pentru aceeași lucrare, numărul de muncitori și numărul de zile (dacă toți lucrează în același ritm)."
+     ]
+    },
+    {
+     "term": "Șirul de produse egale",
+     "kind": "property",
+     "important": true,
+     "text": "Mulțimile ordonate {a_1, a_2, …, a_n} și {b_1, b_2, …, b_n} sunt în relație de **proporționalitate inversă** dacă a_1 · b_1 = a_2 · b_2 = … = a_n · b_n. De exemplu, „x și y sunt invers proporționale cu 4 și 5” înseamnă 4 · x = 5 · y.",
+     "examples": [
+      "{2, 3, 8} și {12, 8, 3}: 2 · 12 = 3 · 8 = 8 · 3 = 24"
+     ],
+     "worked": [
+      {
+       "q": "Aflați numerele a, b, c invers proporționale cu 2, 3 și 4, dacă a + b + c = 130.",
+       "steps": [
+        "2 · a = 3 · b = 4 · c = k",
+        "a = {{k//2}}, b = {{k//3}}, c = {{k//4}}",
+        "Aducem la numitorul 12: {{6 · k//12}} + {{4 · k//12}} + {{3 · k//12}} = 130",
+        "{{13 · k//12}} = 130, deci k = 120",
+        "a = 60, b = 40, c = 30"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Numere direct proporționale cu numere date",
+     "kind": "method",
+     "text": "„Numerele a, b, c sunt direct proporționale cu m, n, p” înseamnă {{a//m}} = {{b//n}} = {{c//p}}. De aici rezolvi cu valoarea comună k sau cu proprietatea șirului de rapoarte egale.",
+     "worked": [
+      {
+       "q": "Aflați trei numere direct proporționale cu 2, 5 și 8, a căror sumă este 105.",
+       "steps": [
+        "{{a//2}} = {{b//5}} = {{c//8}} = k",
+        "a + b + c = 2 · k + 5 · k + 8 · k = 15 · k",
+        "15 · k = 105, deci k = 7",
+        "a = 14, b = 35, c = 56"
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Când sunt două mărimi direct proporționale?",
+     "back": "Când cresc sau scad în același timp de același număr de ori.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce condiție verifică mulțimile ordonate în proporționalitate directă?",
+     "back": "Rapoartele elementelor corespunzătoare sunt egale.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Ce este coeficientul de proporționalitate?",
+     "back": "Valoarea comună, nenulă, k a rapoartelor.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Când sunt două mărimi invers proporționale?",
+     "back": "Când una crește de un număr de ori, iar cealaltă scade de același număr de ori.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Ce condiție verifică mulțimile ordonate în proporționalitate inversă?",
+     "back": "Produsele elementelor corespunzătoare sunt egale.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Cum scrii că a și b sunt invers proporționale cu 3 și 7?",
+     "back": "3 · a = 7 · b",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Cum scrii că a și b sunt direct proporționale cu 3 și 7?",
+     "back": "{{a//3}} = {{b//7}}",
+     "n": [
+      4
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "classify",
+     "q": "Ce fel de proporționalitate este între mărimi?",
+     "categories": [
+      "directă",
+      "inversă"
+     ],
+     "items": [
+      {
+       "t": "cantitate și cost (același preț)",
+       "c": 0
+      },
+      {
+       "t": "viteză și timp (același drum)",
+       "c": 1
+      },
+      {
+       "t": "muncitori și zile (aceeași lucrare)",
+       "c": 1
+      },
+      {
+       "t": "timp și drum (aceeași viteză)",
+       "c": 0
+      },
+      {
+       "t": "latura și perimetrul pătratului",
+       "c": 0
+      },
+      {
+       "t": "robinete identice și timp de umplere",
+       "c": 1
+      }
+     ],
+     "why": "La proporționalitatea directă mărimile cresc împreună de același număr de ori; la cea inversă, una crește, iar cealaltă scade de același număr de ori.",
+     "n": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Vârsta unui copil și înălțimea lui sunt mărimi direct proporționale.",
+     "answer": false,
+     "why": "La o vârstă de două ori mai mare, copilul nu este de două ori mai înalt.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care pereche de mulțimi ordonate este în relație de proporționalitate directă?",
+     "options": [
+      "{2, 5, 8} și {6, 15, 24}",
+      "{2, 5, 8} și {5, 8, 11}",
+      "{3, 4, 6} și {8, 6, 4}",
+      "{1, 2, 3} și {1, 4, 9}"
+     ],
+     "answer": 0,
+     "why": "{{2//6}} = {{5//15}} = {{8//24}} = {{1//3}}.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Mulțimile {4, 6, 14} și {10, 15, 35} sunt în proporționalitate directă. Cât este k, dacă rapoartele se scriu cu elementele primei mulțimi la numărător?",
+     "options": [
+      "{{2//5}}",
+      "{{5//2}}",
+      "6",
+      "{{2//3}}"
+     ],
+     "answer": 0,
+     "check": "4/10",
+     "why": "{{4//10}} = {{6//15}} = {{14//35}} = {{2//5}}.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Un drum se parcurge în 6 ore. În câte ore se parcurge același drum cu o viteză de 3 ori mai mare?",
+     "answers": [
+      "2"
+     ],
+     "check": "6/3",
+     "why": "Viteza și timpul sunt invers proporționale, deci timpul scade de 3 ori.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Mulțimile ordonate {2, 4, 10} și {30, 15, 6} sunt în relație de proporționalitate inversă.",
+     "answer": true,
+     "check": "2*30 == 4*15 == 10*6",
+     "why": "Toate cele trei produse sunt egale cu 60.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Numerele a și b sunt invers proporționale cu 4 și 5. Ce egalitate este adevărată?",
+     "options": [
+      "4 · a = 5 · b",
+      "{{a//4}} = {{b//5}}",
+      "a · b = 4 · 5",
+      "a + 4 = b + 5"
+     ],
+     "answer": 0,
+     "why": "La proporționalitatea inversă, produsele elementelor corespunzătoare sunt egale.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Numerele x și y sunt invers proporționale cu 6 și 9. Aflați y dacă x = 12.",
+     "answers": [
+      "8"
+     ],
+     "check": "6*12/9",
+     "why": "6 · x = 9 · y, deci 72 = 9 · y și y = 8.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Numerele a și b sunt invers proporționale cu 2 și 5, iar a + b = 63. Aflați a.",
+     "answers": [
+      "45"
+     ],
+     "check": "63*5/(2+5)",
+     "why": "Din 2 · a = 5 · b rezultă {{a//5}} = {{b//2}} = {{63//7}} = 9, deci a = 45.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Trei numere direct proporționale cu 3, 4 și 8 au suma 90. Care este cel mai mare dintre ele?",
+     "answers": [
+      "48"
+     ],
+     "check": "8*90/(3+4+8)",
+     "why": "k = 90 : 15 = 6, iar cel mai mare număr este 8 · 6 = 48.",
+     "n": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-l5",
+   "number": 5,
+   "title": "Regula de trei simplă",
+   "section": "2.1 Rapoarte. Proporții. Regula de trei simplă",
+   "pages": "p. 49-51",
+   "theory": [
+    {
+     "term": "Regula de trei simplă",
+     "kind": "definition",
+     "important": true,
+     "text": "**Regula de trei simplă** este o tehnică prin care afli o valoare necunoscută a unei mărimi, când știi că aceasta este direct sau invers proporțională cu altă mărime. Cunoști trei valori și o calculezi pe a patra. Primul pas: **stabilești felul proporționalității**."
+    },
+    {
+     "term": "Scrierea schematică a datelor",
+     "kind": "method",
+     "text": "Dacă prima mărime ia valorile a_1 și a_2, iar a doua ia valorile b_1 și x, datele se scriu pe două rânduri:\na_1 ……… b_1\na_2 ……… x\nPe aceeași coloană pui valori ale **aceleiași mărimi**, în **aceeași unitate de măsură**.",
+     "examples": [
+      "3 kg ……… 21 lei\n5 kg ……… x lei"
+     ]
+    },
+    {
+     "term": "Mărimi direct proporționale",
+     "kind": "rule",
+     "important": true,
+     "text": "Se formează proporția {{a_1//b_1}} = {{a_2//x}}, deci x = {{a_2 · b_1//a_1}}. În schemă: înmulțești numerele de pe **diagonală** și împarți la al treilea.",
+     "worked": [
+      {
+       "q": "4 kg de portocale costă 28 de lei. Cât costă 11 kg?",
+       "steps": [
+        "Cantitatea și costul sunt direct proporționale",
+        "4 kg ……… 28 lei",
+        "11 kg ……… x lei",
+        "x = {{11 · 28//4}} = 77 (lei)"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Mărimi invers proporționale",
+     "kind": "rule",
+     "important": true,
+     "text": "Produsele de pe cele două rânduri sunt egale: a_1 · b_1 = a_2 · x, deci x = {{a_1 · b_1//a_2}}. În schemă: înmulțești numerele de pe **rândul complet** și împarți la al treilea.",
+     "worked": [
+      {
+       "q": "8 muncitori termină o lucrare în 15 zile. În câte zile o termină 12 muncitori, în același ritm?",
+       "steps": [
+        "Numărul de muncitori și timpul sunt invers proporționale",
+        "8 muncitori ……… 15 zile",
+        "12 muncitori ……… x zile",
+        "x = {{8 · 15//12}} = 10 (zile)"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Probleme în mai mulți pași",
+     "kind": "tip",
+     "text": "Când situația se schimbă pe parcurs, împarte problema în pași: afli **cât s-a făcut** deja, apoi **cât a mai rămas** și, la final, cât timp trebuie în noile condiții. La fiecare pas verifici din nou felul proporționalității.",
+     "worked": [
+      {
+       "q": "4 robinete identice umplu un bazin în 30 de minute. După 15 minute în care curg toate, se închid 3 robinete. Cât mai trebuie să curgă robinetul rămas?",
+       "steps": [
+        "În 15 minute s-a umplut {{15//30}} = {{1//2}} din bazin",
+        "Numărul de robinete și timpul sunt invers proporționale: un singur robinet umple tot bazinul în 4 · 30 = 120 de minute",
+        "Pentru jumătatea rămasă are nevoie de 120 : 2 = 60 de minute"
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "La ce folosește regula de trei simplă?",
+     "back": "La aflarea unei a patra valori, când știi trei valori a două mărimi direct sau invers proporționale.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Care este primul pas când aplici regula de trei simplă?",
+     "back": "Stabilești dacă mărimile sunt direct sau invers proporționale.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce pui pe aceeași coloană în schemă?",
+     "back": "Valori ale aceleiași mărimi, în aceeași unitate de măsură.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Schema a_1 … b_1 și a_2 … x, mărimi direct proporționale. Cât este x?",
+     "back": "x = {{a_2 · b_1//a_1}}",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Schema a_1 … b_1 și a_2 … x, mărimi invers proporționale. Cât este x?",
+     "back": "x = {{a_1 · b_1//a_2}}",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Cum rezolvi o problemă în care unele robinete se închid pe parcurs?",
+     "back": "Pe pași: afli partea deja umplută, partea rămasă, apoi timpul necesar în noile condiții.",
+     "n": [
+      4
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Care este primul pas când rezolvi o problemă cu regula de trei simplă?",
+     "options": [
+      "stabilim dacă mărimile sunt direct sau invers proporționale",
+      "adunăm toate numerele din problemă",
+      "înmulțim întotdeauna numerele de pe diagonală",
+      "împărțim cel mai mare număr la cel mai mic"
+     ],
+     "answer": 0,
+     "why": "Calculul diferă după felul proporționalității.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Regula de trei simplă se folosește numai pentru mărimi direct proporționale.",
+     "answer": false,
+     "why": "Se folosește și pentru mărimi invers proporționale, cu alt calcul.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Avem schema: 5 caiete ……… 35 lei și 8 caiete ……… x lei. Cum îl calculăm corect pe x?",
+     "options": [
+      "x = {{8 · 35//5}}",
+      "x = {{5 · 35//8}}",
+      "x = {{5 · 8//35}}",
+      "x = 35 + (8 − 5)"
+     ],
+     "answer": 0,
+     "why": "Numărul de caiete și costul sunt direct proporționale: se înmulțesc numerele de pe diagonală și se împarte la al treilea.",
+     "n": [
+      1,
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "5 m de stofă costă 120 de lei. Câți lei costă 8 m din aceeași stofă?",
+     "answers": [
+      "192"
+     ],
+     "check": "8*120/5",
+     "why": "Mărimi direct proporționale: x = 8 · 120 : 5 = 192.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "O mașină consumă 18 litri de benzină la 300 km. Câți litri consumă la 450 km, în aceleași condiții?",
+     "answers": [
+      "27"
+     ],
+     "check": "450*18/300",
+     "why": "Distanța și consumul sunt direct proporționale: 450 · 18 : 300 = 27.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "12 zidari ridică un zid în 10 zile. În câte zile l-ar ridica 15 zidari, lucrând în același ritm?",
+     "answers": [
+      "8"
+     ],
+     "check": "12*10/15",
+     "why": "Mărimi invers proporționale: 12 · 10 : 15 = 8.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Cu viteza medie de 70 km/h, un autocar parcurge un drum în 3 ore. Ce viteză medie, în km/h, îi trebuie ca să parcurgă același drum în 2 ore și 30 de minute?",
+     "options": [
+      "84",
+      "{{175//3}}",
+      "100",
+      "75"
+     ],
+     "answer": 0,
+     "check": "70*3/2.5",
+     "why": "2 h 30 min = 2,5 h. Viteza și timpul sunt invers proporționale: 70 · 3 : 2,5 = 84.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "6 pompe identice golesc un rezervor în 4 ore. Atunci 3 astfel de pompe îl golesc în 2 ore.",
+     "answer": false,
+     "check": "6*4/3 == 2",
+     "why": "Cu de 2 ori mai puține pompe este nevoie de un timp de 2 ori mai mare: 8 ore.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "match",
+     "q": "Asociază fiecare situație cu valoarea lui x (la durate, lucrarea este aceeași și ritmul nu se schimbă).",
+     "pairs": [
+      [
+       "2 pixuri: 6 lei; 7 pixuri: x lei",
+       "21"
+      ],
+      [
+       "2 pompe: 6 h; 3 pompe: x h",
+       "4"
+      ],
+      [
+       "3 kg: 12 lei; 5 kg: x lei",
+       "20"
+      ],
+      [
+       "5 oameni: 8 zile; 4 oameni: x zile",
+       "10"
+      ]
+     ],
+     "why": "Pixurile și kilogramele sunt direct proporționale cu prețul; pompele și oamenii sunt invers proporționali cu timpul.",
+     "n": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "3 robinete identice umplu un bazin în 40 de minute. După 20 de minute în care curg toate, se închid 2 robinete. Câte minute mai trebuie să curgă robinetul rămas ca să umple bazinul?",
+     "answers": [
+      "60"
+     ],
+     "check": "(1 - 20/40) * (3*40)",
+     "why": "S-a umplut jumătate. Un robinet umple singur bazinul în 120 de minute, deci jumătatea rămasă în 60 de minute.",
+     "n": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-l6",
+   "number": 6,
+   "title": "Procente. Rapoarte în viața cotidiană",
+   "section": "2.1 Rapoarte. Proporții. Regula de trei simplă",
+   "pages": "p. 52-55",
+   "theory": [
+    {
+     "term": "p% dintr-un număr",
+     "kind": "rule",
+     "important": true,
+     "text": "A calcula **p% din a** înseamnă a calcula {{p//100}} · a. Regula este aceeași și când a este o fracție.",
+     "examples": [
+      "20% din {{3//4}} este {{20//100}} · {{3//4}} = {{3//20}}"
+     ],
+     "worked": [
+      {
+       "q": "Calculați 35% din 260.",
+       "steps": [
+        "{{35//100}} · 260",
+        "= {{35 · 260//100}} = {{9100//100}}",
+        "= 91"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Legătura dintre p, a și b",
+     "kind": "method",
+     "important": true,
+     "text": "Dacă numărul b reprezintă p% din numărul a, atunci {{p//100}} = {{b//a}}. Când știi două dintre numere, îl afli pe al treilea:\n• b = {{p//100}} · a (partea);\n• p = {{b//a}} · 100 (procentul);\n• a = {{b//p}} · 100 (întregul).",
+     "worked": [
+      {
+       "q": "Cât la sută din 72 reprezintă 18?",
+       "steps": [
+        "p = {{18//72}} · 100",
+        "p = {{1//4}} · 100 = 25",
+        "18 reprezintă 25% din 72."
+       ]
+      },
+      {
+       "q": "15% dintr-un număr este 42. Care este numărul?",
+       "steps": [
+        "a = {{42//15}} · 100",
+        "a = 4200 : 15 = 280"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Concentrația unei soluții",
+     "kind": "definition",
+     "important": true,
+     "text": "Când dizolvi o substanță în apă obții o **soluție**. **Concentrația** este raportul dintre masa substanței dizolvate și masa **întregii soluții**, de obicei scris ca procent: arată câte grame de substanță sunt în 100 g de soluție. Masa soluției = masa substanței + masa apei.",
+     "worked": [
+      {
+       "q": "Dizolvăm 30 g de sare în 170 g de apă. Ce concentrație are soluția?",
+       "steps": [
+        "Masa soluției: 30 + 170 = 200 (g)",
+        "c = {{30//200}} = {{15//100}}",
+        "c = 15%"
+       ]
+      },
+      {
+       "q": "Câtă sare adăugăm în 400 g de soluție cu concentrația 10%, ca să ajungem la 20%?",
+       "steps": [
+        "La început avem 10% din 400 g = 40 g de sare",
+        "Adăugăm x g de sare: {{40 + x//400 + x}} = {{1//5}}",
+        "Cu proporții derivate (scădem numărătorul din numitor): {{40 + x//360}} = {{1//4}}",
+        "40 + x = 90, deci x = 50 (g)"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Titlul unui aliaj",
+     "kind": "definition",
+     "text": "Un **aliaj** se obține topind împreună mai multe materiale, de obicei metale. **Titlul** unui aliaj este raportul dintre masa metalului prețios și masa **întregului aliaj**. Se scrie ca număr zecimal sau ca procent și arată câte grame de metal prețios sunt în 100 g de aliaj.",
+     "worked": [
+      {
+       "q": "Topim 45 g de aur cu 15 g de cupru. Care este titlul aliajului?",
+       "steps": [
+        "Masa aliajului: 45 + 15 = 60 (g)",
+        "T = {{45//60}} = {{3//4}}",
+        "T = 0,75, adică 75%"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Scara unei hărți",
+     "kind": "definition",
+     "important": true,
+     "text": "**Scara unei hărți** este raportul dintre distanța de pe hartă și distanța corespunzătoare din teren, ambele în **aceeași unitate**. De obicei se scrie cu numărătorul 1, de exemplu 1 : 200 000. Aceasta arată că distanțele de pe hartă sunt de 200 000 de ori mai mici decât în teren. 1 km = 100 000 cm.",
+     "worked": [
+      {
+       "q": "Pe o hartă la scara 1 : 200 000, distanța dintre două sate este de 7 cm. Cât este în teren?",
+       "steps": [
+        "1 cm pe hartă ……… 200 000 cm în teren",
+        "7 cm pe hartă ……… x cm în teren",
+        "x = 7 · 200 000 = 1 400 000 (cm)",
+        "1 400 000 cm = 14 km"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Raportul de aur și șirul lui Fibonacci",
+     "kind": "tip",
+     "text": "**Raportul de aur**, notat φ, este aproximativ 1,618 și apare în artă, în arhitectură și în natură. Îl obținem când împărțim un segment în două părți astfel încât raportul dintre partea mare și partea mică să fie egal cu raportul dintre tot segmentul și partea mare. În **șirul lui Fibonacci**, 1, 1, 2, 3, 5, 8, 13, …, fiecare termen, începând cu al treilea, este suma celor doi dinaintea lui."
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Cum calculezi p% din a?",
+     "back": "{{p//100}} · a",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "b reprezintă p% din a. Cum afli întregul a?",
+     "back": "a = {{b//p}} · 100",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "b reprezintă p% din a. Cum afli procentul p?",
+     "back": "p = {{b//a}} · 100",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Ce raport este concentrația unei soluții?",
+     "back": "Masa substanței dizolvate împărțită la masa întregii soluții.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Ce raport este titlul unui aliaj?",
+     "back": "Masa metalului prețios împărțită la masa întregului aliaj.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Ce este scara unei hărți?",
+     "back": "Raportul dintre distanța pe hartă și distanța din teren, în aceeași unitate.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "front": "Cu cât este aproximativ egal raportul de aur?",
+     "back": "φ ≈ 1,618",
+     "n": [
+      5
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "fill",
+     "q": "Calculați 15% din 340.",
+     "answers": [
+      "51"
+     ],
+     "check": "15*340/100",
+     "why": "{{15//100}} · 340 = 51.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Cât este 40% din {{5//8}}?",
+     "options": [
+      "{{1//4}}",
+      "{{25//16}}",
+      "25",
+      "{{41//40}}"
+     ],
+     "answer": 0,
+     "check": "40/100*5/8",
+     "why": "{{40//100}} · {{5//8}} = {{2//5}} · {{5//8}} = {{1//4}}.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Ce procent din 150 reprezintă 36? Scrieți numărul, fără semnul %.",
+     "answers": [
+      "24"
+     ],
+     "check": "36/150*100",
+     "why": "p = {{36//150}} · 100 = 24.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "30% dintr-un număr este 48. Care este numărul?",
+     "answers": [
+      "160"
+     ],
+     "check": "48*100/30",
+     "why": "a = 48 : 30 · 100 = 160.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Dizolvăm 24 g de zahăr în 176 g de apă. Care este concentrația soluției, în procente? Scrieți numai numărul.",
+     "answers": [
+      "12"
+     ],
+     "check": "24/(24+176)*100",
+     "why": "Soluția are 200 g, iar {{24//200}} = 12%. Se împarte la masa soluției, nu la masa apei.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "match",
+     "q": "Asociază fiecare noțiune cu raportul care o descrie.",
+     "pairs": [
+      [
+       "concentrația",
+       "substanță : soluție"
+      ],
+      [
+       "titlul",
+       "metal prețios : aliaj"
+      ],
+      [
+       "scara hărții",
+       "pe hartă : în teren"
+      ]
+     ],
+     "why": "La concentrație și la titlu se împarte la masa întregului amestec; la scară, ambele distanțe au aceeași unitate.",
+     "n": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Un aliaj conține 90 g de argint și 30 g de cupru. Care este titlul lui (pentru argint), scris ca număr zecimal?",
+     "answers": [
+      "0,75",
+      "0.75"
+     ],
+     "exact": true,
+     "check": "90/(90+30)",
+     "why": "Aliajul are 120 g, iar 90 : 120 = 0,75.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Pe o hartă la scara 1 : 500 000, două orașe sunt la 3 cm unul de altul. Care este distanța în teren?",
+     "options": [
+      "15 km",
+      "150 km",
+      "1,5 km",
+      "1500 km"
+     ],
+     "answer": 0,
+     "check": "3*500000/100000",
+     "why": "3 · 500 000 = 1 500 000 cm = 15 km.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "O distanță de 24 km din teren apare pe hartă ca un segment de 8 cm. Scara hărții este 1 : n. Cât este n?",
+     "answers": [
+      "300000"
+     ],
+     "check": "24*100000/8",
+     "why": "24 km = 2 400 000 cm, iar 2 400 000 : 8 = 300 000.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "În șirul lui Fibonacci 1, 1, 2, 3, 5, 8, 13, …, termenul care urmează după 13 este 20.",
+     "answer": false,
+     "check": "8+13 == 20",
+     "why": "Se adună ultimii doi termeni: 8 + 13 = 21.",
+     "n": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-l7",
+   "number": 7,
+   "title": "Reprezentarea datelor prin grafice",
+   "section": "2.2 Elemente de organizare a datelor",
+   "pages": "p. 56-60",
+   "theory": [
+    {
+     "term": "Elementele unui studiu statistic",
+     "kind": "definition",
+     "text": "Într-un studiu statistic, grupul de persoane sau de obiecte studiat se numește **populație statistică**, iar numărul total al membrilor ei este **efectivul total**. Ce studiem la ei se numește **caracteristică** sau **variabilă**. Ceea ce poate lua variabila (numere sau însușiri) sunt **valorile** ei.",
+     "examples": [
+      "Studiu: fructul preferat de cei 25 de elevi ai unei clase. Populația: elevii clasei; efectivul: 25; variabila: fructul preferat; valori: mărul, banana, căpșuna."
+     ]
+    },
+    {
+     "term": "Frecvența absolută. Tabelul de frecvențe",
+     "kind": "definition",
+     "important": true,
+     "text": "**Frecvența absolută** a unei valori este numărul de apariții ale acelei valori. Într-un **tabel de frecvențe**, fiecare valoare are alături frecvența ei. Suma tuturor frecvențelor absolute este egală cu efectivul total.",
+     "worked": [
+      {
+       "q": "Numărul de frați ai unor elevi este: 1, 0, 2, 1, 1, 3, 0, 1, 2, 1. Faceți tabelul de frecvențe.",
+       "steps": [
+        "Valorile sunt: 0, 1, 2, 3",
+        "Frecvențe: 0 apare de 2 ori, 1 apare de 5 ori, 2 apare de 2 ori, 3 apare o dată",
+        "Verificare: 2 + 5 + 2 + 1 = 10 elevi"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Frecvența relativă",
+     "kind": "definition",
+     "important": true,
+     "text": "**Frecvența relativă** a unei valori este raportul dintre frecvența ei absolută și efectivul total. De obicei se scrie ca procent. Suma tuturor frecvențelor relative este 1, adică 100%. Dacă rotunjești procentele, verifică din nou suma lor.",
+     "worked": [
+      {
+       "q": "Din 25 de elevi, 8 preferă bananele. Care este frecvența relativă?",
+       "steps": [
+        "{{8//25}}",
+        "Amplificăm cu 4: {{32//100}}",
+        "Frecvența relativă este 32%."
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Diagrama cu bare",
+     "kind": "method",
+     "text": "Datele se pot arăta prin **bare** verticale sau orizontale, câte una pentru fiecare valoare. **Lungimea barei este direct proporțională cu frecvența** valorii. La barele orizontale, valorile se trec pe axa verticală, iar frecvențele pe axa orizontală. Dintr-o privire vezi ce valoare apare cel mai des și care cel mai rar.",
+     "examples": [
+      "Dacă frecvența 2 are o bară de 1 cm, atunci frecvența 6 are o bară de 3 cm."
+     ]
+    },
+    {
+     "term": "Diagrama circulară",
+     "kind": "method",
+     "important": true,
+     "text": "**Diagrama circulară** este un disc împărțit în sectoare, câte unul pentru fiecare valoare. Măsura unghiului (și a arcului) unui sector este **direct proporțională cu frecvența**. Tot discul înseamnă 360°, adică efectivul total sau 100%.",
+     "worked": [
+      {
+       "q": "Din 24 de elevi, 4 vin la școală cu bicicleta. Ce unghi are sectorul lor?",
+       "steps": [
+        "24 de elevi ……… 360°",
+        "4 elevi ……… x°",
+        "x = {{4 · 360//24}} = 60",
+        "Sectorul are un unghi de 60°."
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Media unui set de date numerice",
+     "kind": "definition",
+     "important": true,
+     "text": "**Media** unui set de date numerice este **media aritmetică** a tuturor datelor: le aduni pe toate și împarți la numărul lor. În tabelul de frecvențe, înmulțești fiecare valoare cu frecvența ei, aduni produsele și împarți la efectivul total. De regulă, media se scrie cu două zecimale exacte. Dacă valorile sunt însușiri (de exemplu, culori), **nu există medie**.",
+     "worked": [
+      {
+       "q": "Cărți citite într-o vacanță: valorile 0, 1, 2, 3, 4 au frecvențele 2, 5, 7, 4, 2. Care este media?",
+       "steps": [
+        "Efectivul: 2 + 5 + 7 + 4 + 2 = 20",
+        "Suma: 0 · 2 + 1 · 5 + 2 · 7 + 3 · 4 + 4 · 2 = 39",
+        "Media: 39 : 20 = 1,95"
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce este efectivul total?",
+     "back": "Numărul total al membrilor populației statistice.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce este frecvența absolută a unei valori?",
+     "back": "Numărul de apariții ale acelei valori.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Cum calculezi frecvența relativă?",
+     "back": "Frecvența absolută împărțită la efectivul total.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Cu ce este direct proporțională lungimea unei bare într-o diagramă?",
+     "back": "Cu frecvența valorii pe care o reprezintă.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Ce unghi are sectorul unei valori într-o diagramă circulară?",
+     "back": "{{frecvența · 360//efectivul total}} grade.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "front": "Când nu se poate calcula media unui set de date?",
+     "back": "Când valorile nu sunt numere, ci însușiri.",
+     "n": [
+      5
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "match",
+     "q": "Un studiu urmărește sportul preferat de cei 28 de elevi ai unei clase. Asociază.",
+     "pairs": [
+      [
+       "populația statistică",
+       "elevii clasei"
+      ],
+      [
+       "efectivul total",
+       "28"
+      ],
+      [
+       "variabila",
+       "sportul preferat"
+      ],
+      [
+       "o valoare a variabilei",
+       "fotbal"
+      ]
+     ],
+     "why": "Populația este grupul studiat, iar variabila este ceea ce studiem la membrii lui.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Notele unor elevi sunt: 7, 9, 8, 7, 10, 7, 9, 6, 7, 8. Care este frecvența absolută a notei 7?",
+     "answers": [
+      "4"
+     ],
+     "check": "sum(7==7, 9==7, 8==7, 7==7, 10==7, 7==7, 9==7, 6==7, 7==7, 8==7)",
+     "why": "Nota 7 apare de 4 ori.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "La întrebarea despre culoarea preferată, 6 elevi au ales roșu, 9 au ales verde și 10 au ales albastru. Fiecare a ales o singură culoare. Care este efectivul total?",
+     "answers": [
+      "25"
+     ],
+     "check": "6+9+10",
+     "why": "Efectivul total este suma frecvențelor absolute.",
+     "n": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Din 40 de elevi, 14 vin la școală cu autobuzul. Care este frecvența relativă a acestei valori, în procente? Scrieți numai numărul.",
+     "answers": [
+      "35"
+     ],
+     "check": "14/40*100",
+     "why": "{{14//40}} = {{35//100}} = 35%.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Frecvența relativă a unei valori poate fi 130%.",
+     "answer": false,
+     "check": "130 <= 100",
+     "why": "Frecvența absolută nu poate depăși efectivul total, deci frecvența relativă este cel mult 100%.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Într-o diagramă cu bare, valoarea cu frecvența 4 are o bară de 2 cm. Ce lungime are bara valorii cu frecvența 10?",
+     "options": [
+      "5 cm",
+      "8 cm",
+      "20 cm",
+      "4 cm"
+     ],
+     "answer": 0,
+     "check": "10*2/4",
+     "why": "Lungimea este direct proporțională cu frecvența: 10 · 2 : 4 = 5.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Într-un grup de 30 de copii, 8 au ales înotul. Câte grade are sectorul lor din diagrama circulară? Scrieți numai numărul.",
+     "answers": [
+      "96"
+     ],
+     "check": "8*360/30",
+     "why": "x = 8 · 360 : 30 = 96.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Un sector de 54° dintr-o diagramă circulară corespunde cărui procent din efectiv?",
+     "options": [
+      "15%",
+      "54%",
+      "30%",
+      "5,4%"
+     ],
+     "answer": 0,
+     "check": "54/360*100",
+     "why": "{{54//360}} = {{15//100}} = 15%.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Calculați media setului de date 6, 8, 9, 9, 10.",
+     "answers": [
+      "8,4"
+     ],
+     "check": "(6+8+9+9+10)/5",
+     "why": "Suma este 42, iar 42 : 5 = 8,4.",
+     "n": [
+      5
+     ]
+    },
+    {
+     "type": "classify",
+     "q": "Pentru care variabile se poate calcula media?",
+     "categories": [
+      "are medie",
+      "nu are medie"
+     ],
+     "items": [
+      {
+       "t": "nota la test",
+       "c": 0
+      },
+      {
+       "t": "culoarea ochilor",
+       "c": 1
+      },
+      {
+       "t": "numărul de frați",
+       "c": 0
+      },
+      {
+       "t": "sportul preferat",
+       "c": 1
+      },
+      {
+       "t": "înălțimea în cm",
+       "c": 0
+      }
+     ],
+     "why": "Media există numai când valorile variabilei sunt numere.",
+     "n": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-l8",
+   "number": 8,
+   "title": "Probabilități",
+   "section": "2.2 Elemente de organizare a datelor",
+   "pages": "p. 60-62",
+   "theory": [
+    {
+     "term": "Experiment aleator, probă, eveniment",
+     "kind": "definition",
+     "text": "Un **experiment aleator** se poate repeta oricât de des, în aceleași condiții, dar rezultatul lui depinde de întâmplare. Fiecare repetare este o **probă**. În legătură cu un experiment putem formula **evenimente**, adică afirmații despre rezultat, care într-o probă se realizează sau nu.",
+     "examples": [
+      "Experiment: aruncarea unui zar. Eveniment: „se obține un număr par”."
+     ]
+    },
+    {
+     "term": "Eveniment sigur, imposibil, aleator",
+     "kind": "classification",
+     "important": true,
+     "text": "• **Sigur**: se realizează la fiecare probă.\n• **Imposibil**: nu se realizează niciodată.\n• **Aleator**: nu este nici sigur, nici imposibil; realizarea lui depinde de întâmplare.",
+     "examples": [
+      "La un zar cu fețele de la 1 la 6: „număr cel mult 6” este sigur, „numărul 8” este imposibil, „numărul 5” este aleator."
+     ]
+    },
+    {
+     "term": "Cazuri posibile și cazuri favorabile",
+     "kind": "definition",
+     "text": "**Cazurile posibile** sunt toate rezultatele pe care le poate avea experimentul. **Cazurile favorabile** unui eveniment sunt acele rezultate pentru care evenimentul se realizează.",
+     "examples": [
+      "La zar sunt 6 cazuri posibile. Pentru „număr impar”, cazurile favorabile sunt 1, 3 și 5, deci 3 cazuri."
+     ]
+    },
+    {
+     "term": "Probabilitatea unui eveniment",
+     "kind": "definition",
+     "important": true,
+     "text": "**Probabilitatea** evenimentului M este raportul dintre numărul cazurilor favorabile și numărul cazurilor posibile: P(M) = {{n_f//n}}. Formula se aplică atunci când toate cazurile posibile au **aceleași șanse** (zar corect, monedă corectă, bile care diferă doar prin culoare).",
+     "worked": [
+      {
+       "q": "Într-o urnă sunt 7 bile roșii, 5 galbene și 8 verzi. Extragem o bilă fără să ne uităm. Calculați P(bilă roșie) și P(bilă care nu este verde).",
+       "steps": [
+        "Cazuri posibile: 7 + 5 + 8 = 20",
+        "P(roșie) = {{7//20}} = 0,35",
+        "Nu este verde înseamnă roșie sau galbenă: 7 + 5 = 12 cazuri favorabile",
+        "P(nu este verde) = {{12//20}} = {{3//5}}"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Valorile probabilității",
+     "kind": "property",
+     "important": true,
+     "text": "Numărul cazurilor favorabile nu poate fi mai mare decât numărul cazurilor posibile. De aceea **0 ≤ P(M) ≤ 1**, pentru orice eveniment M. Evenimentul imposibil are probabilitatea 0, iar evenimentul sigur are probabilitatea 1."
+    },
+    {
+     "term": "Probabilitatea și probele repetate",
+     "kind": "property",
+     "text": "Dacă repeți experimentul de **foarte multe ori**, raportul dintre numărul de realizări ale evenimentului și numărul de probe se apropie, de obicei, de probabilitatea lui. La puține probe, rezultatele pot fi destul de diferite de ce arată probabilitatea.",
+     "examples": [
+      "La 1000 de aruncări ale unei monede corecte, stema apare de obicei în aproximativ jumătate dintre ele, nu neapărat de exact 500 de ori."
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce este o probă?",
+     "back": "O repetare a unui experiment aleator.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce este un eveniment sigur? Dar unul imposibil?",
+     "back": "Cel sigur se realizează la fiecare probă; cel imposibil nu se realizează niciodată.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Ce sunt cazurile favorabile unui eveniment?",
+     "back": "Rezultatele pentru care evenimentul se realizează.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Care este formula probabilității?",
+     "back": "P(M) = {{n_f//n}}: cazuri favorabile supra cazuri posibile (cazurile au aceleași șanse).",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Între ce valori se află o probabilitate?",
+     "back": "0 ≤ P(M) ≤ 1",
+     "n": [
+      4
+     ]
+    },
+    {
+     "front": "Ce probabilitate au evenimentul imposibil și evenimentul sigur?",
+     "back": "0, respectiv 1.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "front": "Ce observi dacă repeți un experiment de foarte multe ori?",
+     "back": "Raportul dintre realizări și probe se apropie, de obicei, de probabilitate.",
+     "n": [
+      5
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "match",
+     "q": "Asociază fiecare noțiune cu exemplul potrivit, pentru jocul cu zarul.",
+     "pairs": [
+      [
+       "experiment aleator",
+       "aruncarea unui zar"
+      ],
+      [
+       "probă",
+       "a treia aruncare"
+      ],
+      [
+       "eveniment",
+       "apare număr par"
+      ]
+     ],
+     "why": "Experimentul se repetă; fiecare repetare este o probă, iar afirmația despre rezultat este un eveniment.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "classify",
+     "q": "Se aruncă un zar cu fețele numerotate de la 1 la 6. Grupează evenimentele.",
+     "categories": [
+      "sigur",
+      "imposibil",
+      "aleator"
+     ],
+     "items": [
+      {
+       "t": "număr mai mic decât 8",
+       "c": 0
+      },
+      {
+       "t": "numărul 9",
+       "c": 1
+      },
+      {
+       "t": "numărul 4",
+       "c": 2
+      },
+      {
+       "t": "număr par",
+       "c": 2
+      },
+      {
+       "t": "număr nenul",
+       "c": 0
+      },
+      {
+       "t": "numărul 0",
+       "c": 1
+      }
+     ],
+     "why": "Pe zar apar numai numerele 1, 2, 3, 4, 5, 6.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Dintr-o urnă cu 6 bile albe și 9 bile albastre se extrage o bilă. Câte cazuri posibile sunt (numărând fiecare bilă)?",
+     "answers": [
+      "15"
+     ],
+     "check": "6+9",
+     "why": "Oricare dintre cele 6 + 9 = 15 bile poate fi extrasă.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Se aruncă un zar cu fețele de la 1 la 6. Câte cazuri favorabile are evenimentul „se obține un număr mai mare decât 2”?",
+     "answers": [
+      "4"
+     ],
+     "check": "6-2",
+     "why": "Cazurile favorabile sunt 3, 4, 5 și 6.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Se aruncă un zar cu fețele de la 1 la 6. Care este probabilitatea să se obțină un divizor al lui 6?",
+     "options": [
+      "{{2//3}}",
+      "{{1//2}}",
+      "{{1//6}}",
+      "4"
+     ],
+     "answer": 0,
+     "check": "ndiv(6)/6",
+     "why": "Divizorii sunt 1, 2, 3, 6, deci P = {{4//6}} = {{2//3}}.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "O urnă conține 5 bile roșii, 7 verzi și 3 negre. Se extrage o bilă. Scrieți, ca fracție ireductibilă, probabilitatea ca ea să fie verde sau neagră.",
+     "answers": [
+      "2/3"
+     ],
+     "exact": true,
+     "check": "(7+3)/(5+7+3)",
+     "why": "Sunt 10 cazuri favorabile din 15, iar {{10//15}} = {{2//3}}.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Pe 20 de cartonașe sunt scrise numerele de la 1 la 20, câte unul pe fiecare. Se trage un cartonaș. Scrieți, ca fracție ireductibilă, probabilitatea să iasă un multiplu al lui 4.",
+     "answers": [
+      "1/4"
+     ],
+     "exact": true,
+     "check": "(20//4)/20",
+     "why": "Multiplii sunt 4, 8, 12, 16, 20, deci P = {{5//20}} = {{1//4}}.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "La aruncarea unui zar cu fețele de la 1 la 6, care este probabilitatea să se obțină numărul 7?",
+     "options": [
+      "0",
+      "1",
+      "{{1//6}}",
+      "{{1//7}}"
+     ],
+     "answer": 0,
+     "check": "0/6",
+     "why": "Evenimentul este imposibil: nu are niciun caz favorabil.",
+     "n": [
+      4,
+      1
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Probabilitatea unui eveniment poate fi egală cu {{7//5}}.",
+     "answer": false,
+     "check": "7/5 <= 1",
+     "why": "O probabilitate nu poate fi mai mare decât 1.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Dacă arunci un zar corect de 6 ori, fața 3 va apărea sigur exact o dată.",
+     "answer": false,
+     "why": "Probabilitatea {{1//6}} nu garantează ce se întâmplă în câteva probe: fața 3 poate lipsi sau poate apărea de mai multe ori.",
+     "n": [
+      5
+     ]
+    }
+   ]
+  }
+ ]
+}

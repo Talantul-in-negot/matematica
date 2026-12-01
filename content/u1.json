@@ -1,0 +1,2636 @@
+{
+ "unit": {
+  "id": "u1",
+  "number": 1,
+  "title": "Mulțimi. Mulțimea numerelor naturale",
+  "summary": "Înveți să lucrezi cu mulțimi și să folosești divizibilitatea numerelor naturale: descompunerea în factori primi, c.m.m.d.c. și c.m.m.m.c."
+ },
+ "lessons": [
+  {
+   "id": "u1-l1",
+   "number": 1,
+   "title": "Mulțimi. Mulțimea numerelor naturale",
+   "section": "1.1 Mulțimi. Relații între mulțimi",
+   "pages": "p. 11-14",
+   "theory": [
+    {
+     "term": "Mulțimea și elementele ei",
+     "kind": "definition",
+     "important": true,
+     "text": "O **mulțime** este o colecție de obiecte bine determinate și diferite între ele. Aceste obiecte se numesc **elementele** mulțimii. De obicei, mulțimile se notează cu litere mari (A, B, X), iar elementele cu litere mici (a, b, x). Într-o mulțime, fiecare element se scrie o singură dată, iar ordinea în care îl scrii nu contează.",
+     "examples": [
+      "Mulțimea literelor cuvântului „banană” este {b, a, n, ă}."
+     ],
+     "worked": [
+      {
+       "q": "Scrie mulțimea cifrelor numărului 505 727.",
+       "steps": [
+        "Cifrele numărului sunt, pe rând: 5, 0, 5, 7, 2, 7.",
+        "Cifrele care se repetă le scriem o singură dată.",
+        "Mulțimea este {5, 0, 7, 2}."
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Apartenența unui element la o mulțime",
+     "kind": "rule",
+     "important": true,
+     "text": "Dacă x este element al mulțimii A, spunem că x **aparține** lui A și scriem x ∈ A. Dacă x nu este element al lui A, spunem că x **nu aparține** lui A și scriem x ∉ A.",
+     "examples": [
+      "Pentru A = {1, 3, 5, 7}: 3 ∈ A.",
+      "Pentru A = {1, 3, 5, 7}: 4 ∉ A."
+     ]
+    },
+    {
+     "term": "Moduri de a reprezenta o mulțime",
+     "kind": "method",
+     "text": "O mulțime se poate da în trei feluri: **prin enumerarea elementelor** între acolade; printr-o **diagramă Venn-Euler**, adică elementele scrise în interiorul unei curbe închise; printr-o **proprietate comună** a tuturor elementelor, de exemplu A = {x | x este cifră pară}. În clasa a VI-a folosim doar primele două moduri.",
+     "examples": [
+      "Cifrele pare, prin enumerare: A = {0, 2, 4, 6, 8}."
+     ]
+    },
+    {
+     "term": "Mulțimile ℕ și ℕ^*",
+     "kind": "definition",
+     "important": true,
+     "text": "Toate numerele naturale formează **mulțimea numerelor naturale**: ℕ = {0, 1, 2, 3, …, n, n + 1, …}. Dacă îl scoatem pe 0, obținem **mulțimea numerelor naturale nenule**: ℕ^* = {1, 2, 3, …, n, n + 1, …}.",
+     "examples": [
+      "0 ∈ ℕ, dar 0 ∉ ℕ^*.",
+      "25 ∈ ℕ^*"
+     ]
+    },
+    {
+     "term": "Mulțimi numerice și nenumerice",
+     "kind": "classification",
+     "text": "O mulțime este **numerică** dacă toate elementele ei sunt numere. Este **nenumerică** dacă are cel puțin un element care nu este număr.",
+     "examples": [
+      "{2, 4, 6} și ℕ sunt mulțimi numerice.",
+      "{a, 1, 2} este o mulțime nenumerică, pentru că litera a nu este număr."
+     ]
+    },
+    {
+     "term": "Mulțimea vidă, mulțimi finite și infinite, cardinal",
+     "kind": "definition",
+     "important": true,
+     "text": "Mulțimea care nu are niciun element se numește **mulțimea vidă** și se notează ∅. O mulțime **finită** are un număr bine precizat de elemente. Numărul elementelor unei mulțimi finite M se numește **cardinalul** ei și se notează card M. Avem card ∅ = 0. O mulțime care nu este finită se numește **infinită**: ℕ, ℕ^*, mulțimea punctelor unei drepte sau ale unui segment.",
+     "examples": [
+      "Pentru M = {2, 5, 8, 11}: card M = 4."
+     ],
+     "worked": [
+      {
+       "q": "Fie A = {5, 6, 7, …, 20}. Află card A.",
+       "steps": [
+        "A conține toate numerele naturale de la 5 până la 20, inclusiv capetele.",
+        "Numărăm: 20 − 5 + 1 = 16.",
+        "card A = 16"
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce este o mulțime?",
+     "back": "O colecție de obiecte bine determinate și diferite între ele, numite elementele mulțimii.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Cum citim x ∉ A?",
+     "back": "x nu aparține mulțimii A.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Ce este o diagramă Venn-Euler?",
+     "back": "O curbă închisă în interiorul căreia scriem elementele mulțimii.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Prin ce diferă ℕ de ℕ^*?",
+     "back": "ℕ îl conține pe 0, iar ℕ^* nu îl conține.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Când este o mulțime nenumerică?",
+     "back": "Când are cel puțin un element care nu este număr.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "front": "Ce înseamnă card M?",
+     "back": "Numărul elementelor mulțimii finite M.",
+     "n": [
+      5
+     ]
+    },
+    {
+     "front": "Cât este card ∅?",
+     "back": "0, pentru că mulțimea vidă nu are niciun element.",
+     "n": [
+      5
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Care este mulțimea literelor cuvântului „matematică”?",
+     "options": [
+      "{m, a, t, e, i, c, ă}",
+      "{m, a, t, e, c, ă}",
+      "{m, a, t, e, i, c}",
+      "{m, t, c}"
+     ],
+     "answer": 0,
+     "why": "Cuvântul are literele diferite m, a, t, e, i, c și ă. Fiecare se scrie o singură dată, iar a și ă sunt litere diferite.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Câte elemente are mulțimea cifrelor numărului 3 003 535?",
+     "answers": [
+      "3"
+     ],
+     "check": "1+1+1",
+     "why": "Cifrele diferite sunt 3, 0 și 5, deci mulțimea este {3, 0, 5}.",
+     "n": [
+      0,
+      5
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Dacă A = {2, 5, 8, 11}, atunci 8 ∉ A.",
+     "answer": false,
+     "why": "8 este un element al mulțimii A, deci 8 ∈ A.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "classify",
+     "q": "Fie M = {1, 4, 9, 16, 25}. Grupează numerele.",
+     "categories": [
+      "∈ M",
+      "∉ M"
+     ],
+     "items": [
+      {
+       "t": "4",
+       "c": 0
+      },
+      {
+       "t": "8",
+       "c": 1
+      },
+      {
+       "t": "25",
+       "c": 0
+      },
+      {
+       "t": "5",
+       "c": 1
+      },
+      {
+       "t": "16",
+       "c": 0
+      },
+      {
+       "t": "2",
+       "c": 1
+      }
+     ],
+     "why": "Aparțin mulțimii M numai numerele scrise între acoladele ei: 1, 4, 9, 16 și 25.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care este mulțimea numerelor naturale impare mai mici decât 10, scrisă prin enumerarea elementelor?",
+     "options": [
+      "{1, 3, 5, 7}",
+      "{1, 3, 5, 7, 9}",
+      "{0, 2, 4, 6, 8}",
+      "{1, 3, 5, 7, 9, 11}"
+     ],
+     "answer": 1,
+     "why": "Numerele impare mai mici decât 10 sunt 1, 3, 5, 7 și 9.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care afirmație este adevărată?",
+     "options": [
+      "0 ∈ ℕ^*",
+      "{{1//2}} ∈ ℕ",
+      "0 ∈ ℕ",
+      "2,5 ∈ ℕ"
+     ],
+     "answer": 2,
+     "why": "ℕ = {0, 1, 2, 3, …}. Mulțimea ℕ^* nu îl conține pe 0, iar {{1//2}} și 2,5 nu sunt numere naturale.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "classify",
+     "q": "Grupează mulțimile.",
+     "categories": [
+      "numerică",
+      "nenumerică"
+     ],
+     "items": [
+      {
+       "t": "{3, 6, 9}",
+       "c": 0
+      },
+      {
+       "t": "{a, b, c}",
+       "c": 1
+      },
+      {
+       "t": "{★, 5}",
+       "c": 1
+      },
+      {
+       "t": "ℕ^*",
+       "c": 0
+      },
+      {
+       "t": "{2, m}",
+       "c": 1
+      },
+      {
+       "t": "{0}",
+       "c": 0
+      }
+     ],
+     "why": "O mulțime este numerică doar dacă toate elementele ei sunt numere.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "match",
+     "q": "Asociază fiecare mulțime cu cardinalul ei.",
+     "pairs": [
+      [
+       "∅",
+       "0"
+      ],
+      [
+       "{0}",
+       "1"
+      ],
+      [
+       "{2, 4, 6}",
+       "3"
+      ],
+      [
+       "cifrele din baza 10",
+       "10"
+      ]
+     ],
+     "why": "∅ nu are elemente, {0} are un element (numărul 0), iar cifrele din baza 10 sunt cele zece cifre de la 0 la 9.",
+     "n": [
+      5
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Fie M = {10, 11, 12, …, 40}. Cât este card M?",
+     "answers": [
+      "31"
+     ],
+     "check": "40-10+1",
+     "why": "Numerele de la 10 la 40, inclusiv capetele, sunt 40 − 10 + 1 = 31.",
+     "n": [
+      5
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care dintre următoarele mulțimi este infinită?",
+     "options": [
+      "mulțimea numerelor naturale mai mici decât un milion",
+      "mulțimea cifrelor din baza 10",
+      "mulțimea numerelor naturale pare",
+      "mulțimea vidă"
+     ],
+     "answer": 2,
+     "why": "Numerele pare 0, 2, 4, 6, … nu se termină niciodată. Celelalte mulțimi au un număr precizat de elemente.",
+     "n": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-l2",
+   "number": 2,
+   "title": "Relații între mulțimi",
+   "section": "1.1 Mulțimi. Relații între mulțimi",
+   "pages": "p. 15-17",
+   "theory": [
+    {
+     "term": "Mulțimi egale",
+     "kind": "definition",
+     "important": true,
+     "text": "Două mulțimi sunt **egale** dacă au exact aceleași elemente. Scriem A = B. Dacă nu sunt egale, scriem A ≠ B. Ordinea elementelor nu contează. Orice mulțime este egală cu ea însăși; dacă A = B, atunci B = A; dacă A = B și B = C, atunci A = C. Mulțimile finite egale au același cardinal, dar două mulțimi cu același cardinal pot fi diferite.",
+     "examples": [
+      "{1, 2, 3} = {3, 1, 2}",
+      "{1, 2} ≠ {1, 3}, deși ambele au câte 2 elemente."
+     ],
+     "worked": [
+      {
+       "q": "Află numărul natural x știind că {x + 2, 5} = {5, 9}.",
+       "steps": [
+        "Elementul 5 se află în ambele mulțimi.",
+        "Rămâne ca x + 2 să fie egal cu 9.",
+        "x = 9 − 2 = 7"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Incluziunea. Submulțimea",
+     "kind": "definition",
+     "important": true,
+     "text": "Mulțimea A este **inclusă** în mulțimea B dacă toate elementele lui A sunt și elemente ale lui B. Scriem A ⊂ B și spunem că A este **submulțime** (sau parte) a lui B. Același lucru se poate scrie B ⊃ A, adică B **include** A.",
+     "examples": [
+      "{2, 4} ⊂ {1, 2, 3, 4}",
+      "{1, 2, 3, 4} ⊃ {2, 4}"
+     ]
+    },
+    {
+     "term": "Mulțime care nu este inclusă în alta",
+     "kind": "rule",
+     "text": "A **nu este inclusă** în B, adică A ⊄ B, dacă există cel puțin un element al lui A care nu aparține lui B. Este de ajuns să găsești un singur astfel de element.",
+     "examples": [
+      "{1, 2, 7} ⊄ {1, 2, 3}, pentru că 7 ∈ {1, 2, 7}, dar 7 ∉ {1, 2, 3}."
+     ]
+    },
+    {
+     "term": "Proprietățile incluziunii",
+     "kind": "property",
+     "important": true,
+     "text": "Pentru orice mulțime A: ∅ ⊂ A și A ⊂ A. Dacă A ⊂ B și B ⊂ C, atunci A ⊂ C. Dacă A ⊂ B și B ⊂ A, atunci A = B. Și invers: dacă A = B, atunci A ⊂ B și B ⊂ A.",
+     "examples": [
+      "∅ ⊂ {0}",
+      "{5, 6} ⊂ {5, 6}"
+     ]
+    },
+    {
+     "term": "Cum scriem toate submulțimile unei mulțimi",
+     "kind": "method",
+     "text": "Lucrează ordonat, după cardinal: mai întâi mulțimea vidă, apoi submulțimile cu un element, apoi cele cu două elemente și tot așa, până la mulțimea întreagă. Astfel nu uiți nicio submulțime.",
+     "examples": [
+      "Submulțimile mulțimii {a, b} sunt: ∅, {a}, {b}, {a, b}."
+     ],
+     "worked": [
+      {
+       "q": "Scrie toate submulțimile mulțimii V = {2, 5, 7}.",
+       "steps": [
+        "Fără elemente: ∅.",
+        "Cu un element: {2}, {5}, {7}.",
+        "Cu două elemente: {2, 5}, {2, 7}, {5, 7}.",
+        "Cu trei elemente: {2, 5, 7}.",
+        "În total sunt 8 submulțimi."
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Când sunt egale două mulțimi?",
+     "back": "Când au exact aceleași elemente.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce înseamnă A ⊂ B?",
+     "back": "Toate elementele mulțimii A sunt și elemente ale mulțimii B: A este submulțime a lui B.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Cum arăți că A ⊄ B?",
+     "back": "Găsești un element care aparține lui A, dar nu aparține lui B.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Ce mulțime este submulțime a oricărei mulțimi?",
+     "back": "Mulțimea vidă: ∅ ⊂ A.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Ce rezultă din A ⊂ B și B ⊂ A?",
+     "back": "A = B",
+     "n": [
+      3,
+      0
+     ]
+    },
+    {
+     "front": "Ce rezultă din A ⊂ B și B ⊂ C?",
+     "back": "A ⊂ C",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "În ce ordine scrii submulțimile unei mulțimi?",
+     "back": "După cardinal: ∅, apoi cele cu 1 element, cu 2 elemente, …, până la mulțimea întreagă.",
+     "n": [
+      4
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "tf",
+     "q": "{4, 7, 9} = {9, 4, 7}",
+     "answer": true,
+     "why": "Cele două mulțimi au aceleași elemente. Ordinea nu contează.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Știind că {a, 6, 11} = {6, 11, 14}, află numărul a.",
+     "answers": [
+      "14"
+     ],
+     "check": "(6+11+14)-6-11",
+     "why": "6 și 11 apar în ambele mulțimi, deci a trebuie să fie elementul rămas: 14.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Mulțimile {x + 3, 8} și {8, 15} sunt egale. Află x.",
+     "answers": [
+      "12"
+     ],
+     "check": "15-3",
+     "why": "x + 3 = 15, deci x = 12.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Fie B = {1, 2, 3, 4, 5, 6}. Care mulțime este submulțime a lui B?",
+     "options": [
+      "{0, 1, 2}",
+      "{5, 6, 7}",
+      "{2, 4, 6}",
+      "{1, 3, 5, 7}"
+     ],
+     "answer": 2,
+     "why": "2, 4 și 6 aparțin toate lui B. Celelalte mulțimi conțin 0 sau 7, care nu sunt în B.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "classify",
+     "q": "Fie M = {2, 3, 5, 8}. Grupează mulțimile.",
+     "categories": [
+      "inclusă în M",
+      "nu e inclusă în M"
+     ],
+     "items": [
+      {
+       "t": "{2, 3}",
+       "c": 0
+      },
+      {
+       "t": "{8}",
+       "c": 0
+      },
+      {
+       "t": "{3, 4}",
+       "c": 1
+      },
+      {
+       "t": "∅",
+       "c": 0
+      },
+      {
+       "t": "{5, 8, 9}",
+       "c": 1
+      },
+      {
+       "t": "{2, 3, 5, 8}",
+       "c": 0
+      }
+     ],
+     "why": "O mulțime este inclusă în M dacă toate elementele ei sunt în M. Mulțimea vidă și M însăși sunt incluse în M.",
+     "n": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "{1, 5, 9} ⊄ {1, 3, 5, 7}",
+     "answer": true,
+     "why": "9 aparține primei mulțimi, dar nu aparține celei de-a doua.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care afirmație este adevărată pentru orice mulțime A?",
+     "options": [
+      "∅ ⊂ A",
+      "A ⊂ ∅",
+      "A ⊄ A",
+      "0 ∈ A"
+     ],
+     "answer": 0,
+     "why": "Mulțimea vidă este submulțime a oricărei mulțimi.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Dacă două mulțimi au același cardinal, atunci ele sunt sigur egale.",
+     "answer": false,
+     "why": "De exemplu, {1, 2} și {3, 4} au cardinalul 2, dar au elemente diferite.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care este lista tuturor submulțimilor mulțimii {m, n}?",
+     "options": [
+      "{m}, {n}",
+      "{m}, {n}, {m, n}",
+      "∅, {m}, {n}",
+      "∅, {m}, {n}, {m, n}"
+     ],
+     "answer": 3,
+     "why": "Nu uita de mulțimea vidă și de mulțimea întreagă: sunt 4 submulțimi.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Câte submulțimi cu exact două elemente are mulțimea {1, 2, 3, 4}?",
+     "answers": [
+      "6"
+     ],
+     "check": "3+2+1",
+     "why": "Sunt: {1, 2}, {1, 3}, {1, 4}, {2, 3}, {2, 4}, {3, 4}.",
+     "n": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-l3",
+   "number": 3,
+   "title": "Reuniunea, intersecția și diferența",
+   "section": "1.2 Operații cu mulțimi",
+   "pages": "p. 18-20",
+   "theory": [
+    {
+     "term": "Reuniunea a două mulțimi",
+     "kind": "definition",
+     "important": true,
+     "text": "**Reuniunea** A ∪ B este formată din elementele care aparțin **cel puțin uneia** dintre mulțimile A și B. Un element comun se scrie o singură dată. Dacă x ∈ A ∪ B, atunci x ∈ A **sau** x ∈ B, și invers.",
+     "examples": [
+      "Pentru A = {1, 2, 3, 4} și B = {3, 4, 5}: A ∪ B = {1, 2, 3, 4, 5}."
+     ],
+     "figure": "venn"
+    },
+    {
+     "term": "Intersecția a două mulțimi",
+     "kind": "definition",
+     "important": true,
+     "text": "**Intersecția** A ∩ B este formată din elementele **comune** celor două mulțimi. Dacă x ∈ A ∩ B, atunci x ∈ A **și** x ∈ B, și invers.",
+     "examples": [
+      "Pentru A = {1, 2, 3, 4} și B = {3, 4, 5}: A ∩ B = {3, 4}."
+     ]
+    },
+    {
+     "term": "Mulțimi disjuncte",
+     "kind": "definition",
+     "text": "Două mulțimi care nu au niciun element comun se numesc **disjuncte**. În acest caz, intersecția lor este mulțimea vidă: A ∩ B = ∅.",
+     "examples": [
+      "{1, 3, 5} ∩ {2, 4} = ∅, deci mulțimile sunt disjuncte."
+     ]
+    },
+    {
+     "term": "Diferența a două mulțimi",
+     "kind": "definition",
+     "important": true,
+     "text": "**Diferența** A \\ B (se scrie și A − B) este formată din elementele care aparțin lui A și **nu** aparțin lui B. Dacă x ∈ A \\ B, atunci x ∈ A și x ∉ B, și invers. Atenție: contează care mulțime este scrisă prima.",
+     "examples": [
+      "Pentru A = {1, 2, 3, 4} și B = {3, 4, 5}: A \\ B = {1, 2}, iar B \\ A = {5}."
+     ],
+     "worked": [
+      {
+       "q": "Fie A = {2, 4, 6, 8, 10} și B = {1, 2, 3, 4, 5}. Calculează A ∪ B, A ∩ B, A \\ B și B \\ A.",
+       "steps": [
+        "Elementele comune sunt 2 și 4, deci A ∩ B = {2, 4}.",
+        "Strângem toate elementele, fără repetare: A ∪ B = {1, 2, 3, 4, 5, 6, 8, 10}.",
+        "Din A le scoatem pe cele care sunt și în B: A \\ B = {6, 8, 10}.",
+        "Din B le scoatem pe cele care sunt și în A: B \\ A = {1, 3, 5}."
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Proprietăți ale operațiilor cu mulțimi",
+     "kind": "property",
+     "text": "La reuniune și la intersecție ordinea nu contează: A ∪ B = B ∪ A și A ∩ B = B ∩ A. Dacă A ⊂ B, atunci A ∪ B = B și A ∩ B = A. Dacă A ≠ B, atunci A \\ B ≠ B \\ A.",
+     "examples": [
+      "Pentru A = {1, 2} și B = {1, 2, 3}: A ∪ B = B și A ∩ B = A."
+     ]
+    },
+    {
+     "term": "Refacerea mulțimilor din cele trei părți",
+     "kind": "method",
+     "text": "Elementele din A ∪ B se împart în trei grupe fără elemente comune: doar în A (A \\ B), în ambele (A ∩ B) și doar în B (B \\ A). De aceea, A = (A \\ B) ∪ (A ∩ B), iar B = (B \\ A) ∪ (A ∩ B).",
+     "worked": [
+      {
+       "q": "Știm că A \\ B = {1, 8}, A ∩ B = {3} și B \\ A = {5, 6}. Află A și B.",
+       "steps": [
+        "A are elementele care sunt doar în A și pe cele comune: A = {1, 3, 8}.",
+        "B are elementele care sunt doar în B și pe cele comune: B = {3, 5, 6}."
+       ]
+      }
+     ],
+     "figure": "venn"
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce elemente are A ∪ B?",
+     "back": "Elementele care aparțin cel puțin uneia dintre mulțimile A și B.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce elemente are A ∩ B?",
+     "back": "Elementele comune: cele care sunt și în A, și în B.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Când sunt disjuncte două mulțimi?",
+     "back": "Când nu au niciun element comun: A ∩ B = ∅.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Ce elemente are A \\ B?",
+     "back": "Elementele care sunt în A și nu sunt în B.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Dacă A ⊂ B, cât sunt A ∪ B și A ∩ B?",
+     "back": "A ∪ B = B și A ∩ B = A.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "front": "Cum refaci mulțimea A din A \\ B și A ∩ B?",
+     "back": "A = (A \\ B) ∪ (A ∩ B)",
+     "n": [
+      5
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Fie A = {1, 3, 5, 7, 9} și B = {3, 6, 9}. Care este A ∪ B?",
+     "options": [
+      "{3, 9}",
+      "{1, 3, 5, 6, 7, 9}",
+      "{1, 3, 5, 7, 9}",
+      "{1, 5, 6, 7}"
+     ],
+     "answer": 1,
+     "why": "Reuniunea conține toate elementele din cele două mulțimi, fiecare scris o singură dată.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Fie A = {1, 3, 5, 7, 9} și B = {3, 6, 9}. Care este A ∩ B?",
+     "options": [
+      "{3, 9}",
+      "{3, 6, 9}",
+      "∅",
+      "{1, 5, 7}"
+     ],
+     "answer": 0,
+     "why": "Numai 3 și 9 apar în ambele mulțimi.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Mulțimile {1, 4, 7} și {2, 5, 8} sunt disjuncte.",
+     "answer": true,
+     "why": "Nu au niciun element comun.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Fie A = {2, 4, 6, 8} și B = {4, 8, 12}. Care este A \\ B?",
+     "options": [
+      "{12}",
+      "{4, 8}",
+      "{2, 6}",
+      "{2, 6, 12}"
+     ],
+     "answer": 2,
+     "why": "Păstrăm din A doar elementele care nu sunt în B: 2 și 6.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Fie A = {2, 4, 6, 8} și B = {4, 8, 12}. Care este B \\ A?",
+     "options": [
+      "{2, 6}",
+      "{4, 8, 12}",
+      "∅",
+      "{12}"
+     ],
+     "answer": 3,
+     "why": "Din B rămâne doar 12, pentru că 4 și 8 sunt și în A.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "classify",
+     "q": "Fie A = {a, b, c, d} și B = {c, d, e}. În ce parte se află fiecare element?",
+     "categories": [
+      "A \\ B",
+      "A ∩ B",
+      "B \\ A"
+     ],
+     "items": [
+      {
+       "t": "a",
+       "c": 0
+      },
+      {
+       "t": "c",
+       "c": 1
+      },
+      {
+       "t": "e",
+       "c": 2
+      },
+      {
+       "t": "b",
+       "c": 0
+      },
+      {
+       "t": "d",
+       "c": 1
+      }
+     ],
+     "why": "a și b sunt doar în A, c și d sunt în ambele mulțimi, iar e este doar în B.",
+     "n": [
+      1,
+      3,
+      5
+     ]
+    },
+    {
+     "type": "match",
+     "q": "Fie A = {1, 2, 3} și B = {2, 3, 4}. Asociază fiecare operație cu rezultatul ei.",
+     "pairs": [
+      [
+       "A ∪ B",
+       "{1, 2, 3, 4}"
+      ],
+      [
+       "A ∩ B",
+       "{2, 3}"
+      ],
+      [
+       "A \\ B",
+       "{1}"
+      ],
+      [
+       "B \\ A",
+       "{4}"
+      ]
+     ],
+     "why": "Comune sunt 2 și 3; doar în A este 1, iar doar în B este 4.",
+     "n": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Dacă A ⊂ B și A ≠ B, atunci A ∪ B = A.",
+     "answer": false,
+     "why": "Când A ⊂ B, reuniunea este mulțimea mai mare: A ∪ B = B, iar B ≠ A.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Dacă A ⊂ B, ce este sigur egal cu A ∩ B?",
+     "options": [
+      "B",
+      "∅",
+      "B \\ A",
+      "A"
+     ],
+     "answer": 3,
+     "why": "Toate elementele lui A sunt și în B, deci elementele comune sunt exact cele din A.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Știm că A \\ B = {2, 9}, A ∩ B = {4} și B \\ A = {1, 7}. Care este mulțimea B?",
+     "options": [
+      "{1, 7}",
+      "{1, 4, 7}",
+      "{2, 4, 9}",
+      "{1, 2, 4, 7, 9}"
+     ],
+     "answer": 1,
+     "why": "B = (B \\ A) ∪ (A ∩ B) = {1, 4, 7}.",
+     "n": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-l4",
+   "number": 4,
+   "title": "Aplicații: operații cu mulțimi",
+   "section": "1.2 Operații cu mulțimi",
+   "pages": "p. 20-22",
+   "theory": [
+    {
+     "term": "De la cuvinte la operații",
+     "kind": "tip",
+     "important": true,
+     "text": "În probleme, caută cuvintele-cheie. „Cel puțin una” sau „una **sau** cealaltă” (poate chiar amândouă) înseamnă **reuniune**. „Și una, **și** cealaltă” sau „ambele” înseamnă **intersecție**. „Prima, **dar nu** a doua” înseamnă **diferență**.",
+     "worked": [
+      {
+       "q": "F = {Ana, Radu, Ioana} joacă fotbal, iar S = {Radu, Mihai} joacă șah. Cine face cel puțin un sport, cine le face pe amândouă și cine joacă fotbal, dar nu șah?",
+       "steps": [
+        "Cel puțin unul: F ∪ S = {Ana, Radu, Ioana, Mihai}.",
+        "Amândouă: F ∩ S = {Radu}.",
+        "Fotbal, dar nu șah: F \\ S = {Ana, Ioana}."
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Cardinalul reuniunii",
+     "kind": "rule",
+     "important": true,
+     "text": "Pentru mulțimi finite: card (A ∪ B) = card A + card B − card (A ∩ B). Scădem intersecția pentru că, în suma card A + card B, elementele comune au fost numărate de două ori.",
+     "worked": [
+      {
+       "q": "card A = 18, card B = 11 și card (A ∩ B) = 6. Află card (A ∪ B).",
+       "steps": [
+        "card (A ∪ B) = 18 + 11 − 6",
+        "card (A ∪ B) = 23"
+       ]
+      }
+     ],
+     "figure": "venn"
+    },
+    {
+     "term": "Cardinalul reuniunii a două mulțimi disjuncte",
+     "kind": "property",
+     "text": "Dacă A și B sunt mulțimi finite disjuncte, adică A ∩ B = ∅, nu avem elemente numărate de două ori. Atunci card (A ∪ B) = card A + card B.",
+     "examples": [
+      "Dacă A și B sunt disjuncte, card A = 5 și card B = 8, atunci card (A ∪ B) = 13."
+     ]
+    },
+    {
+     "term": "Reuniunea numărată pe trei părți",
+     "kind": "property",
+     "text": "Reuniunea se poate împărți în trei părți fără elemente comune, deci: card (A ∪ B) = card (A \\ B) + card (B \\ A) + card (A ∩ B). În plus, câte elemente sunt doar în A afli astfel: card (A \\ B) = card A − card (A ∩ B).",
+     "examples": [
+      "Dacă sunt 7 elemente doar în A, 4 doar în B și 2 comune, atunci card (A ∪ B) = 13."
+     ],
+     "figure": "venn"
+    },
+    {
+     "term": "Rezolvarea problemelor cu mulțimi",
+     "kind": "method",
+     "important": true,
+     "text": "1) Notează mulțimile din problemă. 2) Află câți sunt în reuniune: din total îi scazi pe cei care nu sunt în nicio mulțime. 3) Pentru cei din ambele mulțimi: card (A ∩ B) = card A + card B − card (A ∪ B). 4) Dacă ți se cere „numai” sau „doar”, scade intersecția din cardinalul mulțimii.",
+     "worked": [
+      {
+       "q": "Într-o clasă sunt 28 de elevi. La cercul de matematică merg 19, la cel de informatică 14, iar 3 elevi nu merg la niciunul. Câți merg la ambele cercuri și câți doar la matematică?",
+       "steps": [
+        "Notăm cu M și I mulțimile elevilor de la cele două cercuri.",
+        "Cel puțin un cerc: card (M ∪ I) = 28 − 3 = 25.",
+        "Ambele cercuri: card (M ∩ I) = 19 + 14 − 25 = 8.",
+        "Doar matematică: 19 − 8 = 11."
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Observații despre diferență",
+     "kind": "property",
+     "text": "Dacă A = B, atunci A \\ B = B \\ A = ∅. Dacă A și B sunt disjuncte, atunci A \\ B = A și B \\ A = B. Pentru orice mulțimi A și B, diferențele A \\ B și B \\ A sunt disjuncte: (A \\ B) ∩ (B \\ A) = ∅.",
+     "examples": [
+      "{1, 2} \\ {5, 6} = {1, 2}"
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce operație corespunde expresiei „cel puțin una dintre ele”?",
+     "back": "Reuniunea: A ∪ B.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce operație corespunde expresiei „în A, dar nu în B”?",
+     "back": "Diferența: A \\ B.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Formula pentru card (A ∪ B)?",
+     "back": "card A + card B − card (A ∩ B)",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Cât este card (A ∪ B) dacă A și B sunt disjuncte?",
+     "back": "card A + card B",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Cum afli card (A \\ B) din card A și card (A ∩ B)?",
+     "back": "card (A \\ B) = card A − card (A ∩ B)",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "30 de elevi, 2 nu sunt în nicio mulțime. Câți sunt în A ∪ B?",
+     "back": "30 − 2 = 28",
+     "n": [
+      4
+     ]
+    },
+    {
+     "front": "Cât este A \\ B dacă A = B?",
+     "back": "Mulțimea vidă: ∅.",
+     "n": [
+      5
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "La o excursie, E este mulțimea elevilor care vizitează muzeul, iar F este mulțimea elevilor care vizitează castelul. Cum notăm mulțimea elevilor care vizitează muzeul, dar nu și castelul?",
+     "options": [
+      "F \\ E",
+      "E ∩ F",
+      "E \\ F",
+      "E ∪ F"
+     ],
+     "answer": 2,
+     "why": "Sunt elevii din E care nu se află în F.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "match",
+     "q": "A = elevii care cântă, B = elevii care dansează. Asociază descrierea cu notația.",
+     "pairs": [
+      [
+       "cântă sau dansează",
+       "A ∪ B"
+      ],
+      [
+       "cântă și dansează",
+       "A ∩ B"
+      ],
+      [
+       "doar cântă",
+       "A \\ B"
+      ],
+      [
+       "doar dansează",
+       "B \\ A"
+      ]
+     ],
+     "why": "„Sau” duce la reuniune, „și” la intersecție, iar „doar” la diferență.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Știm că card A = 15, card B = 12 și card (A ∩ B) = 5. Cât este card (A ∪ B)?",
+     "answers": [
+      "22"
+     ],
+     "check": "15+12-5",
+     "why": "15 + 12 − 5 = 22",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Mulțimea C are 20 de elemente, D are 35 de elemente, iar C ∪ D are 47 de elemente. Câte elemente are C ∩ D?",
+     "answers": [
+      "8"
+     ],
+     "check": "20+35-47",
+     "why": "card (C ∩ D) = 20 + 35 − 47 = 8",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Dacă A și B sunt disjuncte, card A = 9 și card B = 7, atunci card (A ∪ B) = 16.",
+     "answer": true,
+     "check": "9+7-0 == 16",
+     "why": "Mulțimile nu au elemente comune, deci adunăm cardinalele: 9 + 7 = 16.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Știm că card (A \\ B) = 6, card (B \\ A) = 4 și card (A ∩ B) = 3. Cât este card (A ∪ B)?",
+     "answers": [
+      "13"
+     ],
+     "check": "6+4+3",
+     "why": "Adunăm cele trei părți fără elemente comune: 6 + 4 + 3 = 13.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Într-o clasă de 26 de elevi, 17 citesc povestiri, 15 citesc benzi desenate, iar 2 nu citesc niciuna dintre ele. Câți elevi le citesc pe amândouă?",
+     "answers": [
+      "8"
+     ],
+     "check": "17+15-(26-2)",
+     "why": "Cel puțin una citesc 26 − 2 = 24 de elevi. Pe amândouă le citesc 17 + 15 − 24 = 8.",
+     "n": [
+      4,
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Fiecare dintre cei 150 de copii dintr-o tabără merge la cel puțin una dintre activitățile înot și tir cu arcul. La înot merg 110 copii, iar la tir 70. Câți copii merg doar la înot?",
+     "answers": [
+      "80"
+     ],
+     "check": "110-(110+70-150)",
+     "why": "La ambele merg 110 + 70 − 150 = 30 de copii, deci doar la înot merg 110 − 30 = 80.",
+     "n": [
+      4,
+      3
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Pentru orice mulțimi A și B, (A \\ B) ∩ (B \\ A) = ∅.",
+     "answer": true,
+     "why": "Un element din A \\ B este în A, iar un element din B \\ A nu este în A. Deci cele două diferențe nu au elemente comune.",
+     "n": [
+      5
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Fie A = {2, 4, 6} și B = {1, 3}. Care este A \\ B?",
+     "options": [
+      "{2, 4, 6}",
+      "{1, 3}",
+      "∅",
+      "{1, 2, 3, 4, 6}"
+     ],
+     "answer": 0,
+     "why": "Mulțimile sunt disjuncte, deci din A nu scoatem nimic: A \\ B = A.",
+     "n": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-l5",
+   "number": 5,
+   "title": "Recapitulare și completări",
+   "section": "1.3 Divizibilitate în mulțimea numerelor naturale",
+   "pages": "p. 23-25",
+   "theory": [
+    {
+     "term": "Divizibilitatea",
+     "kind": "definition",
+     "important": true,
+     "text": "Numărul natural a **este divizibil** cu numărul natural b (sau a **se divide** la b) dacă există un număr natural c astfel încât a = b · c. Scriem a ⋮ b sau b | a (citim: „b divide pe a”). Dacă b nu divide pe a, scriem b ∤ a. În clasa a VI-a considerăm ca divizori numai numere nenule.",
+     "examples": [
+      "6 ⋮ 3, pentru că 6 = 3 · 2.",
+      "3 | 6",
+      "4 ∤ 6"
+     ],
+     "worked": [
+      {
+       "q": "Arată că 91 este divizibil cu 7.",
+       "steps": [
+        "Căutăm un număr natural c cu 91 = 7 · c.",
+        "91 = 7 · 13, iar 13 este număr natural.",
+        "Deci 91 ⋮ 7."
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Divizori și multipli",
+     "kind": "definition",
+     "important": true,
+     "text": "Dacă a ⋮ b, atunci a este un **multiplu** al lui b, iar b este un **divizor** al lui a. Notăm cu D_n mulțimea divizorilor lui n și cu M_n mulțimea multiplilor lui n. Pentru n nenul, D_n este **finită**, iar M_n este **infinită**.",
+     "examples": [
+      "D_{12} = {1, 2, 3, 4, 6, 12}",
+      "M_{7} = {0, 7, 14, 21, …}"
+     ],
+     "worked": [
+      {
+       "q": "Scrie D_{20} și primele patru elemente din M_{20}.",
+       "steps": [
+        "20 = 1 · 20 = 2 · 10 = 4 · 5",
+        "D_{20} = {1, 2, 4, 5, 10, 20}",
+        "M_{20} = {0, 20, 40, 60, …}"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Cazuri speciale și tipuri de divizori",
+     "kind": "property",
+     "text": "Zero este divizibil cu orice număr natural nenul. Orice număr natural a se divide la 1, iar dacă a este nenul, se divide și la el însuși. Numărul 0 nu este divizor al niciunui număr nenul. Pentru a ≥ 2, divizorii 1 și a se numesc **improprii**; ceilalți divizori, dacă există, se numesc **proprii**.",
+     "examples": [
+      "Divizorii improprii ai lui 6 sunt 1 și 6.",
+      "Divizorii proprii ai lui 6 sunt 2 și 3."
+     ]
+    },
+    {
+     "term": "Numere prime și numere compuse",
+     "kind": "classification",
+     "important": true,
+     "text": "Un număr natural p ≥ 2 care are exact doi divizori (1 și p) este **număr prim**. Un număr natural n ≥ 2 care nu este prim este **număr compus**: are cel puțin un divizor propriu. Numerele 0 și 1 nu sunt nici prime, nici compuse. Singurul număr prim par este 2.",
+     "examples": [
+      "2, 7 și 11 sunt numere prime.",
+      "9 este compus, pentru că are și divizorul 3."
+     ]
+    },
+    {
+     "term": "Divizibilitatea în limbajul mulțimilor",
+     "kind": "method",
+     "text": "Ca să alegi dintr-o mulțime A numerele divizibile cu 2, calculezi A ∩ M_{2}. Numerele divizibile **și** cu 2, **și** cu 3 sunt cele din M_{2} ∩ M_{3} = M_{6}. Numerele divizibile cu **cel puțin unul** dintre ele sunt în M_{2} ∪ M_{3}. Mai general, dacă p și q sunt numere prime **diferite**, atunci M_p ∩ M_q = M_{pq}: un număr se divide și la p, și la q exact atunci când se divide la p · q.",
+     "worked": [
+      {
+       "q": "Fie A = {10, 12, 15, 18, 20, 21, 25, 30}. Alege numerele divizibile cu 2, cele divizibile cu 3, cele divizibile cu 6 și cele divizibile cu 2 sau cu 3.",
+       "steps": [
+        "B = A ∩ M_{2} = {10, 12, 18, 20, 30}",
+        "C = A ∩ M_{3} = {12, 15, 18, 21, 30}",
+        "Divizibile cu 6: B ∩ C = {12, 18, 30}",
+        "Divizibile cu 2 sau cu 3: B ∪ C = {10, 12, 15, 18, 20, 21, 30}"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Numere prime și pătrate perfecte",
+     "kind": "property",
+     "text": "Orice pătrat perfect diferit de 0 și de 1 are cel puțin trei divizori, deci nu este număr prim. Dacă p este prim, p | a și a este pătrat perfect, atunci p^2 | a. De aceea, dacă p | a, dar p^2 ∤ a, atunci a **nu** este pătrat perfect.",
+     "examples": [
+      "5 | 100 și 100 este pătrat perfect, deci și 25 | 100."
+     ],
+     "worked": [
+      {
+       "q": "Este 150 pătrat perfect?",
+       "steps": [
+        "3 este număr prim și 3 | 150, pentru că 150 = 3 · 50.",
+        "150 = 9 · 16 + 6, deci 9 ∤ 150.",
+        "150 nu este pătrat perfect."
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Când spunem că a ⋮ b?",
+     "back": "Când există un număr natural c astfel încât a = b · c.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Cum citim 4 | 20?",
+     "back": "4 divide pe 20 (20 este divizibil cu 4).",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Care dintre mulțimile D_n și M_n este infinită (n nenul)?",
+     "back": "M_n, mulțimea multiplilor. D_n este finită.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Care sunt divizorii improprii ai unui număr a ≥ 2?",
+     "back": "1 și a",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Ce este un număr prim?",
+     "back": "Un număr natural p ≥ 2 care are exact doi divizori: 1 și p.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Sunt 0 și 1 numere prime?",
+     "back": "Nu. Ele nu sunt nici prime, nici compuse.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Cu ce mulțime este egală M_{2} ∩ M_{3}?",
+     "back": "M_{6}",
+     "n": [
+      4
+     ]
+    },
+    {
+     "front": "p este prim, p | a, dar p^2 ∤ a. Ce știm despre a?",
+     "back": "a nu este pătrat perfect.",
+     "n": [
+      5
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Care scriere înseamnă „45 este divizibil cu 9”?",
+     "options": [
+      "45 | 9",
+      "9 ⋮ 45",
+      "45 ⋮ 9",
+      "45 ∤ 9"
+     ],
+     "answer": 2,
+     "why": "a ⋮ b înseamnă „a este divizibil cu b”. Același lucru se poate scrie 9 | 45.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Ca să arăți că 104 ⋮ 13, scrii 104 = 13 · c. Cât este numărul natural c?",
+     "answers": [
+      "8"
+     ],
+     "check": "104/13",
+     "why": "13 · 8 = 104",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care este mulțimea D_{18}?",
+     "options": [
+      "{1, 2, 3, 6, 9, 18}",
+      "{2, 3, 6, 9}",
+      "{1, 2, 3, 6, 9}",
+      "{0, 18, 36, 54, …}"
+     ],
+     "answer": 0,
+     "why": "Divizorii lui 18 sunt 1, 2, 3, 6, 9 și 18. Nu îi uita pe 1 și pe 18.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Câte elemente mai mici decât 50 are mulțimea M_{8}, a multiplilor lui 8?",
+     "answers": [
+      "7"
+     ],
+     "check": "49//8+1",
+     "why": "Sunt 0, 8, 16, 24, 32, 40 și 48. Și 0 este multiplu al lui 8.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Numărul 0 este divizor al numărului 5.",
+     "answer": false,
+     "why": "0 nu este divizor al niciunui număr nenul: nu există c cu 5 = 0 · c.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care sunt divizorii proprii ai numărului 15?",
+     "options": [
+      "1 și 15",
+      "1, 3, 5 și 15",
+      "5 și 15",
+      "3 și 5"
+     ],
+     "answer": 3,
+     "why": "D_{15} = {1, 3, 5, 15}. Fără divizorii improprii 1 și 15 rămân 3 și 5.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "classify",
+     "q": "Grupează numerele.",
+     "categories": [
+      "prim",
+      "compus",
+      "nici prim, nici compus"
+     ],
+     "items": [
+      {
+       "t": "1",
+       "c": 2
+      },
+      {
+       "t": "2",
+       "c": 0
+      },
+      {
+       "t": "9",
+       "c": 1
+      },
+      {
+       "t": "29",
+       "c": 0
+      },
+      {
+       "t": "51",
+       "c": 1
+      },
+      {
+       "t": "0",
+       "c": 2
+      }
+     ],
+     "why": "2 și 29 au exact doi divizori. 9 = 3 · 3 și 51 = 3 · 17 sunt compuse. 0 și 1 nu sunt nici prime, nici compuse.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Fie A = {8, 9, 12, 16, 18, 24, 27}. Care este A ∩ M_{6}?",
+     "options": [
+      "{8, 12, 16, 18, 24}",
+      "{12, 18, 24}",
+      "{9, 12, 18, 24, 27}",
+      "{8, 9, 12, 16, 18, 24, 27}"
+     ],
+     "answer": 1,
+     "why": "Numai 12, 18 și 24 sunt multipli ai lui 6.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Orice număr natural divizibil cu 2 și cu 5 este divizibil și cu 10.",
+     "answer": true,
+     "why": "2 și 5 sunt numere prime diferite, deci M_{2} ∩ M_{5} = M_{10}.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Numărul 90 este divizibil cu 5, dar nu și cu 25. Ce putem spune sigur?",
+     "options": [
+      "90 este pătrat perfect.",
+      "90 este număr prim.",
+      "90 nu este pătrat perfect.",
+      "90 este divizibil cu 25."
+     ],
+     "answer": 2,
+     "why": "5 este prim, 5 | 90 și 25 ∤ 90, deci 90 nu este pătrat perfect.",
+     "n": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-l6",
+   "number": 6,
+   "title": "Descompunerea în produs de puteri de numere prime",
+   "section": "1.3 Divizibilitate în mulțimea numerelor naturale",
+   "pages": "p. 26-28",
+   "theory": [
+    {
+     "term": "Descompunerea în factori primi",
+     "kind": "definition",
+     "important": true,
+     "text": "Orice număr natural n ≥ 2 se poate scrie ca o **putere a unui număr prim** sau ca un **produs de puteri cu baze prime diferite**. Această scriere se numește **descompunerea în factori primi** a lui n. Ea este **unică**, dacă nu ținem cont de ordinea factorilor.",
+     "examples": [
+      "7 = 7^1",
+      "16 = 2^4",
+      "40 = 2^3 · 5"
+     ]
+    },
+    {
+     "term": "Algoritmul de descompunere",
+     "kind": "method",
+     "important": true,
+     "text": "Găsește un divizor prim al numărului și împarte. Caută apoi un divizor prim al câtului și împarte din nou. Continuă până când câtul este 1. La final, scrie factorii egali ca puteri. Poți lucra cu o linie verticală (numerele în stânga, divizorii primi în dreapta) sau cu o schemă în formă de arbore.",
+     "worked": [
+      {
+       "q": "Descompune în factori primi numărul 180.",
+       "steps": [
+        "180 : 2 = 90",
+        "90 : 2 = 45",
+        "45 : 3 = 15",
+        "15 : 3 = 5",
+        "5 : 5 = 1",
+        "180 = 2^2 · 3^2 · 5"
+       ]
+      },
+      {
+       "q": "Descompune în factori primi numărul 98.",
+       "steps": [
+        "98 : 2 = 49",
+        "49 : 7 = 7",
+        "7 : 7 = 1",
+        "98 = 2 · 7^2"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Scurtătura cu puterile lui 10",
+     "kind": "tip",
+     "text": "Dacă numărul se divide la o putere a lui 10, folosește regula 10^n = 2^n · 5^n. Așa obții dintr-odată doi dintre factorii primi.",
+     "examples": [
+      "100 = 10^2 = 2^2 · 5^2"
+     ],
+     "worked": [
+      {
+       "q": "Descompune în factori primi numărul 600.",
+       "steps": [
+        "600 = 6 · 100",
+        "600 = 2 · 3 · 2^2 · 5^2",
+        "600 = 2^3 · 3 · 5^2"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Recunoașterea pătratelor perfecte",
+     "kind": "property",
+     "important": true,
+     "text": "Dacă un număr natural (cel puțin 2) este **pătrat perfect**, toți exponenții din descompunerea lui în factori primi sunt **pare**. Și invers: dacă toți exponenții sunt pari, numărul este pătrat perfect. Este de ajuns un singur exponent impar ca numărul să nu fie pătrat perfect.",
+     "examples": [
+      "144 = 2^4 · 3^2 este pătrat perfect: 144 = 12^2.",
+      "72 = 2^3 · 3^2 nu este pătrat perfect."
+     ]
+    },
+    {
+     "term": "Probleme rezolvate cu descompunerea",
+     "kind": "method",
+     "text": "Când cunoști un produs de numere naturale și știi că unele dintre ele sunt prime, descompune produsul în factori primi. Un factor al produsului care este număr prim nu poate fi decât unul dintre numerele prime din descompunere. Analizează apoi fiecare caz.",
+     "worked": [
+      {
+       "q": "a și b sunt numere naturale, a este prim și a · b = 44. Află toate valorile posibile ale sumei a + b.",
+       "steps": [
+        "44 = 2^2 · 11, deci a poate fi 2 sau 11.",
+        "Dacă a = 2, atunci b = 22 și a + b = 24.",
+        "Dacă a = 11, atunci b = 4 și a + b = 15."
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce înseamnă să descompui un număr în factori primi?",
+     "back": "Să îl scrii ca putere a unui număr prim sau ca produs de puteri cu baze prime diferite.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Este unică descompunerea în factori primi?",
+     "back": "Da, dacă nu ținem cont de ordinea factorilor.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Când se oprește algoritmul de descompunere?",
+     "back": "Când obținem câtul 1.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Cum se descompune 10^n?",
+     "back": "10^n = 2^n · 5^n",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Cum recunoști un pătrat perfect din descompunere?",
+     "back": "Toți exponenții factorilor primi sunt pari.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "a este prim și a · b = 15. Ce valori poate avea a?",
+     "back": "3 sau 5, adică factorii primi ai lui 15.",
+     "n": [
+      4
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Care este descompunerea în factori primi a numărului 60?",
+     "options": [
+      "4 · 3 · 5",
+      "2 · 3 · 10",
+      "2^2 · 3 · 5",
+      "2^2 · 15"
+     ],
+     "answer": 2,
+     "why": "Toți factorii trebuie să fie numere prime. 4, 10 și 15 nu sunt prime.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Scrierile 2^3 · 5 și 5 · 2^3 reprezintă aceeași descompunere în factori primi a numărului 40.",
+     "answer": true,
+     "check": "2**3*5 == 5*2**3",
+     "why": "Diferă doar ordinea factorilor.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Ce număr are descompunerea în factori primi 2^2 · 3 · 7?",
+     "answers": [
+      "84"
+     ],
+     "check": "2**2*3*7",
+     "why": "4 · 3 · 7 = 84",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "În descompunerea 360 = 2^a · 3^2 · 5, cât este a?",
+     "answers": [
+      "3"
+     ],
+     "check": "ndiv(360//(3**2*5))-1",
+     "why": "360 : (9 · 5) = 8 = 2^3, deci a = 3.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "match",
+     "q": "Asociază fiecare număr cu descompunerea lui.",
+     "pairs": [
+      [
+       "18",
+       "2 · 3^2"
+      ],
+      [
+       "50",
+       "2 · 5^2"
+      ],
+      [
+       "63",
+       "3^2 · 7"
+      ],
+      [
+       "72",
+       "2^3 · 3^2"
+      ]
+     ],
+     "why": "Verifică prin înmulțire: 2 · 9 = 18, 2 · 25 = 50, 9 · 7 = 63, 8 · 9 = 72.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Care este descompunerea în factori primi a numărului 4 000?",
+     "options": [
+      "2^2 · 10^3",
+      "2^5 · 5^3",
+      "2^3 · 5^5",
+      "2^4 · 5^3"
+     ],
+     "answer": 1,
+     "why": "4 000 = 4 · 10^3 = 2^2 · 2^3 · 5^3 = 2^5 · 5^3.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "classify",
+     "q": "Grupează numerele date prin descompunere.",
+     "categories": [
+      "pătrat perfect",
+      "nu e pătrat perfect"
+     ],
+     "items": [
+      {
+       "t": "2^4 · 3^2",
+       "c": 0
+      },
+      {
+       "t": "2^3 · 5^2",
+       "c": 1
+      },
+      {
+       "t": "7^6",
+       "c": 0
+      },
+      {
+       "t": "3^2 · 11",
+       "c": 1
+      },
+      {
+       "t": "5^2 · 13^4",
+       "c": 0
+      }
+     ],
+     "why": "Un număr este pătrat perfect doar dacă toți exponenții sunt pari. 11 înseamnă 11^1, deci are exponentul impar.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Care este cel mai mic număr natural nenul cu care trebuie să înmulțești 2^3 · 3^2 · 7 ca să obții un pătrat perfect?",
+     "answers": [
+      "14"
+     ],
+     "check": "2*7",
+     "why": "Exponenții lui 2 și 7 sunt impari. Înmulțim cu 2 · 7 = 14 și obținem 2^4 · 3^2 · 7^2.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "a și b sunt numere naturale, a este prim și a · b = 20. Care este cea mai mare valoare posibilă a sumei a + b?",
+     "answers": [
+      "12"
+     ],
+     "check": "max(2+20//2, 5+20//5)",
+     "why": "20 = 2^2 · 5. Pentru a = 2 obținem 2 + 10 = 12, iar pentru a = 5 obținem 5 + 4 = 9.",
+     "n": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-l7",
+   "number": 7,
+   "title": "Cel mai mare divizor comun. Numere prime între ele",
+   "section": "1.3 Divizibilitate în mulțimea numerelor naturale",
+   "pages": "p. 28-31",
+   "theory": [
+    {
+     "term": "Divizor comun",
+     "kind": "definition",
+     "text": "Dacă d | a și d | b, atunci d este un **divizor comun** al numerelor a și b. Mulțimea divizorilor comuni este D_a ∩ D_b. Numărul 1 este divizor comun al oricăror numere naturale. Dacă a și b sunt nenule, un divizor comun nu poate fi mai mare decât a sau decât b.",
+     "worked": [
+      {
+       "q": "Află divizorii comuni ai numerelor 14 și 21.",
+       "steps": [
+        "D_{14} = {1, 2, 7, 14}",
+        "D_{21} = {1, 3, 7, 21}",
+        "D_{14} ∩ D_{21} = {1, 7}"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Cel mai mare divizor comun",
+     "kind": "definition",
+     "important": true,
+     "text": "Fie a și b numere naturale, dintre care cel puțin unul este nenul. **Cel mai mare divizor comun** al lor este cel mai mare număr natural nenul care îi divide pe amândouă. Se notează c.m.m.d.c.(a, b) sau, pe scurt, **(a, b)**. El este și multiplu al tuturor celorlalți divizori comuni. La mai multe numere, definiția este la fel.",
+     "examples": [
+      "Divizorii comuni ai lui 8 și 12 sunt 1, 2 și 4, deci (8, 12) = 4.",
+      "(6, 12, 51) = 3"
+     ]
+    },
+    {
+     "term": "Calculul c.m.m.d.c. prin descompunere",
+     "kind": "method",
+     "important": true,
+     "text": "1) Descompune numerele în factori primi. 2) Ia **numai factorii comuni**, fiecare o singură dată, cu **cel mai mic exponent**. 3) Înmulțește-i. Dacă numerele nu au factori primi comuni, c.m.m.d.c. este 1.",
+     "worked": [
+      {
+       "q": "Calculează (72, 120).",
+       "steps": [
+        "72 = 2^3 · 3^2",
+        "120 = 2^3 · 3 · 5",
+        "Factorii comuni sunt 2 și 3; cele mai mici puteri sunt 2^3 și 3.",
+        "(72, 120) = 2^3 · 3 = 24"
+       ]
+      },
+      {
+       "q": "Calculează (36, 60, 84).",
+       "steps": [
+        "36 = 2^2 · 3^2",
+        "60 = 2^2 · 3 · 5",
+        "84 = 2^2 · 3 · 7",
+        "(36, 60, 84) = 2^2 · 3 = 12"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Rezultate imediate pentru c.m.m.d.c.",
+     "kind": "property",
+     "text": "Pentru orice n nenul: (0, n) = n și (1, n) = 1. Dacă a și b sunt nenule și a | b, atunci (a, b) = a. Dacă p și q sunt numere prime diferite, atunci (p, q) = 1.",
+     "examples": [
+      "(0, 9) = 9",
+      "(1, 12) = 1",
+      "(5, 20) = 5",
+      "(7, 13) = 1"
+     ]
+    },
+    {
+     "term": "Numere prime între ele",
+     "kind": "definition",
+     "important": true,
+     "text": "Două numere naturale nenule a și b sunt **prime între ele** dacă (a, b) = 1. Ele nu trebuie să fie și numere prime: pot fi chiar amândouă compuse.",
+     "examples": [
+      "(8, 15) = 1, deși 8 și 15 sunt numere compuse.",
+      "(21, 10) = 1"
+     ]
+    },
+    {
+     "term": "Problema cu resturi: cel mai mare împărțitor",
+     "kind": "method",
+     "text": "Dacă a împărțit la d dă restul r, atunci d | (a − r) și d > r. Când două numere se împart la același d, căutăm d printre divizorii comuni ai celor două diferențe. **Cel mai mare** d posibil este c.m.m.d.c. al diferențelor, dacă este mai mare decât ambele resturi.",
+     "worked": [
+      {
+       "q": "Împărțind 50 și 66 la același număr natural d, obținem resturile 2 și, respectiv, 6. Care este cel mai mare d posibil?",
+       "steps": [
+        "d | (50 − 2), adică d | 48.",
+        "d | (66 − 6), adică d | 60.",
+        "(48, 60) = 12 și 12 > 6.",
+        "d = 12. Verificare: 50 = 12 · 4 + 2 și 66 = 12 · 5 + 6."
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce este un divizor comun al numerelor a și b?",
+     "back": "Un număr care le divide pe amândouă.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce înseamnă (a, b)?",
+     "back": "Cel mai mare divizor comun al numerelor a și b.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Ce factori și ce exponenți iei la c.m.m.d.c.?",
+     "back": "Numai factorii primi comuni, cu cel mai mic exponent.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Cât este (0, n), pentru n nenul?",
+     "back": "n",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Cât este (a, b) dacă a | b, cu a și b nenule?",
+     "back": "a",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Când sunt a și b prime între ele?",
+     "back": "Când (a, b) = 1.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "front": "a împărțit la d dă restul r. Ce știm despre d?",
+     "back": "d | (a − r) și d > r.",
+     "n": [
+      5
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Care este mulțimea divizorilor comuni ai numerelor 16 și 24?",
+     "options": [
+      "{2, 4, 8}",
+      "{1, 2, 4, 8, 16}",
+      "{8}",
+      "{1, 2, 4, 8}"
+     ],
+     "answer": 3,
+     "why": "D_{16} ∩ D_{24} = {1, 2, 4, 8}. Și 1 este divizor comun.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Calculează (48, 60).",
+     "answers": [
+      "12"
+     ],
+     "check": "gcd(48,60)",
+     "why": "48 = 2^4 · 3 și 60 = 2^2 · 3 · 5, deci (48, 60) = 2^2 · 3 = 12.",
+     "n": [
+      1,
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Dacă a = 2^3 · 3 · 5^2 și b = 2^2 · 3^4 · 7, atunci (a, b) este:",
+     "options": [
+      "2^3 · 3^4",
+      "2^2 · 3",
+      "2^3 · 3^4 · 5^2 · 7",
+      "2 · 3"
+     ],
+     "answer": 1,
+     "why": "Luăm doar factorii comuni 2 și 3, cu cel mai mic exponent: 2^2 · 3.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Calculează (28, 42, 70).",
+     "answers": [
+      "14"
+     ],
+     "check": "gcd(28,42,70)",
+     "why": "28 = 2^2 · 7, 42 = 2 · 3 · 7 și 70 = 2 · 5 · 7. Factorii comuni dau 2 · 7 = 14.",
+     "n": [
+      1,
+      2
+     ]
+    },
+    {
+     "type": "match",
+     "q": "Asociază fiecare c.m.m.d.c. cu valoarea lui.",
+     "pairs": [
+      [
+       "(0, 17)",
+       "17"
+      ],
+      [
+       "(1, 25)",
+       "1"
+      ],
+      [
+       "(9, 36)",
+       "9"
+      ],
+      [
+       "(14, 21)",
+       "7"
+      ]
+     ],
+     "why": "(0, n) = n, (1, n) = 1, iar dacă a | b, atunci (a, b) = a. Pentru 14 și 21, factorul comun este 7.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "classify",
+     "q": "Grupează perechile de numere.",
+     "categories": [
+      "prime între ele",
+      "nu sunt prime între ele"
+     ],
+     "items": [
+      {
+       "t": "8 și 15",
+       "c": 0
+      },
+      {
+       "t": "14 și 35",
+       "c": 1
+      },
+      {
+       "t": "9 și 28",
+       "c": 0
+      },
+      {
+       "t": "26 și 39",
+       "c": 1
+      },
+      {
+       "t": "11 și 13",
+       "c": 0
+      },
+      {
+       "t": "21 și 27",
+       "c": 1
+      }
+     ],
+     "why": "Perechile cu un divizor comun mai mare decât 1 nu sunt prime între ele: 7 pentru 14 și 35, 13 pentru 26 și 39, 3 pentru 21 și 27.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Dacă două numere sunt prime între ele, atunci amândouă sunt numere prime.",
+     "answer": false,
+     "why": "8 și 15 sunt prime între ele, dar amândouă sunt compuse.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Împărțind 87 și 111 la același număr natural d, obținem resturile 3 și, respectiv, 6. Care este cel mai mare d posibil?",
+     "answers": [
+      "21"
+     ],
+     "check": "gcd(87-3, 111-6)",
+     "why": "d divide pe 84 și pe 105, iar (84, 105) = 21, care este mai mare decât 6.",
+     "n": [
+      5
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Din 48 de mere și 72 de pere facem pachete identice, folosind toate fructele. Care este cel mai mare număr de pachete?",
+     "answers": [
+      "24"
+     ],
+     "check": "gcd(48,72)",
+     "why": "Numărul de pachete trebuie să dividă și pe 48, și pe 72. Cel mai mare este (48, 72) = 24.",
+     "n": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-l8",
+   "number": 8,
+   "title": "Cel mai mic multiplu comun",
+   "section": "1.3 Divizibilitate în mulțimea numerelor naturale",
+   "pages": "p. 31-33",
+   "theory": [
+    {
+     "term": "Multiplu comun",
+     "kind": "definition",
+     "text": "Dacă m ⋮ a și m ⋮ b, atunci m este un **multiplu comun** al numerelor a și b. Mulțimea multiplilor comuni este M_a ∩ M_b. Numărul 0 este multiplu comun al oricăror numere naturale.",
+     "examples": [
+      "M_{4} ∩ M_{6} = {0, 12, 24, 36, …}"
+     ]
+    },
+    {
+     "term": "Cel mai mic multiplu comun",
+     "kind": "definition",
+     "important": true,
+     "text": "**Cel mai mic multiplu comun** al numerelor nenule a și b este cel mai mic număr natural **nenul** care este multiplu al amândurora. Se notează c.m.m.m.c.[a, b] sau, pe scurt, **[a, b]**. Toți multiplii comuni ai lui a și b sunt multipli ai lui [a, b]. La mai multe numere, definiția este la fel.",
+     "worked": [
+      {
+       "q": "Află [6, 8] cu ajutorul mulțimilor de multipli.",
+       "steps": [
+        "M_{6} = {0, 6, 12, 18, 24, …}",
+        "M_{8} = {0, 8, 16, 24, …}",
+        "Cel mai mic multiplu comun nenul este 24, deci [6, 8] = 24."
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Calculul c.m.m.m.c. prin descompunere",
+     "kind": "method",
+     "important": true,
+     "text": "1) Descompune numerele în factori primi. 2) Ia **toți factorii, comuni și necomuni**, fiecare o singură dată, cu **cel mai mare exponent**. 3) Înmulțește-i.",
+     "worked": [
+      {
+       "q": "Calculează [72, 120].",
+       "steps": [
+        "72 = 2^3 · 3^2",
+        "120 = 2^3 · 3 · 5",
+        "[72, 120] = 2^3 · 3^2 · 5 = 360"
+       ]
+      },
+      {
+       "q": "Calculează [12, 18, 20].",
+       "steps": [
+        "12 = 2^2 · 3",
+        "18 = 2 · 3^2",
+        "20 = 2^2 · 5",
+        "[12, 18, 20] = 2^2 · 3^2 · 5 = 180"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Rezultate imediate pentru c.m.m.m.c.",
+     "kind": "property",
+     "text": "Prin convenție, [0, n] = 0 pentru orice număr natural n. Pentru n nenul, [1, n] = n. Dacă a și b sunt nenule și a | b, atunci [a, b] = b. Dacă a și b sunt prime între ele, atunci [a, b] = a · b.",
+     "examples": [
+      "[0, 7] = 0",
+      "[1, 8] = 8",
+      "[3, 9] = 9",
+      "[7, 8] = 56"
+     ]
+    },
+    {
+     "term": "Legătura dintre c.m.m.d.c. și c.m.m.m.c.",
+     "kind": "property",
+     "important": true,
+     "text": "Pentru **două** numere naturale nenule a și b: a · b = (a, b) · [a, b]. Cu această relație afli una dintre cele patru valori când le cunoști pe celelalte trei.",
+     "examples": [
+      "28 · 21 = 7 · 84 = 588"
+     ],
+     "worked": [
+      {
+       "q": "Știm că (a, b) = 6, [a, b] = 90 și a = 18. Află b.",
+       "steps": [
+        "a · b = (a, b) · [a, b]",
+        "18 · b = 6 · 90 = 540",
+        "b = 540 : 18 = 30"
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Probleme cu cel mai mic multiplu comun",
+     "kind": "method",
+     "text": "Folosești c.m.m.m.c. când ceva se repetă și vrei să afli când coincide din nou sau când un număr trebuie să se grupeze exact în mai multe moduri. Dacă, la fiecare grupare, rămâne **același rest r**, atunci n − r este multiplu comun al mărimilor grupelor, iar r este mai mic decât fiecare dintre ele.",
+     "worked": [
+      {
+       "q": "Un număr de timbre este între 50 și 100. Grupate câte 4, câte 6 sau câte 10, rămân de fiecare dată 3. Câte timbre sunt?",
+       "steps": [
+        "n − 3 este multiplu comun al numerelor 4, 6 și 10.",
+        "[4, 6, 10] = 60, deci n − 3 este multiplu al lui 60.",
+        "Între 50 și 100 convine n − 3 = 60.",
+        "n = 63"
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce număr este multiplu comun al oricăror numere naturale?",
+     "back": "0",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce înseamnă [a, b], pentru a și b nenule?",
+     "back": "Cel mai mic număr natural nenul care este multiplu și al lui a, și al lui b.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Ce factori și ce exponenți iei la c.m.m.m.c.?",
+     "back": "Toți factorii primi, comuni și necomuni, cu cel mai mare exponent.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "Cât este [a, b] dacă a și b sunt prime între ele?",
+     "back": "a · b",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Cât este [a, b] dacă a | b, cu a și b nenule?",
+     "back": "b",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "Ce relație leagă a · b de (a, b) și [a, b]?",
+     "back": "a · b = (a, b) · [a, b]",
+     "n": [
+      4
+     ]
+    },
+    {
+     "front": "La grupări câte 6 sau câte 8 rămân mereu 5. Ce știm despre n − 5?",
+     "back": "n − 5 este multiplu comun al lui 6 și 8.",
+     "n": [
+      5
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "mcq",
+     "q": "Care dintre numere este multiplu comun al numerelor 6 și 10?",
+     "options": [
+      "16",
+      "20",
+      "60",
+      "12"
+     ],
+     "answer": 2,
+     "check": "2*lcm(6,10)",
+     "why": "60 = 6 · 10, deci se divide și la 6, și la 10.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Numărul 0 este multiplu comun al numerelor 7 și 9.",
+     "answer": true,
+     "check": "0 % 7 == 0 and 0 % 9 == 0",
+     "why": "0 = 7 · 0 și 0 = 9 · 0.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Calculează [9, 12].",
+     "answers": [
+      "36"
+     ],
+     "check": "lcm(9,12)",
+     "why": "Multiplii comuni nenuli sunt 36, 72, …; cel mai mic este 36.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Dacă a = 2^3 · 5 și b = 2 · 3^2 · 5, atunci [a, b] este:",
+     "options": [
+      "2 · 5",
+      "2^3 · 3^2 · 5",
+      "2^3 · 5",
+      "2^4 · 3^2 · 5^2"
+     ],
+     "answer": 1,
+     "why": "Luăm toți factorii 2, 3 și 5, fiecare cu cel mai mare exponent.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Calculează [8, 14, 28].",
+     "answers": [
+      "56"
+     ],
+     "check": "lcm(8,14,28)",
+     "why": "8 = 2^3, 14 = 2 · 7 și 28 = 2^2 · 7, deci [8, 14, 28] = 2^3 · 7 = 56.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "match",
+     "q": "Asociază fiecare c.m.m.m.c. cu valoarea lui.",
+     "pairs": [
+      [
+       "[1, 19]",
+       "19"
+      ],
+      [
+       "[0, 8]",
+       "0"
+      ],
+      [
+       "[5, 25]",
+       "25"
+      ],
+      [
+       "[4, 9]",
+       "36"
+      ]
+     ],
+     "why": "[1, n] = n, [0, n] = 0, dacă a | b atunci [a, b] = b, iar 4 și 9 sunt prime între ele.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Pentru numerele naturale a și b știm că (a, b) = 4, [a, b] = 120 și a = 20. Află b.",
+     "answers": [
+      "24"
+     ],
+     "check": "4*120//20",
+     "why": "20 · b = 4 · 120 = 480, deci b = 24.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Un bec clipește la fiecare 15 secunde, iar altul la fiecare 20 de secunde. Acum au clipit împreună. Peste câte secunde vor clipi din nou împreună, pentru prima dată?",
+     "answers": [
+      "60"
+     ],
+     "check": "lcm(15,20)",
+     "why": "Căutăm [15, 20] = 60.",
+     "n": [
+      1,
+      5
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "O bibliotecă are între 100 și 150 de cărți. Puse câte 6, câte 8 sau câte 9 pe raft, rămân de fiecare dată 5 cărți pe dinafară. Câte cărți are biblioteca?",
+     "answers": [
+      "149"
+     ],
+     "check": "2*lcm(6,8,9)+5",
+     "why": "n − 5 este multiplu al lui [6, 8, 9] = 72. Pentru n − 5 = 144 obținem n = 149.",
+     "n": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-l9",
+   "number": 9,
+   "title": "Proprietăți ale divizibilității în ℕ",
+   "section": "1.3 Divizibilitate în mulțimea numerelor naturale",
+   "pages": "p. 34-35",
+   "theory": [
+    {
+     "term": "Orice număr nenul se divide cu el însuși",
+     "kind": "property",
+     "text": "Pentru orice a ∈ ℕ^*: a ⋮ a, pentru că a = a · 1. Această proprietate se numește **reflexivitate**.",
+     "examples": [
+      "17 ⋮ 17"
+     ]
+    },
+    {
+     "term": "Divizibilitate în ambele sensuri",
+     "kind": "property",
+     "text": "Dacă a, b ∈ ℕ, a ⋮ b și b ⋮ a, atunci a = b. Această proprietate se numește **antisimetrie**.",
+     "examples": [
+      "Din 11 ⋮ p și p ⋮ 11 rezultă p = 11.",
+      "Din 1 ⋮ p, cu p ∈ ℕ, rezultă p = 1."
+     ]
+    },
+    {
+     "term": "Tranzitivitatea divizibilității",
+     "kind": "property",
+     "important": true,
+     "text": "Dacă a, b, c ∈ ℕ, a ⋮ b și b ⋮ c, atunci a ⋮ c. Pe scurt: un număr divizibil cu b este divizibil și cu toți divizorii lui b.",
+     "worked": [
+      {
+       "q": "Știm că n ⋮ 15. Arată că n ⋮ 5 și n ⋮ 3.",
+       "steps": [
+        "15 ⋮ 5 și 15 ⋮ 3.",
+        "Din n ⋮ 15 și 15 ⋮ 5 rezultă n ⋮ 5.",
+        "Din n ⋮ 15 și 15 ⋮ 3 rezultă n ⋮ 3."
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Divizibilitatea sumei și a diferenței",
+     "kind": "theorem",
+     "important": true,
+     "text": "Dacă d | a și d | b, atunci d | (a + b) și, când a ≥ b, d | (a − b). De asemenea, dacă d divide o sumă sau o diferență de două numere naturale și divide unul dintre cei doi termeni, atunci îl divide și pe celălalt. Atenție: dacă d divide doar suma, nu rezultă că divide termenii (5 | (2 + 3), dar 5 ∤ 2 și 5 ∤ 3).",
+     "worked": [
+      {
+       "q": "Arată, fără să calculezi suma, că 5 · 13 + 15 · 7 este divizibil cu 5.",
+       "steps": [
+        "5 | 5 · 13, pentru că 5 este factor în produs.",
+        "15 = 5 · 3, deci 5 | 15 · 7.",
+        "5 divide ambii termeni, deci 5 divide și suma."
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Divizorul unui produs",
+     "kind": "theorem",
+     "important": true,
+     "text": "Fie a, b, c numere naturale. Dacă a | b · c și numerele a și b sunt **prime între ele**, atunci a | c. Condiția (a, b) = 1 este importantă: 4 | 2 · 6, dar 4 ∤ 6, pentru că (4, 2) = 2.",
+     "worked": [
+      {
+       "q": "x este număr natural și 3 | 4 · x. Ce rezultă despre x?",
+       "steps": [
+        "(3, 4) = 1",
+        "3 divide produsul 4 · x și este prim cu 4.",
+        "Rezultă 3 | x."
+       ]
+      }
+     ]
+    },
+    {
+     "term": "Paritatea și singurul număr prim par",
+     "kind": "tip",
+     "text": "Singurul număr prim par este 2. Orice alt număr prim este impar. Dacă o sumă cu un termen impar este un număr prim mai mare decât 2, suma este impară, deci celălalt termen trebuie să fie par.",
+     "worked": [
+      {
+       "q": "Află numerele naturale n pentru care n și n + 9 sunt amândouă prime.",
+       "steps": [
+        "n + 9 este un număr prim mai mare decât 2, deci este impar.",
+        "Cum 9 este impar, n trebuie să fie par.",
+        "Singurul număr prim par este 2, deci n = 2.",
+        "Verificare: 2 și 11 sunt numere prime."
+       ]
+      }
+     ]
+    }
+   ],
+   "flashcards": [
+    {
+     "front": "Ce spune reflexivitatea divizibilității?",
+     "back": "Orice a ∈ ℕ^* se divide cu el însuși: a ⋮ a.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "front": "Ce rezultă din a ⋮ b și b ⋮ a, în ℕ?",
+     "back": "a = b",
+     "n": [
+      1
+     ]
+    },
+    {
+     "front": "Ce rezultă din a ⋮ b și b ⋮ c?",
+     "back": "a ⋮ c (tranzitivitate)",
+     "n": [
+      2
+     ]
+    },
+    {
+     "front": "d | a și d | b. Ce rezultă despre sumă și diferență?",
+     "back": "d | (a + b) și d | (a − b), pentru a ≥ b.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "d | (a + b) și d | a. Ce rezultă?",
+     "back": "d | b",
+     "n": [
+      3
+     ]
+    },
+    {
+     "front": "a | b · c și (a, b) = 1. Ce rezultă?",
+     "back": "a | c",
+     "n": [
+      4
+     ]
+    },
+    {
+     "front": "Care este singurul număr prim par?",
+     "back": "2",
+     "n": [
+      5
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "type": "tf",
+     "q": "Orice număr natural nenul este divizibil cu el însuși.",
+     "answer": true,
+     "why": "a = a · 1, deci a ⋮ a.",
+     "n": [
+      0
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "n este număr natural, 13 ⋮ n și n ⋮ 13. Cât este n?",
+     "answers": [
+      "13"
+     ],
+     "check": "gcd(13,13)",
+     "why": "Dacă două numere se divid unul pe altul, ele sunt egale: n = 13.",
+     "n": [
+      1
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Știm că numărul natural n este divizibil cu 12. Care afirmație este sigur adevărată?",
+     "options": [
+      "n ⋮ 24",
+      "n ⋮ 8",
+      "n ⋮ 4",
+      "n ⋮ 18"
+     ],
+     "answer": 2,
+     "why": "n ⋮ 12 și 12 ⋮ 4, deci n ⋮ 4. Pentru n = 12, celelalte afirmații sunt false.",
+     "n": [
+      2
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "Fără să calculezi sumele, alege suma care este divizibilă cu 7.",
+     "options": [
+      "7 · 8 + 5",
+      "14 · 3 + 10",
+      "21 + 15",
+      "7 · 15 + 14 · 9"
+     ],
+     "answer": 3,
+     "why": "7 divide și pe 7 · 15, și pe 14 · 9, deci divide suma. În celelalte sume, un termen se divide cu 7, iar celălalt nu.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Dacă 4 | (a + b), atunci sigur 4 | a și 4 | b.",
+     "answer": false,
+     "why": "Contraexemplu: a = 1 și b = 3. Suma 4 se divide cu 4, dar termenii nu.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Numărul natural x are proprietatea 6 | (x + 18). Care este restul împărțirii lui x la 6?",
+     "answers": [
+      "0"
+     ],
+     "check": "(6-18%6)%6",
+     "why": "6 divide suma și termenul 18, deci divide și x. Restul este 0.",
+     "n": [
+      3
+     ]
+    },
+    {
+     "type": "mcq",
+     "q": "x este număr natural și 5 | 8 · x. Ce rezultă sigur?",
+     "options": [
+      "5 | x",
+      "5 | 8",
+      "8 | x",
+      "x = 5"
+     ],
+     "answer": 0,
+     "why": "(5, 8) = 1, deci 5 trebuie să dividă pe x. De exemplu, x poate fi 10, deci nu rezultă x = 5.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "Pentru orice număr natural x, dacă 6 | 3 · x, atunci 6 | x.",
+     "answer": false,
+     "why": "Pentru x = 2: 6 | 6, dar 6 ∤ 2. Proprietatea nu se aplică, pentru că (6, 3) = 3, nu 1.",
+     "n": [
+      4
+     ]
+    },
+    {
+     "type": "fill",
+     "q": "Află numărul natural n știind că n și n + 15 sunt amândouă numere prime.",
+     "answers": [
+      "2"
+     ],
+     "check": "2*(isprime(2) and isprime(2+15))",
+     "why": "n + 15 este prim impar, deci n este par și prim: n = 2. Obținem numerele 2 și 17.",
+     "n": [
+      5
+     ]
+    }
+   ]
+  }
+ ]
+}

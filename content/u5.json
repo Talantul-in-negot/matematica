@@ -1,0 +1,424 @@
+{"unit":{"id":"u5","number":5,"title":"Noțiuni geometrice fundamentale","summary":"Unghiuri, drepte paralele și drepte perpendiculare, simetria față de o dreaptă și cercul."},
+"lessons":[
+
+{"id":"u5-l1","number":1,"title":"Recapitulare și completări","section":"5.1 Unghiuri în plan","pages":"p. 123-125",
+"theory":[
+{"term":"Unghiul","kind":"definition","text":"**Unghiul** este figura formată din două semidrepte cu aceeași origine. Semidreptele sunt **laturile**, iar originea comună este **vârful**. Unghiul cu laturile OA și OB se notează ∢AOB sau ∢BOA (litera vârfului stă la mijloc). Dacă în vârful O este un singur unghi, poți scrie și ∢O. Dacă iei alte puncte pe aceleași laturi (diferite de O), obții tot același unghi. Pentru un unghi ABC care nu este nul sau alungit, **interiorul** este format din punctele care sunt de aceeași parte a dreptei AB ca punctul C și de aceeași parte a dreptei BC ca punctul A.","examples":["Dacă M este pe latura OA și N pe latura OB (diferite de O), atunci ∢MON și ∢AOB sunt același unghi."]},
+{"term":"Grade, minute, secunde","kind":"rule","important":true,"text":"Unghiurile se măsoară în **grade sexagesimale**. Un grad este a 360-a parte dintr-un cerc întreg. El se împarte în minute, iar minutul în secunde: **1° = 60′**, **1′ = 60″**, deci 1° = 3600″. Măsura unui unghi studiat aici este cuprinsă între 0° și 180°.","examples":["2° = 120′","5′ = 300″"],
+"worked":[{"q":"Câte minute are un unghi de 4°35′?","steps":["4° = 4 · 60′ = 240′","240′ + 35′ = 275′"]}]},
+{"term":"Clasificarea unghiurilor","kind":"classification","text":"După măsură, un unghi poate fi: **nul** (0°, laturile sunt semidrepte identice), **ascuțit** (între 0° și 90°), **drept** (90°), **obtuz** (între 90° și 180°) sau **alungit** (180°, laturile sunt semidrepte opuse). Unghiurile ascuțite, drepte și obtuze sunt **unghiuri proprii**. Unghiul nul și unghiul alungit sunt **unghiuri improprii**.","examples":["47° este ascuțit","132° este obtuz"]},
+{"term":"Unghiuri congruente","kind":"definition","text":"Două unghiuri sunt **congruente** dacă se suprapun exact, adică atunci când au aceeași măsură. Scriem ∢ABC ≡ ∢DEF. Orice unghi este congruent cu el însuși. Dacă ∢A ≡ ∢B, atunci și ∢B ≡ ∢A. Dacă ∢A ≡ ∢B și ∢B ≡ ∢C, atunci ∢A ≡ ∢C."},
+{"term":"Adunarea și scăderea măsurilor","kind":"method","important":true,"text":"Aduni sau scazi separat gradele, minutele și secundele. La adunare, dacă ai cel puțin 60 de secunde, transformi 60″ în 1′; la fel, 60′ devin 1°. La scădere, dacă nu ai destule minute sau secunde, „împrumuți”: 1° = 60′, iar 1′ = 60″.","examples":["90° = 89°60′ = 89°59′60″"],
+"worked":[{"q":"Calculați 48°35′50″ + 21°40′25″.","steps":["Adunăm pe unități: 69°75′75″","75″ = 1′15″, deci avem 69°76′15″","76′ = 1°16′, deci rezultatul este 70°16′15″"]},{"q":"Calculați 72°15′ − 28°40′.","steps":["Nu putem scădea 40′ din 15′, așa că scriem 72°15′ = 71°75′","71°75′ − 28°40′ = 43°35′"]}]},
+{"term":"Înmulțirea și împărțirea cu un număr natural","kind":"method","text":"Ca să înmulțești o măsură cu un număr natural nenul, înmulțești fiecare parte (grade, minute, secunde), apoi faci transformările. Ca să o împarți, începi cu gradele; restul îl transformi în minute și îl aduni la minutele existente, apoi procedezi la fel cu secundele. Dacă la final secundele nu se împart exact, rezultatul se rotunjește.",
+"worked":[{"q":"Calculați 24°35′ · 3.","steps":["24° · 3 = 72° și 35′ · 3 = 105′","105′ = 1°45′","Rezultatul este 73°45′"]},{"q":"Calculați 125°36′ : 4.","steps":["125 = 4 · 31 + 1, deci obținem 31° și rămâne 1°","1° = 60′, iar 60′ + 36′ = 96′","96′ : 4 = 24′","Rezultatul este 31°24′"]}]}
+],
+"flashcards":[
+{"front":"Câte minute are 1°? Dar câte secunde?","back":"1° = 60′ = 3600″","n":[1]},
+{"front":"Ce este un unghi obtuz?","back":"Un unghi cu măsura mai mare de 90° și mai mică de 180°.","n":[2]},
+{"front":"Care sunt unghiurile improprii?","back":"Unghiul nul (0°) și unghiul alungit (180°).","n":[2]},
+{"front":"Când sunt două unghiuri congruente?","back":"Când au aceeași măsură (se suprapun exact).","n":[3]},
+{"front":"Cum scrii 90° ca să poți scădea minute?","back":"90° = 89°60′","n":[4]},
+{"front":"La împărțire, ce faci cu gradele rămase?","back":"Le transformi în minute (1° = 60′) și le aduni la minutele existente.","n":[5]},
+{"front":"Ce literă stă la mijloc în notația ∢MNP?","back":"N, adică vârful unghiului.","n":[0]}
+],
+"quiz":[
+{"type":"mcq","q":"Punctul M aparține laturii OA, iar punctul N aparține laturii OB a unghiului AOB (M și N sunt diferite de O). Ce poți spune despre ∢MON?","options":["Este un unghi mai mic decât ∢AOB","Este același unghi cu ∢AOB","Este complementul unghiului AOB","Are alt vârf decât ∢AOB"],"answer":1,"why":"Unghiul este dat de semidrepte, iar OM și ON sunt chiar laturile OA și OB.","n":[0]},
+{"type":"fill","q":"Câte minute are un unghi de 3°25′?","answers":["205"],"check":"3*60+25","why":"3° = 180′, iar 180′ + 25′ = 205′.","n":[1]},
+{"type":"classify","q":"Grupează unghiurile după măsură.","categories":["ascuțit","drept","obtuz","impropriu"],"items":[{"t":"37°","c":0},{"t":"90°","c":1},{"t":"135°","c":2},{"t":"180°","c":3},{"t":"89°59′","c":0},{"t":"90°1′","c":2},{"t":"0°","c":3}],"why":"Ascuțit: între 0° și 90°. Drept: 90°. Obtuz: între 90° și 180°. Impropriu: 0° sau 180°.","n":[2]},
+{"type":"tf","q":"Dacă ∢A ≡ ∢B și ∢B ≡ ∢C, atunci ∢A ≡ ∢C.","answer":true,"why":"Toate trei unghiurile au aceeași măsură (congruența este tranzitivă).","n":[3]},
+{"type":"mcq","q":"Calculați 47°38′ + 25°47′.","options":["73°25′","72°25′","73°85′","73°15′"],"answer":0,"why":"47°38′ + 25°47′ = 72°85′ = 73°25′, pentru că 60′ = 1°.","n":[4]},
+{"type":"mcq","q":"Calculați 90° − 36°42′.","options":["54°18′","53°58′","53°18′","54°42′"],"answer":2,"why":"90° = 89°60′, iar 89°60′ − 36°42′ = 53°18′.","n":[4]},
+{"type":"fill","q":"Calculați 18°24′ · 5. Câte grade obțineți?","answers":["92"],"check":"(18*60+24)*5/60","why":"18°24′ · 5 = 90°120′ = 92°.","n":[5]},
+{"type":"mcq","q":"Calculați 97°20′ : 4.","options":["24°5′","24°30′","25°20′","24°20′"],"answer":3,"why":"97 = 4 · 24 + 1. Gradul rămas înseamnă 60′, iar (60′ + 20′) : 4 = 20′.","n":[5]}
+]},
+
+{"id":"u5-l2","number":2,"title":"Unghiuri suplementare și complementare","section":"5.1 Unghiuri în plan","pages":"p. 126-128",
+"theory":[
+{"term":"Unghiuri suplementare","kind":"definition","important":true,"text":"Două unghiuri sunt **suplementare** dacă suma măsurilor lor este **180°**. Fiecare se numește **suplementul** celuilalt. Unghiurile nu trebuie să fie lipite unul de altul: contează doar suma.","examples":["100° și 80° sunt suplementare."],"figure":"unghiuri-suplementare"},
+{"term":"Unghiuri complementare","kind":"definition","important":true,"text":"Două unghiuri sunt **complementare** dacă suma măsurilor lor este **90°**. Fiecare se numește **complementul** celuilalt.","examples":["40°15′ și 49°45′ sunt complementare."],"figure":"unghiuri-complementare"},
+{"term":"Cum afli suplementul și complementul","kind":"method","text":"Suplementul unui unghi de a° are măsura **180° − a°**. Complementul unui unghi de b° (cel mult 90°) are măsura **90° − b°**. Când măsura are și minute, scrii 180° = 179°60′ și 90° = 89°60′.",
+"worked":[{"q":"Aflați complementul și suplementul unghiului de 38°25′.","steps":["Complementul: 89°60′ − 38°25′ = 51°35′","Suplementul: 179°60′ − 38°25′ = 141°35′"]}]},
+{"term":"Același suplement sau același complement","kind":"property","text":"Dacă două unghiuri sunt congruente, atunci și suplementele lor sunt congruente (la fel complementele, când unghiurile au cel mult 90°). Este adevărat și invers: dacă două unghiuri au **același suplement** (sau **același complement**), atunci ele sunt **congruente**. Aceasta este o metodă bună de a demonstra că două unghiuri sunt congruente.","examples":["Dacă ∢A + ∢C = 180° și ∢B + ∢C = 180°, atunci ∢A ≡ ∢B."]},
+{"term":"Probleme cu sumă și diferență sau raport","kind":"method","text":"Notează cu x măsura (în grade) a unuia dintre unghiuri, de obicei a celui mai mic. Scrie-l pe celălalt cu ajutorul lui x, apoi pune condiția: suma este 90° (complementare) sau 180° (suplementare).",
+"worked":[{"q":"Două unghiuri complementare au diferența măsurilor de 26°. Aflați-le.","steps":["Unghiul mic: x°; unghiul mare: (x + 26)°","x + x + 26 = 90, deci 2 · x = 64 și x = 32","Unghiurile au 32° și 58°"]},{"q":"Două unghiuri sunt suplementare, iar unul este de 3 ori mai mare decât celălalt. Aflați-le.","steps":["Unghiurile: x° și (3 · x)°","4 · x = 180, deci x = 45","Unghiurile au 45° și 135°"]}]}
+],
+"flashcards":[
+{"front":"Ce sumă au două unghiuri suplementare?","back":"180°","n":[0]},
+{"front":"Ce sumă au două unghiuri complementare?","back":"90°","n":[1]},
+{"front":"Cum afli complementul unui unghi de b°?","back":"90° − b°","n":[2]},
+{"front":"Cum afli suplementul unui unghi de a°?","back":"180° − a°","n":[2]},
+{"front":"Ce știi despre două unghiuri cu același suplement?","back":"Sunt congruente.","n":[3]},
+{"front":"Două unghiuri congruente și complementare au fiecare…?","back":"45°","n":[1,4]}
+],
+"quiz":[
+{"type":"tf","q":"Două unghiuri pot fi suplementare numai dacă au o latură comună.","answer":false,"why":"Contează doar ca suma măsurilor să fie 180°, oriunde ar fi desenate unghiurile.","n":[0]},
+{"type":"classify","q":"Grupează perechile de unghiuri.","categories":["complementare","suplementare","niciuna"],"items":[{"t":"35° și 55°","c":0},{"t":"110° și 70°","c":1},{"t":"60° și 60°","c":2},{"t":"40°30′ și 49°30′","c":0},{"t":"89° și 91°","c":1},{"t":"48° și 52°","c":2}],"why":"Suma 90° înseamnă complementare, iar suma 180° înseamnă suplementare.","n":[0,1]},
+{"type":"tf","q":"Un unghi obtuz nu are complement.","answer":true,"why":"Un unghi obtuz are mai mult de 90°, deci nu poate face parte dintr-o sumă egală cu 90°.","n":[1]},
+{"type":"fill","q":"Un unghi are măsura de 56°. Câte grade are complementul lui?","answers":["34"],"check":"90-56","why":"90° − 56° = 34°.","n":[2]},
+{"type":"fill","q":"Un unghi are măsura de 107°. Câte grade are suplementul lui?","answers":["73"],"check":"180-107","why":"180° − 107° = 73°.","n":[2]},
+{"type":"mcq","q":"Care este complementul unghiului de 62°15′?","options":["28°45′","117°45′","27°45′","27°15′"],"answer":2,"why":"89°60′ − 62°15′ = 27°45′.","n":[2]},
+{"type":"mcq","q":"Unghiurile A și C sunt suplementare. Unghiurile B și C sunt tot suplementare. Ce rezultă sigur?","options":["∢A ≡ ∢B","∢A și ∢B sunt suplementare","∢A și ∢B sunt complementare","∢A ≡ ∢C"],"answer":0,"why":"∢A și ∢B au același suplement (∢C), deci sunt congruente.","n":[3]},
+{"type":"fill","q":"Două unghiuri complementare au diferența măsurilor de 18°. Câte grade are unghiul mai mare?","answers":["54"],"check":"(90+18)/2","why":"x + x + 18 = 90, deci x = 36, iar unghiul mare are 36° + 18° = 54°.","n":[4]},
+{"type":"fill","q":"Două unghiuri sunt suplementare, iar unul este de 5 ori mai mare decât celălalt. Câte grade are unghiul mai mic?","answers":["30"],"check":"180/(1+5)","why":"x + 5 · x = 180, deci x = 30.","n":[4]}
+]},
+
+{"id":"u5-l3","number":3,"title":"Unghiuri opuse la vârf și în jurul unui punct","section":"5.1 Unghiuri în plan","pages":"p. 129-133",
+"theory":[
+{"term":"Unghiuri opuse la vârf","kind":"definition","important":true,"text":"Două unghiuri sunt **opuse la vârf** dacă laturile lor formează **perechi de semidrepte opuse**. Se spune și că au laturile în prelungire. Două drepte concurente formează **două perechi** de unghiuri opuse la vârf.","examples":["Dacă dreptele AB și CD se taie în O, cu O între A și B și între C și D, atunci ∢AOC și ∢BOD sunt opuse la vârf, la fel ∢AOD și ∢BOC."],"figure":"unghiuri-opuse-varf"},
+{"term":"Unghiurile opuse la vârf sunt congruente","kind":"theorem","important":true,"text":"**Unghiurile opuse la vârf sunt congruente.** Explicația: ∢AOC și ∢BOD au fiecare ca suplement același unghi, ∢AOD. Două unghiuri cu același suplement sunt congruente. Observă că demonstrația se face prin raționament, nu doar prin măsurare.",
+"worked":[{"q":"Două drepte concurente formează un unghi de 38°. Aflați celelalte trei unghiuri.","steps":["Unghiul opus la vârf are tot 38°","Un unghi vecin completează cei 38° până la un unghi alungit: 180° − 38° = 142°","Opusul lui are tot 142°","Unghiurile sunt 38°, 142°, 142°"]}]},
+{"term":"Unghiuri în jurul unui punct","kind":"definition","text":"Trei sau mai multe unghiuri sunt **în jurul unui punct** dacă au **vârful comun**, **interioarele disjuncte** (nu se suprapun) și orice punct al planului se află în interiorul unuia dintre ele sau pe una dintre semidreptele care le formează (nu rămâne niciun „gol”).","figure":"unghiuri-in-jurul-punctului"},
+{"term":"Suma unghiurilor în jurul unui punct","kind":"theorem","important":true,"text":"Suma măsurilor unghiurilor din jurul unui punct este **360°**.",
+"worked":[{"q":"În jurul unui punct sunt patru unghiuri. Trei au 70°, 95° și 120°. Aflați-l pe al patrulea.","steps":["70° + 95° + 120° = 285°","360° − 285° = 75°"]}]},
+{"term":"Probleme cu necunoscuta x","kind":"method","text":"Folosește relația potrivită: unghiurile opuse la vârf au **măsuri egale**, cele care formează împreună un unghi alungit au suma **180°**, iar cele din jurul unui punct au suma **360°**. Din relație obții o ecuație cu x.",
+"worked":[{"q":"Două unghiuri opuse la vârf au măsurile (3 · x + 10)° și (5 · x − 30)°. Aflați x și măsura lor.","steps":["Măsurile sunt egale: 3 · x + 10 = 5 · x − 30","40 = 2 · x, deci x = 20","Fiecare unghi are 3 · 20 + 10 = 70°"]}]}
+],
+"flashcards":[
+{"front":"Când sunt două unghiuri opuse la vârf?","back":"Când laturile lor formează perechi de semidrepte opuse.","n":[0]},
+{"front":"Câte perechi de unghiuri opuse la vârf formează două drepte concurente?","back":"Două perechi.","n":[0]},
+{"front":"Ce proprietate au unghiurile opuse la vârf?","back":"Sunt congruente.","n":[1]},
+{"front":"Care sunt condițiile pentru unghiuri în jurul unui punct?","back":"Vârf comun, interioare disjuncte și niciun „gol” în plan.","n":[2]},
+{"front":"Cât este suma unghiurilor în jurul unui punct?","back":"360°","n":[3]}
+],
+"quiz":[
+{"type":"mcq","q":"Dreptele AB și CD se intersectează în O, astfel încât O este între A și B și între C și D. Care unghi este opus la vârf cu ∢AOC?","options":["∢BOC","∢AOD","∢BOD","∢AOB"],"answer":2,"why":"Semidreapta opusă lui OA este OB, iar semidreapta opusă lui OC este OD.","n":[0]},
+{"type":"tf","q":"Orice două unghiuri congruente care au vârful comun sunt opuse la vârf.","answer":false,"why":"Trebuie ca laturile să formeze perechi de semidrepte opuse. Congruența nu este de ajuns.","n":[0]},
+{"type":"fill","q":"Două drepte concurente formează un unghi de 124°. Câte grade are un unghi ascuțit format de aceste drepte?","answers":["56"],"check":"180-124","why":"Unghiul vecin formează cu cel de 124° un unghi alungit: 180° − 124° = 56°.","n":[1]},
+{"type":"fill","q":"Suma a două unghiuri opuse la vârf este de 150°. Câte grade are unul dintre celelalte două unghiuri formate de aceleași drepte?","answers":["105"],"check":"180-150/2","why":"Unghiurile opuse sunt congruente, deci au câte 75°. Celelalte au 180° − 75° = 105°.","n":[1]},
+{"type":"mcq","q":"Când spunem că mai multe unghiuri sunt în jurul unui punct?","options":["Când au o latură comună și suma măsurilor de 180°","Când au vârful comun, interioarele disjuncte și, împreună cu laturile, acoperă tot planul","Când au vârful comun și interioarele se suprapun","Când sunt cel puțin trei și sunt congruente"],"answer":1,"why":"Sunt necesare toate cele trei condiții: vârf comun, fără suprapuneri și fără goluri.","n":[2]},
+{"type":"fill","q":"În jurul unui punct sunt patru unghiuri. Trei dintre ele au 80°, 115° și 90°. Câte grade are al patrulea?","answers":["75"],"check":"360-80-115-90","why":"360° − 285° = 75°.","n":[3]},
+{"type":"fill","q":"Șase unghiuri congruente sunt în jurul unui punct. Câte grade are fiecare?","answers":["60"],"check":"360/6","why":"360° : 6 = 60°.","n":[3]},
+{"type":"fill","q":"Două unghiuri opuse la vârf au măsurile (2 · x + 15)° și (4 · x − 25)°. Cât este x?","answers":["20"],"check":"(15+25)/(4-2)","why":"2 · x + 15 = 4 · x − 25, deci 2 · x = 40 și x = 20.","n":[4]},
+{"type":"mcq","q":"În jurul unui punct sunt trei unghiuri cu măsurile (3 · x)°, (4 · x)° și (5 · x)°. Cât măsoară cel mai mare?","options":["90°","120°","150°","180°"],"answer":2,"check":"360/12*5","why":"3 · x + 4 · x + 5 · x = 12 · x = 360, deci x = 30, iar cel mai mare are 5 · 30° = 150°.","n":[4]}
+]},
+
+{"id":"u5-l4","number":4,"title":"Unghiuri adiacente","section":"5.1 Unghiuri în plan","pages":"p. 133-137",
+"theory":[
+{"term":"Unghiuri adiacente","kind":"definition","important":true,"text":"Două unghiuri proprii sunt **adiacente** dacă au **vârful comun**, o **latură comună** și **interioarele disjuncte**. Cu alte cuvinte, stau de o parte și de alta a laturii comune și nu se suprapun.","examples":["∢AOB și ∢BOC sunt adiacente dacă A și C sunt în părți diferite față de latura comună OB și interioarele nu se suprapun."],"figure":"unghiuri-adiacente"},
+{"term":"Unghiul format de laturile necomune","kind":"rule","important":true,"text":"Fie ∢AOB și ∢BOC adiacente. Dacă semidreapta OB este în **interiorul** unghiului AOC, atunci ∢AOC = ∢AOB + ∢BOC. Dacă OB este în **exteriorul** unghiului AOC, atunci cele trei unghiuri sunt în jurul punctului O, deci ∢AOC = 360° − (∢AOB + ∢BOC).",
+"worked":[{"q":"∢AOB = 65°, ∢BOC = 48° sunt adiacente, iar OB este în interiorul lui AOC. Aflați ∢AOC.","steps":["∢AOC = 65° + 48° = 113°"]},{"q":"∢AOB = 140° și ∢BOC = 125° sunt adiacente. Aflați ∢AOC.","steps":["Suma 140° + 125° = 265° depășește 180°, deci OB este în exteriorul unghiului AOC","∢AOC = 360° − 265° = 95°"]}]},
+{"term":"Bisectoarea unui unghi","kind":"definition","important":true,"text":"**Bisectoarea** unui unghi propriu este semidreapta cu originea în vârf, aflată în interiorul unghiului, care formează cu laturile **două unghiuri congruente**. Orice unghi propriu are o singură bisectoare.",
+"worked":[{"q":"OM este bisectoarea unghiului AOB și ∢AOB = 84°30′. Aflați ∢AOM.","steps":["∢AOM = ∢AOB : 2","84°30′ : 2 = 42°15′"]}]},
+{"term":"Construcția bisectoarei","kind":"method","text":"**Cu raportorul:** măsori unghiul, împarți la 2 și trasezi semidreapta care face cu o latură unghiul obținut. **Cu rigla și compasul:** 1) trasezi un arc cu centrul în vârful O, care taie laturile în C și D; 2) din C și din D trasezi, cu aceeași rază, mai mare decât jumătate din distanța CD, două arce în interiorul unghiului; 3) notezi cu M punctul lor de intersecție și trasezi semidreapta OM."},
+{"term":"Bisectoarele unghiurilor adiacente suplementare","kind":"property","important":true,"text":"Bisectoarele a două unghiuri **adiacente și suplementare** formează un **unghi drept**. Motivul: unghiul dintre ele este jumătate din prima măsură plus jumătate din a doua, adică jumătate din 180°.",
+"worked":[{"q":"∢AOB = 70° și ∢BOC = 110° sunt adiacente. Aflați unghiul dintre bisectoarele lor, OM și ON.","steps":["∢MOB = 70° : 2 = 35°","∢BON = 110° : 2 = 55°","∢MON = 35° + 55° = 90°"]}]}
+],
+"flashcards":[
+{"front":"Ce trei condiții îndeplinesc unghiurile adiacente?","back":"Vârf comun, o latură comună, interioare disjuncte.","n":[0]},
+{"front":"OB este în interiorul lui AOC. Cum afli ∢AOC?","back":"∢AOC = ∢AOB + ∢BOC","n":[1]},
+{"front":"OB este în exteriorul lui AOC (unghiuri adiacente). Cum afli ∢AOC?","back":"∢AOC = 360° − (∢AOB + ∢BOC)","n":[1]},
+{"front":"Ce este bisectoarea unui unghi?","back":"Semidreapta din vârf, din interiorul unghiului, care îl împarte în două unghiuri congruente.","n":[2]},
+{"front":"La construcția cu compasul, cât de mare trebuie să fie raza arcelor din C și D?","back":"Mai mare decât jumătate din distanța CD.","n":[3]},
+{"front":"Ce unghi formează bisectoarele a două unghiuri adiacente suplementare?","back":"Un unghi drept (90°).","n":[4]}
+],
+"quiz":[
+{"type":"tf","q":"Semidreapta OB este în interiorul unghiului propriu AOC. Atunci unghiurile AOB și AOC sunt adiacente.","answer":false,"why":"Au vârf și latură comune, dar interiorul lui AOB este inclus în interiorul lui AOC, deci interioarele nu sunt disjuncte.","n":[0]},
+{"type":"fill","q":"Unghiurile adiacente AOB și BOC au ∢AOB = 47° și ∢BOC = 36°, iar OB este în interiorul unghiului AOC. Câte grade are ∢AOC?","answers":["83"],"check":"47+36","why":"∢AOC = 47° + 36° = 83°.","n":[1]},
+{"type":"fill","q":"Unghiurile adiacente AOB și BOC au ∢AOB = 150° și ∢BOC = 130°, iar OB este în exteriorul unghiului AOC. Câte grade are ∢AOC?","answers":["80"],"check":"360-(150+130)","why":"∢AOC = 360° − 280° = 80°.","n":[1]},
+{"type":"tf","q":"Un unghi propriu poate avea două bisectoare diferite.","answer":false,"why":"Orice unghi propriu are o singură bisectoare.","n":[2]},
+{"type":"mcq","q":"OM este bisectoarea unghiului AOB și ∢AOM = 32°30′. Cât măsoară ∢AOB?","options":["16°15′","32°30′","64°30′","65°"],"answer":3,"why":"∢AOB = 2 · 32°30′ = 64°60′ = 65°.","n":[2]},
+{"type":"mcq","q":"Construiești bisectoarea unghiului de vârf O cu compasul. Primul arc taie laturile în C și D. Ce rază alegi pentru arcele cu centrele în C și D?","options":["Aceeași rază, mai mare decât jumătate din CD","Două raze diferite, una de două ori cealaltă","Aceeași rază, mai mică decât jumătate din CD","Orice rază, chiar diferită pentru C și pentru D"],"answer":0,"why":"Raza trebuie să fie aceeași, ca punctul obținut să fie la fel de departe de C și de D, și mai mare decât CD : 2, ca arcele să se intersecteze.","n":[3]},
+{"type":"fill","q":"Câte grade are unghiul format de bisectoarele a două unghiuri adiacente suplementare?","answers":["90"],"check":"180/2","why":"Este jumătate din suma lor, adică 180° : 2.","n":[4]},
+{"type":"fill","q":"Unghiurile AOB și BOC sunt adiacente și suplementare, iar ∢AOB = 56°. ON este bisectoarea unghiului BOC. Câte grade are ∢BON?","answers":["62"],"check":"(180-56)/2","why":"∢BOC = 180° − 56° = 124°, iar ∢BON = 124° : 2 = 62°.","n":[2,4]}
+]},
+
+{"id":"u5-l5","number":5,"title":"Axioma paralelelor","section":"5.2 Drepte paralele","pages":"p. 138-141",
+"theory":[
+{"term":"Pozițiile relative a două drepte","kind":"classification","text":"Două drepte **distincte** dintr-un plan sunt fie **paralele** (nu au niciun punct comun: a ∥ b, a ∩ b = ∅), fie **concurente** sau secante (au exact un punct comun: a ∦ b, a ∩ b = {M}). Două segmente sau semidrepte sunt paralele dacă **dreptele lor suport** (dreptele care le conțin) sunt paralele."},
+{"term":"Construcția paralelei cu rigla și echerul","kind":"method","text":"Ca să duci prin punctul A paralela la dreapta d: 1) așezi o latură a echerului peste d; 2) sprijini rigla de altă latură a echerului; 3) ții rigla nemișcată și **aluneci echerul** pe ea până când latura care era pe d trece prin A; 4) trasezi dreapta de-a lungul acelei laturi."},
+{"term":"Axioma paralelelor (axioma lui Euclid)","kind":"rule","important":true,"text":"Printr-un punct **exterior** unei drepte se poate duce **o singură** paralelă la acea dreaptă. O **axiomă** este un adevăr de bază acceptat fără demonstrație. O **teoremă** este o afirmație pe care o demonstrăm prin raționament."},
+{"term":"Tranzitivitatea paralelismului","kind":"theorem","important":true,"text":"Două drepte **distincte**, paralele cu o a treia, sunt paralele între ele: dacă a ∥ b, b ∥ c și a ≠ c, atunci a ∥ c. Demonstrație: dacă a și c s-ar tăia într-un punct M, prin M ar trece două paralele diferite la b, lucru interzis de axioma paralelelor.",
+"worked":[{"q":"Știm că m ∥ n, n ∥ p și p ∥ q, iar dreptele sunt distincte. Arătați că m ∥ q.","steps":["Din m ∥ n și n ∥ p rezultă m ∥ p","Din m ∥ p și p ∥ q rezultă m ∥ q"]}]},
+{"term":"Paralelism și puncte coliniare","kind":"theorem","text":"Dacă AB ∥ d și AC ∥ d, atunci punctele A, B, C sunt **coliniare**. Motivul: dreptele AB și AC trec amândouă prin A și sunt paralele cu d, deci, după axiomă, coincid. Este o metodă de a demonstra că trei puncte sunt pe aceeași dreaptă."}
+],
+"flashcards":[
+{"front":"Ce înseamnă a ∥ b?","back":"Dreptele a și b din același plan, distincte, nu au niciun punct comun.","n":[0]},
+{"front":"Ce spune axioma paralelelor?","back":"Printr-un punct exterior unei drepte trece o singură paralelă la acea dreaptă.","n":[2]},
+{"front":"Ce este o axiomă?","back":"Un adevăr de bază acceptat fără demonstrație.","n":[2]},
+{"front":"a ∥ b, b ∥ c, a ≠ c. Ce rezultă?","back":"a ∥ c","n":[3]},
+{"front":"AB ∥ d și AC ∥ d. Ce rezultă despre A, B, C?","back":"Sunt coliniare.","n":[4]},
+{"front":"Ce instrumente folosești ca să duci o paralelă prin translație?","back":"Rigla (nemișcată) și echerul (care alunecă pe ea).","n":[1]}
+],
+"quiz":[
+{"type":"classify","q":"Cum sunt două drepte distincte din același plan în fiecare caz?","categories":["paralele","concurente"],"items":[{"t":"a ∩ b = ∅","c":0},{"t":"a ∩ b = {M}","c":1},{"t":"au un singur punct comun","c":1},{"t":"nu au puncte comune","c":0}],"why":"Paralele: niciun punct comun. Concurente: exact un punct comun.","n":[0]},
+{"type":"tf","q":"Două segmente din același plan care nu au puncte comune sunt întotdeauna paralele.","answer":false,"why":"Contează dreptele suport: prelungite, ele se pot intersecta.","n":[0]},
+{"type":"mcq","q":"Construiești o paralelă cu rigla și echerul. Cum procedezi după ce ai sprijinit rigla de echer?","options":["Rotești echerul în jurul punctului dat","Ții rigla nemișcată și aluneci echerul pe ea","Ții echerul nemișcat și rotești rigla","Muți rigla și echerul în direcții diferite"],"answer":1,"why":"Prin alunecare, latura echerului își păstrează direcția, deci rămâne paralelă cu dreapta inițială.","n":[1]},
+{"type":"mcq","q":"Punctul A nu aparține dreptei d. Câte drepte paralele cu d trec prin A?","options":["Niciuna","Exact una","Exact două","O infinitate"],"answer":1,"why":"Aceasta este axioma paralelelor.","n":[2]},
+{"type":"match","q":"Asociază fiecare cuvânt cu explicația lui.","pairs":[["axiomă","acceptată fără demonstrație"],["teoremă","se demonstrează"],["demonstrație","șir de raționamente"]],"why":"Axioma se acceptă, teorema se dovedește prin demonstrație.","n":[2]},
+{"type":"tf","q":"Dacă dreptele distincte a și c sunt amândouă paralele cu b, atunci a și c sunt paralele.","answer":true,"why":"Este tranzitivitatea paralelismului.","n":[3]},
+{"type":"mcq","q":"Dreptele distincte a și b sunt paralele, iar dreapta c, diferită de a, taie dreapta a în punctul M. Cum este c față de b?","options":["Paralelă cu b","Poate fi la fel de bine paralelă sau concurentă","Concurentă cu b","Identică cu b"],"answer":2,"why":"Dacă am avea c ∥ b, atunci prin M ar trece două paralele la b (a și c), ceea ce contrazice axioma. În plus, M nu este pe b, deci c ≠ b.","n":[2,3]},
+{"type":"mcq","q":"Punctele distincte M, N, P au proprietatea că MN ∥ d și NP ∥ d. Ce rezultă?","options":["M, N, P sunt coliniare","MN ⊥ NP","M, N, P formează un triunghi","N aparține dreptei d"],"answer":0,"why":"Prin N trece o singură paralelă la d, deci dreptele MN și NP coincid.","n":[4]}
+]},
+
+{"id":"u5-l6","number":6,"title":"Unghiuri formate de două drepte cu o secantă","section":"5.2 Drepte paralele","pages":"p. 141-143",
+"theory":[
+{"term":"Secanta a două drepte","kind":"definition","text":"Dreapta c este **secantă** pentru dreptele distincte a și b dacă le taie în **două puncte diferite**, A pe a și B pe b. În jurul lui A se formează 4 unghiuri și în jurul lui B încă 4, deci **8 unghiuri**.",
+"worked":[{"q":"Un unghi format în punctul A are 108°. Aflați celelalte trei unghiuri din A.","steps":["Opusul la vârf are tot 108°","Un unghi vecin are 180° − 108° = 72°","Opusul acestuia are tot 72°"]}]},
+{"term":"Cum grupăm cele 8 unghiuri","kind":"classification","text":"Față de **dreptele a și b**, un unghi este **intern** (în fâșia, adică zona, dintre a și b) sau **extern** (în afara ei). Față de **secantă**, două unghiuri pot fi **de aceeași parte** sau **de o parte și de alta** (atunci le spunem **alterne**). O pereche are un unghi cu vârful în A și unul cu vârful în B. Aceste denumiri **nu** cer ca a și b să fie paralele."},
+{"term":"Unghiuri alterne interne și alterne externe","kind":"definition","important":true,"text":"**Alterne interne:** amândouă interne, de o parte și de alta a secantei, cu vârfuri diferite. **Alterne externe:** amândouă externe, de o parte și de alta a secantei, cu vârfuri diferite. Există **2 perechi** de fiecare fel."},
+{"term":"Unghiuri corespondente","kind":"definition","important":true,"text":"Două unghiuri cu vârfuri diferite sunt **corespondente** dacă sunt **de aceeași parte** a secantei, unul **intern** și celălalt **extern**. Au aceeași poziție în cele două puncte (de exemplu, amândouă sus în dreapta). Există **4 perechi**."},
+{"term":"Unghiuri de aceeași parte a secantei","kind":"definition","text":"**Interne de aceeași parte a secantei:** amândouă interne, de aceeași parte, cu vârfuri diferite. **Externe de aceeași parte a secantei:** amândouă externe, de aceeași parte, cu vârfuri diferite. Există **2 perechi** de fiecare fel."}
+],
+"flashcards":[
+{"front":"Ce este o secantă a dreptelor a și b?","back":"O dreaptă care taie a și b în două puncte diferite.","n":[0]},
+{"front":"Ce înseamnă „unghi intern” în configurația cu secantă?","back":"Un unghi aflat în fâșia dintre dreptele a și b.","n":[1]},
+{"front":"Cum sunt unghiurile alterne interne?","back":"Ambele interne, de o parte și de alta a secantei, cu vârfuri diferite.","n":[2]},
+{"front":"Cum sunt unghiurile corespondente?","back":"De aceeași parte a secantei, unul intern și unul extern, cu vârfuri diferite.","n":[3]},
+{"front":"Câte perechi de unghiuri corespondente există?","back":"4","n":[3]},
+{"front":"Câte perechi de unghiuri interne de aceeași parte a secantei există?","back":"2","n":[4]}
+],
+"quiz":[
+{"type":"fill","q":"Câte unghiuri se formează în total când o secantă taie două drepte (fără cele alungite)?","answers":["8"],"check":"2*4","why":"4 unghiuri în primul punct și 4 în al doilea.","n":[0]},
+{"type":"fill","q":"O secantă taie dreapta a în A. Un unghi din A are 117°. Câte grade are un unghi ascuțit cu vârful în A format de aceste două drepte?","answers":["63"],"check":"180-117","why":"Unghiul vecin completează 117° până la 180°.","n":[0]},
+{"type":"tf","q":"Putem vorbi despre unghiuri alterne interne numai dacă dreptele tăiate de secantă sunt paralele.","answer":false,"why":"Denumirile se referă doar la poziție și se folosesc pentru orice două drepte tăiate de o secantă.","n":[1,2]},
+{"type":"mcq","q":"Două unghiuri cu vârfuri diferite sunt amândouă în exteriorul fâșiei dintre drepte, de o parte și de alta a secantei. Cum se numesc?","options":["alterne interne","corespondente","externe de aceeași parte a secantei","alterne externe"],"answer":3,"why":"Sunt externe și „alterne”, adică de o parte și de alta a secantei.","n":[2]},
+{"type":"mcq","q":"Două unghiuri cu vârfuri diferite sunt de aceeași parte a secantei, unul intern și celălalt extern. Cum se numesc?","options":["corespondente","alterne interne","opuse la vârf","interne de aceeași parte a secantei"],"answer":0,"why":"Aceasta este poziția unghiurilor corespondente.","n":[3]},
+{"type":"fill","q":"Câte perechi de unghiuri corespondente formează două drepte tăiate de o secantă?","answers":["4"],"check":"8/2","why":"Fiecare unghi din primul punct are un corespondent în al doilea.","n":[3]},
+{"type":"match","q":"Asociază descrierea (unghiuri cu vârfuri diferite) cu numele perechii.","pairs":[["interne, părți diferite","alterne interne"],["externe, părți diferite","alterne externe"],["interne, aceeași parte","interne de aceeași parte"],["externe, aceeași parte","externe de aceeași parte"]],"why":"Primul cuvânt arată poziția față de drepte, iar al doilea poziția față de secantă.","n":[2,4]},
+{"type":"mcq","q":"Secanta c taie dreptele a și b. Două unghiuri cu vârfuri diferite sunt în fâșia dintre a și b, de aceeași parte a lui c. Ce pereche formează?","options":["alterne interne","interne de aceeași parte a secantei","corespondente","externe de aceeași parte a secantei"],"answer":1,"why":"Ambele sunt interne și se află de aceeași parte a secantei.","n":[4]}
+]},
+
+{"id":"u5-l7","number":7,"title":"Drepte paralele tăiate de o secantă. Criterii de paralelism","section":"5.2 Drepte paralele","pages":"p. 143-147",
+"theory":[
+{"term":"Paralele: unghiurile alterne interne","kind":"theorem","important":true,"text":"Dacă a ∥ b, atunci orice secantă formează **unghiuri alterne interne congruente**.","figure":"drepte-paralele-secanta"},
+{"term":"Paralele: unghiurile alterne externe și corespondente","kind":"theorem","important":true,"text":"Dacă a ∥ b, atunci **unghiurile alterne externe** sunt congruente, iar **unghiurile corespondente** sunt și ele congruente. Se demonstrează cu teorema alternelor interne și cu suplemente sau unghiuri opuse la vârf."},
+{"term":"Paralele: unghiurile de aceeași parte a secantei","kind":"theorem","important":true,"text":"Dacă a ∥ b, atunci unghiurile **interne de aceeași parte** a secantei sunt **suplementare**. La fel, unghiurile **externe de aceeași parte** a secantei sunt **suplementare**."},
+{"term":"Aflarea tuturor unghiurilor","kind":"method","text":"Când a ∥ b și știi un singur unghi, le poți afla pe toate cele 8. Dacă secanta nu este perpendiculară pe drepte, 4 unghiuri au o măsură (cele ascuțite) și 4 au suplementul ei (cele obtuze). Dacă este perpendiculară, toate au 90°.",
+"worked":[{"q":"a ∥ b, iar un unghi format cu secanta are 65°. Ce măsuri au cele 8 unghiuri?","steps":["Unghiurile ascuțite au toate 65°","Unghiurile obtuze au toate 180° − 65° = 115°","Sunt 4 unghiuri de 65° și 4 unghiuri de 115°"]}]},
+{"term":"Criterii de paralelism","kind":"theorem","important":true,"text":"**Teorema reciprocă** se obține schimbând între ele ipoteza și concluzia; aici reciprocele sunt adevărate. Două drepte tăiate de o secantă sunt **paralele** dacă există o pereche de: alterne interne congruente, alterne externe congruente, corespondente congruente, interne de aceeași parte suplementare sau externe de aceeași parte suplementare.",
+"worked":[{"q":"Două unghiuri interne de aceeași parte a secantei au 104° și 76°. Sunt dreptele paralele?","steps":["104° + 76° = 180°, deci unghiurile sunt suplementare","Conform criteriului, dreptele sunt paralele"]}]},
+{"term":"Aflarea lui x la drepte paralele","kind":"method","text":"Stabilește mai întâi ce fel de pereche ai. Dacă este de unghiuri **congruente**, egalezi măsurile. Dacă este de unghiuri **suplementare**, suma măsurilor este 180.",
+"worked":[{"q":"a ∥ b, iar două unghiuri alterne interne au (3 · x + 10)° și (5 · x − 40)°. Aflați x.","steps":["3 · x + 10 = 5 · x − 40","50 = 2 · x, deci x = 25","Fiecare unghi are 85°"]}]}
+],
+"flashcards":[
+{"front":"a ∥ b. Cum sunt unghiurile alterne interne?","back":"Congruente.","n":[0]},
+{"front":"a ∥ b. Cum sunt unghiurile corespondente și alternele externe?","back":"Congruente.","n":[1]},
+{"front":"a ∥ b. Cum sunt unghiurile interne de aceeași parte a secantei?","back":"Suplementare (suma 180°).","n":[2]},
+{"front":"Ce este teorema reciprocă?","back":"Enunțul obținut schimbând ipoteza cu concluzia, când el este adevărat.","n":[4]},
+{"front":"Dă un criteriu de paralelism.","back":"Dacă două drepte formează cu o secantă corespondente congruente, ele sunt paralele.","n":[4]},
+{"front":"La o pereche suplementară cu x, ce ecuație scrii?","back":"Suma celor două măsuri este egală cu 180.","n":[5]}
+],
+"quiz":[
+{"type":"tf","q":"Dacă a ∥ b și două unghiuri alterne interne au măsurile u și v, atunci u = v.","answer":true,"why":"La drepte paralele, unghiurile alterne interne sunt congruente.","n":[0]},
+{"type":"classify","q":"Dreptele a și b sunt paralele. Cum sunt, în general, unghiurile din fiecare pereche?","categories":["congruente","suplementare"],"items":[{"t":"alterne interne","c":0},{"t":"alterne externe","c":0},{"t":"corespondente","c":0},{"t":"interne, aceeași parte","c":1},{"t":"externe, aceeași parte","c":1}],"why":"Perechile alterne și cele corespondente sunt congruente, iar cele de aceeași parte (ambele interne sau ambele externe) sunt suplementare.","n":[0,1,2]},
+{"type":"fill","q":"Dreptele a și b sunt paralele. Un unghi intern format cu secanta are 68°. Câte grade are unghiul intern de aceeași parte a secantei, din celălalt punct?","answers":["112"],"check":"180-68","why":"Unghiurile interne de aceeași parte sunt suplementare.","n":[2]},
+{"type":"fill","q":"Dreptele a și b sunt paralele, iar secanta nu este perpendiculară pe ele. Un unghi format are 52°. Câte dintre cele 8 unghiuri au măsura de 52°?","answers":["4"],"check":"8/2","why":"4 unghiuri au 52°, iar celelalte 4 au 128°.","n":[3]},
+{"type":"mcq","q":"O secantă taie dreptele a și b. În care caz poți fi sigur că a ∥ b?","options":["Două unghiuri interne de aceeași parte au 70° și 70°","Două unghiuri corespondente au 70° și 110°","Două unghiuri alterne interne au 70° și 70°","Două unghiuri externe de aceeași parte au 70° și 100°"],"answer":2,"why":"Alternele interne congruente sunt un criteriu de paralelism. Celelalte perechi nu respectă condiția cerută.","n":[4]},
+{"type":"tf","q":"Dacă două unghiuri interne de aceeași parte a secantei au 117° și 63°, atunci dreptele sunt paralele.","answer":true,"check":"117+63==180","why":"117° + 63° = 180°, deci sunt suplementare.","n":[4]},
+{"type":"tf","q":"Dacă două unghiuri alterne interne au 61° și 62°, atunci dreptele sunt paralele.","answer":false,"check":"61==62","why":"Dacă dreptele ar fi paralele, alternele interne ar fi congruente.","n":[0,4]},
+{"type":"fill","q":"Dreptele a și b sunt paralele. Două unghiuri corespondente au (2 · x + 20)° și (3 · x − 5)°. Cât este x?","answers":["25"],"check":"(20+5)/(3-2)","why":"2 · x + 20 = 3 · x − 5, deci x = 25.","n":[1,5]},
+{"type":"fill","q":"Dreptele a și b sunt paralele. Două unghiuri externe de aceeași parte a secantei au x° și (2 · x)°. Cât este x?","answers":["60"],"check":"180/(1+2)","why":"Sunt suplementare: 3 · x = 180, deci x = 60.","n":[2,5]}
+]},
+
+{"id":"u5-l8","number":8,"title":"Aplicații în poligoane și corpuri geometrice","section":"5.2 Drepte paralele","pages":"p. 147-150",
+"theory":[
+{"term":"Poligoane și elementele lor","kind":"classification","text":"Un poligon are **vârfuri**, **laturi** și **unghiuri**. Triunghiul ABC are vârfurile A, B, C și laturile AB, BC, CA. **Paralelogramul** are două perechi de laturi opuse paralele: în MNPQ avem MN ∥ PQ și MQ ∥ NP. Dreptunghiul și pătratul au și ele laturile opuse paralele."},
+{"term":"Paralela la o latură a triunghiului","kind":"property","text":"Dreapta d ∥ BC taie latura AB în M și latura AC în N. Atunci **∢AMN ≡ ∢ABC** și **∢ANM ≡ ∢ACB**: sunt unghiuri corespondente, formate cu secantele AB, respectiv AC.",
+"worked":[{"q":"În triunghiul ABC, MN ∥ BC, M pe AB și N pe AC, iar ∢ABC = 62°. Aflați ∢AMN și ∢BMN.","steps":["∢AMN ≡ ∢ABC (corespondente), deci ∢AMN = 62°","∢BMN și ∢AMN formează un unghi alungit","∢BMN = 180° − 62° = 118°"]}]},
+{"term":"Unghiurile paralelogramului","kind":"property","important":true,"text":"Într-un paralelogram, unghiurile **alăturate** sunt **suplementare** (sunt interne de aceeași parte a unei secante), iar unghiurile **opuse** sunt **congruente** (au același suplement).",
+"worked":[{"q":"În paralelogramul MNPQ, ∢M = 68°. Aflați celelalte unghiuri.","steps":["∢N este alăturat cu ∢M: 180° − 68° = 112°","∢P este opus lui ∢M: 68°","∢Q este opus lui ∢N: 112°"]}]},
+{"term":"Unghiurile dreptunghiului","kind":"property","text":"Dacă într-un patrulater cu laturile opuse paralele un unghi este drept, atunci **toate** unghiurile sunt drepte. Explicația: unghiul alăturat are 180° − 90° = 90°, și tot așa mai departe. Așa se întâmplă în dreptunghi."},
+{"term":"Unghiuri cu laturile paralele","kind":"property","text":"Două unghiuri proprii care au laturile **respectiv paralele** sunt fie **congruente**, fie **suplementare**. Se demonstrează aplicând de două ori proprietățile paralelelor tăiate de o secantă.","examples":["Dacă un unghi are 40°, un unghi cu laturile respectiv paralele are 40° sau 140°."]},
+{"term":"Cubul și paralelipipedul dreptunghic","kind":"classification","text":"Ambele corpuri au **8 vârfuri**, **6 fețe** și **12 muchii**. La **paralelipipedul dreptunghic** toate fețele sunt dreptunghiuri, iar la **cub** toate fețele sunt pătrate. **Desfășurarea** este figura plană din care, prin îndoire, se obține corpul. Pe fețe poți folosi proprietățile paralelelor."}
+],
+"flashcards":[
+{"front":"Ce laturi sunt paralele în paralelogramul MNPQ?","back":"MN ∥ PQ și MQ ∥ NP","n":[0]},
+{"front":"MN ∥ BC în triunghiul ABC (M pe AB, N pe AC). Ce unghi este congruent cu ∢AMN?","back":"∢ABC (sunt corespondente).","n":[1]},
+{"front":"Cum sunt unghiurile alăturate ale unui paralelogram?","back":"Suplementare.","n":[2]},
+{"front":"Cum sunt unghiurile opuse ale unui paralelogram?","back":"Congruente.","n":[2]},
+{"front":"Cum pot fi două unghiuri proprii cu laturile respectiv paralele?","back":"Congruente sau suplementare.","n":[4]},
+{"front":"Câte vârfuri, fețe și muchii are cubul?","back":"8 vârfuri, 6 fețe, 12 muchii.","n":[5]}
+],
+"quiz":[
+{"type":"mcq","q":"Care afirmație este adevărată în orice paralelogram ABCD?","options":["AB ∥ BC și CD ∥ DA","AB ∥ CD și AD ∥ BC","AB ⊥ BC","AC ∥ BD"],"answer":1,"why":"Într-un paralelogram sunt paralele laturile opuse.","n":[0]},
+{"type":"fill","q":"În triunghiul ABC, dreapta MN este paralelă cu BC, M fiind pe latura AB și N pe latura AC. Dacă ∢ABC = 57°, câte grade are ∢BMN?","answers":["123"],"check":"180-57","why":"∢AMN = 57° (corespondente), iar ∢BMN = 180° − 57° = 123°.","n":[1]},
+{"type":"fill","q":"Un unghi al unui paralelogram are 72°. Câte grade are un unghi alăturat cu el?","answers":["108"],"check":"180-72","why":"Unghiurile alăturate sunt suplementare.","n":[2]},
+{"type":"fill","q":"Într-un paralelogram, suma a două unghiuri opuse este de 130°. Câte grade are fiecare dintre celelalte două unghiuri?","answers":["115"],"check":"180-130/2","why":"Unghiurile opuse au câte 65°, iar cele alăturate lor au 180° − 65° = 115°.","n":[2]},
+{"type":"tf","q":"Dacă un paralelogram are un unghi drept, atunci toate unghiurile lui sunt drepte.","answer":true,"why":"Unghiul alăturat are 180° − 90° = 90°, iar unghiurile opuse sunt congruente.","n":[3]},
+{"type":"mcq","q":"Un unghi are 35°. Ce măsură poate avea un alt unghi propriu cu laturile respectiv paralele cu laturile lui?","options":["35° sau 55°","numai 35°","35° sau 145°","numai 145°"],"answer":2,"why":"Astfel de unghiuri sunt congruente sau suplementare.","n":[4]},
+{"type":"match","q":"Asociază numărul corect pentru un paralelipiped dreptunghic.","pairs":[["vârfuri","8"],["fețe","6"],["muchii","12"]],"why":"Paralelipipedul dreptunghic are 8 vârfuri, 6 fețe și 12 muchii.","n":[5]},
+{"type":"tf","q":"Toate fețele unui cub sunt pătrate.","answer":true,"why":"Aceasta este caracteristica cubului.","n":[5]}
+]},
+
+{"id":"u5-l9","number":9,"title":"Drepte perpendiculare. Distanța de la un punct la o dreaptă","section":"5.3 Drepte perpendiculare","pages":"p. 151-155",
+"theory":[
+{"term":"Drepte perpendiculare","kind":"definition","important":true,"text":"Dreptele a și b sunt **perpendiculare** (a ⊥ b) dacă formează un **unghi drept**. Atunci toate cele patru unghiuri formate au 90°. Dacă două drepte concurente nu formează unghi drept, spunem că fiecare este **oblică** față de cealaltă.","figure":"drepte-perpendiculare"},
+{"term":"Perpendiculara dintr-un punct este unică","kind":"theorem","text":"Printr-un punct din plan trece **o singură** perpendiculară pe o dreaptă dată, fie că punctul este pe dreaptă, fie în afara ei. Pentru un punct exterior M: dacă ar exista două perpendiculare MA și MB, ele ar forma cu secanta AB unghiuri corespondente de 90°, deci ar fi paralele, lucru imposibil, fiindcă au punctul comun M."},
+{"term":"Construcția perpendicularei","kind":"method","text":"**Cu echerul:** pui o latură a unghiului drept peste dreapta d. Dacă M ∈ d, aduci vârful unghiului drept în M. Dacă M ∉ d, aluneci echerul de-a lungul lui d până când cealaltă latură a unghiului drept trece prin M. Apoi trasezi dreapta de-a lungul acestei a doua laturi. **Cu compasul:** cu centrul în M trasezi un cerc care taie d în două puncte; din aceste puncte trasezi două arce cu aceeași rază, mai mare decât jumătate din distanța dintre ele; dreapta care trece prin intersecțiile arcelor este perpendiculara."},
+{"term":"Distanța de la un punct la o dreaptă","kind":"definition","important":true,"text":"Fie P în afara dreptei d și M punctul în care perpendiculara din P taie d. M se numește **piciorul perpendicularei**, iar **distanța de la P la d** este lungimea segmentului **PM**. Dacă P ∈ d, distanța este **0**. PM este cel mai scurt segment care unește pe P cu un punct al lui d.","figure":"drepte-perpendiculare",
+"worked":[{"q":"Dreptele a și b sunt perpendiculare în O. Punctul A este pe a, cu OA = 3 cm, iar C este pe b, cu OC = 5 cm. Aflați distanțele de la A la b, de la C la a și de la A la a.","steps":["Perpendiculara din A pe b este chiar dreapta a, cu piciorul O: distanța este 3 cm","La fel, distanța de la C la a este OC = 5 cm","A aparține dreptei a, deci distanța este 0 cm"]}]},
+{"term":"Două perpendiculare pe aceeași dreaptă","kind":"theorem","important":true,"text":"Două drepte **distincte**, perpendiculare pe o a treia dreaptă, sunt **paralele**: dacă a ≠ b, a ⊥ c și b ⊥ c, atunci a ∥ b. Ele formează cu secanta c unghiuri corespondente congruente (de 90°). Aceasta este încă un mod de a demonstra paralelismul."},
+{"term":"Distanțe în dreptunghi","kind":"method","text":"Într-un dreptunghi, două laturi **alăturate** sunt perpendiculare. De aceea, distanța de la un vârf la o latură care nu îl conține (la dreapta ei suport) este lungimea laturii perpendiculare pe ea care pornește din acel vârf.",
+"worked":[{"q":"În dreptunghiul ABCD, AB = 7 cm și BC = 4 cm, iar M este mijlocul lui AB. Aflați distanțele de la A la BC, de la A la CD și de la M la BC.","steps":["Distanța de la A la BC este AB = 7 cm","Distanța de la A la CD este AD = BC = 4 cm","Distanța de la M la BC este MB = 7 : 2 = 3,5 cm"]}]}
+],
+"flashcards":[
+{"front":"Când sunt două drepte perpendiculare?","back":"Când formează un unghi drept.","n":[0]},
+{"front":"Câte perpendiculare pe d trec printr-un punct dat din plan?","back":"Exact una.","n":[1]},
+{"front":"Ce instrument are un unghi drept gata făcut pentru perpendiculare?","back":"Echerul.","n":[2]},
+{"front":"Ce este piciorul perpendicularei din M pe d?","back":"Punctul în care perpendiculara din M taie dreapta d.","n":[3]},
+{"front":"Cât este distanța de la un punct de pe d la dreapta d?","back":"0","n":[3]},
+{"front":"a ≠ b, a ⊥ c și b ⊥ c. Ce rezultă?","back":"a ∥ b","n":[4]},
+{"front":"În dreptunghiul ABCD, care este distanța de la A la BC?","back":"Lungimea laturii AB.","n":[5]}
+],
+"quiz":[
+{"type":"tf","q":"Două drepte perpendiculare formează patru unghiuri drepte.","answer":true,"why":"Dacă un unghi are 90°, opusul lui are 90°, iar cele vecine au 180° − 90° = 90°.","n":[0]},
+{"type":"mcq","q":"Două drepte concurente formează un unghi de 75°. Cum sunt ele?","options":["perpendiculare","paralele","oblice una față de cealaltă","identice"],"answer":2,"why":"Sunt concurente, dar unghiul nu este drept.","n":[0]},
+{"type":"mcq","q":"Punctul M nu aparține dreptei d. Câte drepte prin M sunt perpendiculare pe d?","options":["una singură","niciuna","două","o infinitate"],"answer":0,"why":"Perpendiculara dintr-un punct pe o dreaptă este unică.","n":[1]},
+{"type":"mcq","q":"Care instrument îți dă direct un unghi drept când construiești o perpendiculară?","options":["rigla negradată","echerul","un creion","o ață întinsă"],"answer":1,"why":"Echerul are un unghi drept.","n":[2]},
+{"type":"mcq","q":"Perpendiculara din M pe dreapta d o taie în P. A este alt punct pe d. MP = 4 cm. Care lungime este distanța de la M la d?","options":["lungimea lui MA","lungimea lui AP","lungimea lui MP","suma MP + PA"],"answer":2,"why":"Distanța se măsoară pe perpendiculară, de la punct la piciorul ei.","n":[3]},
+{"type":"fill","q":"Dreptele a și b sunt perpendiculare în O. Punctul B este pe a, iar OB = 5 cm. Câți centimetri este distanța de la B la dreapta a?","answers":["0"],"check":"5*0","why":"B aparține dreptei a, deci distanța este 0. (La dreapta b distanța ar fi 5 cm.)","n":[3]},
+{"type":"tf","q":"Dacă dreptele distincte a și b sunt perpendiculare pe dreapta c, în același plan, atunci a ⊥ b.","answer":false,"why":"În acest caz a ∥ b.","n":[4]},
+{"type":"fill","q":"În dreptunghiul ABCD, AB = 9 cm și BC = 6 cm. Câți centimetri este distanța de la punctul A la dreapta CD?","answers":["6"],"check":"6","why":"Distanța este AD, iar AD = BC = 6 cm.","n":[5]},
+{"type":"fill","q":"În dreptunghiul ABCD, AB = 11 cm și BC = 4 cm, iar M este mijlocul laturii AB. Câți centimetri este distanța de la M la dreapta AD?","answers":["5,5"],"check":"11/2","why":"Piciorul perpendicularei din M pe AD este A, deci distanța este AM = 11 : 2 = 5,5 cm.","n":[5]}
+]},
+
+{"id":"u5-l10","number":10,"title":"Mediatoarea unui segment","section":"5.3 Drepte perpendiculare","pages":"p. 156-159",
+"theory":[
+{"term":"Mijlocul unui segment","kind":"definition","text":"**Mijlocul** segmentului AB este punctul M de pe segment aflat la aceeași distanță de capete: **MA = MB = AB : 2**. Spunem atunci că A și B sunt **simetrice față de punctul M**: B este simetricul lui A față de M și invers.",
+"worked":[{"q":"AB = 12 cm, iar M este mijlocul lui AB. Aflați AM și MB.","steps":["AM = MB = 12 : 2 = 6 cm"]}]},
+{"term":"Mediatoarea unui segment","kind":"definition","important":true,"text":"**Mediatoarea** segmentului AB este dreapta **perpendiculară** pe AB care trece prin **mijlocul** lui. Trebuie îndeplinite ambele condiții.","figure":"mediatoare"},
+{"term":"Proprietatea punctelor de pe mediatoare","kind":"theorem","important":true,"text":"Dacă M este pe mediatoarea segmentului AB, atunci **MA = MB**. Reciproc: dacă MA = MB, atunci M este pe mediatoarea lui AB. Așadar, mediatoarea este **mulțimea punctelor din plan egal depărtate de capetele segmentului**.",
+"worked":[{"q":"Punctul P este pe mediatoarea lui AB, cu PA = 7 cm și AB = 8 cm. Aflați perimetrul triunghiului PAB.","steps":["P este pe mediatoare, deci PB = PA = 7 cm","Perimetrul: 7 + 7 + 8 = 22 cm"]}]},
+{"term":"Construcția mediatoarei","kind":"method","text":"**Cu rigla gradată și echerul:** marchezi mijlocul M (AM = AB : 2), apoi duci prin M perpendiculara pe AB. **Cu rigla negradată și compasul:** 1) alegi o deschidere mai mare decât jumătate din AB; 2) cu aceeași rază trasezi cercuri cu centrele în A și în B; 3) unești cele două puncte în care ele se intersectează. Nu ai nevoie de lungimea lui AB."},
+{"term":"Mediatoarele segmentelor AB și BC","kind":"property","text":"Fie A, B, C distincte. Dacă sunt **coliniare**, mediatoarele lui AB și BC sunt **paralele** (două perpendiculare distincte pe aceeași dreaptă). Dacă **nu sunt coliniare**, mediatoarele se intersectează într-un punct O, cu **OA = OB = OC**, deci O este și pe mediatoarea lui AC.",
+"worked":[{"q":"A, B, C sunt coliniare, în această ordine, cu AB = 6 cm și BC = 10 cm. Mediatoarele lui AB și BC taie dreapta în M și N. Aflați MN.","steps":["MB = 6 : 2 = 3 cm","BN = 10 : 2 = 5 cm","MN = 3 + 5 = 8 cm"]}]}
+],
+"flashcards":[
+{"front":"Ce este mijlocul segmentului AB?","back":"Punctul M de pe segment cu MA = MB.","n":[0]},
+{"front":"Ce este mediatoarea unui segment?","back":"Dreapta perpendiculară pe segment care trece prin mijlocul lui.","n":[1]},
+{"front":"M este pe mediatoarea lui AB. Ce știi despre MA și MB?","back":"MA = MB","n":[2]},
+{"front":"MA = MB. Unde se află punctul M?","back":"Pe mediatoarea segmentului AB.","n":[2]},
+{"front":"Ce deschidere iei la compas pentru mediatoarea lui AB?","back":"Mai mare decât jumătate din AB, aceeași din A și din B.","n":[3]},
+{"front":"Cum sunt mediatoarele lui AB și BC dacă A, B, C sunt coliniare și distincte?","back":"Paralele.","n":[4]}
+],
+"quiz":[
+{"type":"fill","q":"M este mijlocul segmentului AB, iar AB = 15 cm. Câți centimetri are AM?","answers":["7,5"],"check":"15/2","why":"AM = AB : 2 = 7,5 cm.","n":[0]},
+{"type":"tf","q":"Orice dreaptă perpendiculară pe segmentul AB este mediatoarea lui.","answer":false,"why":"Trebuie să treacă și prin mijlocul segmentului.","n":[1]},
+{"type":"tf","q":"Dreapta d taie segmentul AB în punctul C și AC = CB. Atunci d este sigur mediatoarea lui AB.","answer":false,"why":"C este mijlocul, dar d poate fi oblică pe AB. Trebuie și d ⊥ AB.","n":[1]},
+{"type":"fill","q":"Punctul P este pe mediatoarea segmentului AB, PA = 9 cm și AB = 10 cm. Câți centimetri are perimetrul triunghiului PAB?","answers":["28"],"check":"9+9+10","why":"PB = PA = 9 cm, deci perimetrul este 9 + 9 + 10 = 28 cm.","n":[2]},
+{"type":"tf","q":"A, B, C sunt puncte distincte și BA = BC. Atunci B aparține mediatoarei segmentului AC.","answer":true,"why":"B este egal depărtat de capetele segmentului AC.","n":[2]},
+{"type":"mcq","q":"Construiești mediatoarea segmentului AB = 8 cm cu compasul. Care deschidere este potrivită pentru ambele cercuri?","options":["2 cm","3 cm","3,5 cm","5 cm"],"answer":3,"why":"Raza trebuie să fie mai mare decât AB : 2 = 4 cm, ca cercurile să se intersecteze în două puncte.","n":[3]},
+{"type":"mcq","q":"A, B, C sunt necoliniare, iar mediatoarele segmentelor AB și BC se intersectează în O. Ce rezultă sigur?","options":["O este mijlocul lui AC","OA = OB = OC","OA = AB","AB = BC = AC"],"answer":1,"why":"Din prima mediatoare OA = OB, iar din a doua OB = OC.","n":[4]},
+{"type":"fill","q":"A, B, C sunt coliniare, în această ordine, cu AB = 8 cm și BC = 14 cm. M și N sunt mijloacele segmentelor AB și BC, prin care trec mediatoarele lor. Câți centimetri are MN?","answers":["11"],"check":"8/2+14/2","why":"MN = MB + BN = 4 + 7 = 11 cm.","n":[0,4]}
+]},
+
+{"id":"u5-l11","number":11,"title":"Simetria față de o dreaptă","section":"5.3 Drepte perpendiculare","pages":"p. 159-161",
+"theory":[
+{"term":"Axa de simetrie a unei figuri","kind":"definition","important":true,"text":"O figură are **axă de simetrie** dacă există o dreaptă după care, îndoind planul, cele două părți ale figurii **se suprapun**. Dreapta se numește axă de simetrie.","examples":["Dreapta care unește mijloacele a două laturi opuse ale unui pătrat este axă de simetrie a pătratului."],"figure":"simetrie-axa"},
+{"term":"Simetricul unui punct față de o dreaptă","kind":"definition","important":true,"text":"Dacă P nu este pe dreapta d, **simetricul** lui P față de d este punctul P′ pentru care **d este mediatoarea segmentului PP′**. Deci PP′ ⊥ d, iar P și P′ sunt la aceeași distanță de d. Dacă P′ este simetricul lui P, atunci și P este simetricul lui P′. Un punct de pe axă este propriul lui simetric.",
+"worked":[{"q":"P se află la 3,5 cm de dreapta d, iar P′ este simetricul lui P față de d. Aflați PP′.","steps":["P′ este tot la 3,5 cm de d, de cealaltă parte","PP′ = 3,5 + 3,5 = 7 cm"]}]},
+{"term":"Construcția simetricului","kind":"method","text":"1) Desenezi dreapta d și punctul P. 2) Duci din P perpendiculara pe d și notezi cu M piciorul ei. 3) Prelungești dincolo de M și iei punctul P′ astfel încât **M să fie mijlocul** lui PP′."},
+{"term":"Simetricul unui segment și al unui unghi","kind":"property","text":"Simetricul unei figuri se obține din simetricele punctelor ei și este **congruent** cu figura inițială. Astfel, simetricul unui segment este un segment congruent cu el, iar simetricul unui unghi este un unghi congruent cu el.",
+"worked":[{"q":"A_{1}B_{1} este simetricul segmentului AB față de d, iar AB = 4,2 cm. Aflați A_{1}B_{1}.","steps":["Simetria păstrează lungimile","A_{1}B_{1} = AB = 4,2 cm"]}]},
+{"term":"Axe de simetrie ale segmentului și unghiului","kind":"property","text":"**Mediatoarea** unui segment este axă de simetrie a segmentului. Dreapta care conține **bisectoarea** unui unghi propriu este axă de simetrie a unghiului. Poți verifica prin îndoirea unei foi transparente."}
+],
+"flashcards":[
+{"front":"Când este o dreaptă axă de simetrie a unei figuri?","back":"Când, îndoind după ea, cele două părți ale figurii se suprapun.","n":[0]},
+{"front":"Ce este d pentru segmentul PP′, dacă P′ este simetricul lui P față de d (P ∉ d)?","back":"Mediatoarea lui PP′.","n":[1]},
+{"front":"Care este simetricul unui punct de pe axă?","back":"Chiar punctul respectiv.","n":[1]},
+{"front":"Care sunt pașii construcției simetricului lui P?","back":"Duci PM ⊥ d, cu M pe d, apoi iei P′ astfel încât M să fie mijlocul lui PP′.","n":[2]},
+{"front":"Cum este simetricul unui unghi față de unghiul inițial?","back":"Congruent cu el.","n":[3]},
+{"front":"Ce axă de simetrie are un unghi propriu?","back":"Dreapta care conține bisectoarea lui.","n":[4]}
+],
+"quiz":[
+{"type":"mcq","q":"Ce condiție verifici ca o dreaptă să fie axă de simetrie a unei figuri?","options":["Dreapta atinge figura într-un singur punct","Dreapta trece prin cel puțin un vârf al figurii","La îndoirea după dreaptă, părțile figurii se suprapun","Dreapta nu are puncte comune cu figura"],"answer":2,"why":"Aceasta este definiția axei de simetrie.","n":[0]},
+{"type":"fill","q":"Punctul S este simetricul punctului A față de dreapta d, iar segmentul AS taie dreapta d în B. Dacă AS = 13 cm, câți centimetri are AB?","answers":["6,5"],"check":"13/2","why":"d este mediatoarea lui AS, deci B este mijlocul: AB = 13 : 2 = 6,5 cm.","n":[1]},
+{"type":"tf","q":"Dacă un punct M aparține dreptei d, atunci simetricul lui M față de d este chiar M.","answer":true,"why":"Punctele de pe axă rămân pe loc la îndoire.","n":[1]},
+{"type":"mcq","q":"Ai dus din P perpendiculara pe d, cu piciorul M. Unde pui simetricul P′?","options":["Pe dreapta PM, de cealaltă parte a lui d, cu MP′ = MP","Pe dreapta d, cu MP′ = MP","Pe o paralelă la d care trece prin P","Pe dreapta PM, de aceeași parte cu P, cu MP′ = 2 · MP"],"answer":0,"why":"M trebuie să fie mijlocul segmentului PP′.","n":[2]},
+{"type":"fill","q":"Un triunghi are laturile de 4 cm, 5 cm și 6 cm. Câți centimetri are perimetrul triunghiului simetric cu el față de o dreaptă?","answers":["15"],"check":"4+5+6","why":"Fiecare latură are ca simetric un segment congruent, deci perimetrul rămâne 15 cm.","n":[3]},
+{"type":"mcq","q":"Un unghi de 48° are un simetric față de o dreaptă d. Ce măsură are simetricul?","options":["132°","42°","96°","48°"],"answer":3,"why":"Simetricul unui unghi este un unghi congruent cu el.","n":[3]},
+{"type":"match","q":"Asociază fiecare figură cu o axă de simetrie a ei.","pairs":[["segment","mediatoarea lui"],["unghi propriu","dreapta bisectoarei"],["pătrat","unește mijloace opuse"]],"why":"La pătrat, dreapta trece prin mijloacele a două laturi opuse.","n":[0,4]},
+{"type":"tf","q":"Dacă P′ este simetricul lui P față de d și P nu este pe d, atunci PP′ ∥ d.","answer":false,"why":"PP′ este perpendicular pe d, deoarece d este mediatoarea lui PP′.","n":[1,2]}
+]},
+
+{"id":"u5-l12","number":12,"title":"Elemente în cerc","section":"5.4 Cercul","pages":"p. 162-165",
+"theory":[
+{"term":"Cercul","kind":"definition","important":true,"text":"**Cercul** de centru O și rază r (r > 0) este mulțimea punctelor din plan aflate la **distanța r** de O. Se notează **C(O, r)**. Raza este atât segmentul OM, cu M pe cerc, cât și lungimea lui, r. Se desenează cu compasul: acul în O, deschiderea egală cu r. Două cercuri sunt **congruente** dacă au razele egale.","figure":"cerc-elemente"},
+{"term":"Interiorul și exteriorul cercului","kind":"classification","important":true,"text":"Pentru un punct P din plan: dacă **PO < r**, P este în **interiorul** cercului; dacă **PO = r**, P este **pe cerc**; dacă **PO > r**, P este în **exteriorul** cercului. Centrul este în interior și nu aparține cercului.",
+"worked":[{"q":"Cercul are raza de 4 cm. Unde sunt punctele A, B, C dacă OA = 2,5 cm, OB = 40 mm și OC = 5,3 cm?","steps":["2,5 < 4, deci A este în interior","40 mm = 4 cm, deci B este pe cerc","5,3 > 4, deci C este în exterior"]}]},
+{"term":"Coarda și diametrul","kind":"definition","important":true,"text":"**Coarda** este segmentul care unește două puncte distincte de pe cerc. O coardă care trece prin centru se numește **diametru**, iar capetele ei sunt **puncte diametral opuse**. Lungimea diametrului este **2 · r**. Diametrul este cea mai lungă coardă.",
+"worked":[{"q":"Cea mai lungă coardă a unui cerc are 13 cm. Aflați raza.","steps":["Cea mai lungă coardă este diametrul","r = 13 : 2 = 6,5 cm"]}]},
+{"term":"Arcul de cerc și semicercul","kind":"definition","text":"Două puncte M și N de pe cerc determină **două arce**. Când MN nu este diametru, arcul aflat de aceeași parte a coardei MN ca centrul este **arcul mare**, iar celălalt este **arcul mic**. Arcul mic se notează &{MN}; ca să le deosebești, poți folosi trei litere, de exemplu &{MAN}, unde A este un punct al arcului. Un diametru împarte cercul în două **semicercuri**."}
+],
+"flashcards":[
+{"front":"Ce este cercul C(O, r)?","back":"Mulțimea punctelor din plan aflate la distanța r de O.","n":[0]},
+{"front":"Când este un punct P în interiorul cercului?","back":"Când PO < r.","n":[1]},
+{"front":"Ce este o coardă?","back":"Segmentul care unește două puncte distincte de pe cerc.","n":[2]},
+{"front":"Ce este un diametru și ce lungime are?","back":"O coardă care trece prin centru; are lungimea 2 · r.","n":[2]},
+{"front":"Care este cea mai lungă coardă a unui cerc?","back":"Diametrul.","n":[2]},
+{"front":"Ce sunt semicercurile?","back":"Cele două arce determinate de un diametru.","n":[3]}
+],
+"quiz":[
+{"type":"mcq","q":"Cum se numește segmentul care unește centrul cercului cu un punct de pe cerc?","options":["coardă","diametru","rază","arc de cerc"],"answer":2,"why":"Acesta este raza.","n":[0]},
+{"type":"tf","q":"Centrul unui cerc aparține cercului.","answer":false,"why":"Distanța de la centru la el însuși este 0, mai mică decât r. Centrul este în interior.","n":[0,1]},
+{"type":"classify","q":"Un cerc are raza de 5 cm. Unde se află un punct aflat la distanța dată față de centru?","categories":["interior","pe cerc","exterior"],"items":[{"t":"3 cm","c":0},{"t":"5 cm","c":1},{"t":"7 cm","c":2},{"t":"49 mm","c":0},{"t":"0,5 dm","c":1},{"t":"5,1 cm","c":2}],"why":"Compari distanța cu raza, după ce transformi în centimetri.","n":[1]},
+{"type":"fill","q":"Punctele A și B sunt diametral opuse pe un cerc cu raza de 3,5 cm. Câți centimetri are AB?","answers":["7"],"check":"2*3.5","why":"AB este diametru: 2 · 3,5 = 7 cm.","n":[2]},
+{"type":"fill","q":"Cea mai lungă coardă a unui cerc are 18 cm. Câți centimetri are raza?","answers":["9"],"check":"18/2","why":"Cea mai lungă coardă este diametrul, deci r = 18 : 2 = 9 cm.","n":[2]},
+{"type":"tf","q":"Orice coardă a unui cerc este un diametru.","answer":false,"why":"Doar coardele care trec prin centru sunt diametre. În schimb, orice diametru este coardă.","n":[2]},
+{"type":"mcq","q":"MN este o coardă care nu trece prin centru. Care este arcul mare determinat de M și N?","options":["Arcul aflat de aceeași parte a coardei MN ca centrul","Arcul aflat de cealaltă parte a coardei față de centru","Segmentul MN","Întregul cerc"],"answer":0,"why":"Arcul mare este cel situat de partea centrului.","n":[3]},
+{"type":"fill","q":"În câte semicercuri împarte un diametru un cerc?","answers":["2"],"check":"360/180","why":"Se obțin două semicercuri, fiecare cât jumătate de cerc.","n":[3]}
+]},
+
+{"id":"u5-l13","number":13,"title":"Unghi la centru","section":"5.4 Cercul","pages":"p. 165-168",
+"theory":[
+{"term":"Unghiul la centru","kind":"definition","important":true,"text":"Un unghi cu **vârful în centrul cercului** se numește **unghi la centru**. Dacă laturile unui unghi la centru propriu taie cercul în M și N, arcul mic MN este **arcul subîntins** de unghi, iar ∢MON este unghiul la centru corespunzător arcului.","figure":"unghi-la-centru"},
+{"term":"Măsura arcelor","kind":"rule","important":true,"text":"Măsura **arcului mic** este egală cu măsura **unghiului la centru** corespunzător. Tot cercul are **360°**, un semicerc are **180°**, iar **arcul mare** are **360° minus** măsura arcului mic.","figure":"unghi-la-centru",
+"worked":[{"q":"∢AOB = 75°, unde O este centrul cercului. Aflați măsurile arcelor AB.","steps":["Arcul mic: &{AB} = 75°","Arcul mare: 360° − 75° = 285°"]}]},
+{"term":"Arce congruente","kind":"definition","text":"Două arce din **același cerc** sau din **cercuri congruente** sunt congruente dacă au **aceeași măsură**; scriem &{AB} ≡ &{CD}. Aceeași măsură nu ajunge dacă razele sunt diferite: două arce de 90° din cercuri de mărimi diferite nu se suprapun."},
+{"term":"Adunarea arcelor","kind":"theorem","text":"Dacă A, B, C sunt pe același cerc și C se află pe arcul AB, atunci **&{AB} = &{AC} + &{CB}** (ca măsuri). Seamănă cu adunarea segmentelor și a unghiurilor.",
+"worked":[{"q":"C se află pe arcul mic AB, &{AC} = 48° și &{CB} = 67°. Aflați &{AB} și ∢AOB.","steps":["&{AB} = 48° + 67° = 115°","Arcul AB este mic, deci ∢AOB = 115°"]}]},
+{"term":"Cercul împărțit în arce congruente","kind":"method","text":"Dacă un cerc este împărțit în **n arce congruente**, care îl acoperă fără suprapuneri, fiecare arc are **360° : n**. Dacă n ≥ 3, fiecare arc este mic, iar unghiul la centru are aceeași măsură.",
+"worked":[{"q":"Două diametre perpendiculare împart cercul în patru arce. Ce măsură are fiecare?","steps":["Unghiurile la centru formate au câte 90°","Fiecare arc mic are 360° : 4 = 90°"]}]}
+],
+"flashcards":[
+{"front":"Ce este un unghi la centru?","back":"Un unghi cu vârful în centrul cercului.","n":[0]},
+{"front":"Cu ce este egală măsura unui arc mic?","back":"Cu măsura unghiului la centru corespunzător.","n":[1]},
+{"front":"Cum afli măsura arcului mare?","back":"360° minus măsura arcului mic.","n":[1]},
+{"front":"Când sunt congruente două arce?","back":"Când au aceeași măsură și sunt în același cerc sau în cercuri congruente.","n":[2]},
+{"front":"C este pe arcul AB. Ce relație ai?","back":"&{AB} = &{AC} + &{CB}","n":[3]},
+{"front":"Ce măsură are fiecare arc dacă cercul se împarte în n arce congruente?","back":"360° : n","n":[4]}
+],
+"quiz":[
+{"type":"mcq","q":"Care este condiția ca un unghi să fie unghi la centru al unui cerc?","options":["Vârful lui este pe cerc","Vârful lui este centrul cercului","Laturile lui sunt coarde","Are măsura de 90°"],"answer":1,"why":"Unghiul la centru are vârful în centrul cercului.","n":[0]},
+{"type":"fill","q":"Un unghi la centru AOB are 110°. Câte grade are arcul mare AB?","answers":["250"],"check":"360-110","why":"360° − 110° = 250°.","n":[1]},
+{"type":"fill","q":"Punctele C și D sunt diametral opuse. Câte grade are fiecare dintre arcele CD?","answers":["180"],"check":"360/2","why":"Sunt semicercuri.","n":[1]},
+{"type":"fill","q":"Arcul mare EF are 295°. Câte grade are unghiul la centru EOF corespunzător arcului mic?","answers":["65"],"check":"360-295","why":"Arcul mic are 360° − 295° = 65°, la fel ca unghiul la centru.","n":[0,1]},
+{"type":"tf","q":"Un arc de 60° dintr-un cerc cu raza de 3 cm este congruent cu un arc de 60° dintr-un cerc cu raza de 5 cm.","answer":false,"why":"Cercurile nu sunt congruente, deci arcele nu se pot suprapune.","n":[2]},
+{"type":"fill","q":"Punctul C se află pe arcul mic AB, &{AB} = 130° și &{AC} = 47°. Câte grade are arcul &{CB}?","answers":["83"],"check":"130-47","why":"&{CB} = &{AB} − &{AC} = 130° − 47° = 83°.","n":[3]},
+{"type":"fill","q":"Un cerc este împărțit în 12 arce congruente care îl acoperă fără suprapuneri. Câte grade are fiecare?","answers":["30"],"check":"360/12","why":"360° : 12 = 30°.","n":[4]},
+{"type":"mcq","q":"Punctele M, N, P de pe cercul de centru O îl împart în trei arce mici congruente. Cât măsoară ∢MON?","options":["60°","90°","180°","120°"],"answer":3,"check":"360/3","why":"Fiecare arc are 360° : 3 = 120°, iar unghiul la centru are aceeași măsură.","n":[1,4]}
+]},
+
+{"id":"u5-l14","number":14,"title":"Pozițiile relative ale unei drepte față de un cerc și a două cercuri","section":"5.4 Cercul","pages":"p. 168-171",
+"theory":[
+{"term":"Dreaptă exterioară, tangentă, secantă","kind":"classification","important":true,"text":"O dreaptă d poate fi față de un cerc: **exterioară** (niciun punct comun), **tangentă** (exact un punct comun, T, numit **punct de tangență**) sau **secantă** (exact două puncte comune). O dreaptă nu poate avea trei puncte comune cu un cerc, deci orice trei puncte distincte de pe un cerc sunt **necoliniare**.","figure":"dreapta-cerc"},
+{"term":"Distanța de la centru la dreaptă","kind":"rule","important":true,"text":"Compară distanța h de la centrul O la dreapta d cu raza r: **h > r** – dreapta este exterioară; **h = r** – dreapta este tangentă; **h < r** – dreapta este secantă.",
+"worked":[{"q":"Un cerc are raza de 5 cm. Ce poziție are o dreaptă aflată la 48 mm de centru?","steps":["48 mm = 4,8 cm","4,8 < 5, deci dreapta este secantă"]}]},
+{"term":"Tangenta și raza","kind":"property","important":true,"text":"Tangenta la un cerc este **perpendiculară pe raza** dusă în punctul de tangență: dacă d este tangentă în T, atunci OT ⊥ d. De aceea distanța de la O la tangentă este chiar raza.","figure":"dreapta-cerc"},
+{"term":"Pozițiile a două cercuri","kind":"classification","text":"Două cercuri diferite pot avea: **niciun punct comun** (**disjuncte**: exterioare unul altuia sau unul în interiorul celuilalt; dacă au același centru și raze diferite, sunt **concentrice**), **un punct comun** (**tangente**, exterior sau interior) sau **două puncte comune** (**secante**).","figure":"doua-cercuri"},
+{"term":"Distanța dintre centre","kind":"rule","important":true,"text":"Fie razele R > r și d distanța dintre centre. **d > R + r**: cercuri exterioare. **d = R + r**: tangente exterior. **R − r < d < R + r**: secante. **d = R − r**: tangente interior. **d < R − r**: cercul mic este în interiorul celui mare (concentrice când d = 0). Dacă razele sunt egale, cercurile coincid când d = 0, iar pentru d > 0 pot fi doar exterioare, tangente exterior sau secante.",
+"worked":[{"q":"Cercurile au razele de 7 cm și 3 cm, iar distanța dintre centre este de 8 cm. Ce poziție au?","steps":["R − r = 7 − 3 = 4 cm","R + r = 7 + 3 = 10 cm","4 < 8 < 10, deci cercurile sunt secante"]}]}
+],
+"flashcards":[
+{"front":"Câte puncte comune are o tangentă cu cercul?","back":"Exact unul.","n":[0]},
+{"front":"Distanța de la centru la dreaptă este mai mică decât raza. Cum este dreapta?","back":"Secantă.","n":[1]},
+{"front":"Cum este tangenta față de raza din punctul de tangență?","back":"Perpendiculară.","n":[2]},
+{"front":"Ce sunt cercurile concentrice?","back":"Cercuri cu același centru (aici, cu raze diferite).","n":[3]},
+{"front":"Când sunt două cercuri tangente exterior?","back":"Când distanța dintre centre este R + r.","n":[4]},
+{"front":"Când sunt două cercuri tangente interior?","back":"Când distanța dintre centre este R − r (R > r).","n":[4]},
+{"front":"Când sunt două cercuri secante?","back":"Când R − r < d < R + r.","n":[4]}
+],
+"quiz":[
+{"type":"mcq","q":"În câte puncte distincte intersectează o dreaptă secantă un cerc?","options":["unul","două","trei","o infinitate"],"answer":1,"why":"Secanta are exact două puncte comune cu cercul.","n":[0]},
+{"type":"tf","q":"Trei puncte distincte de pe același cerc pot fi coliniare.","answer":false,"why":"O dreaptă are cel mult două puncte comune cu un cerc.","n":[0]},
+{"type":"classify","q":"Un cerc are raza de 3,5 cm. Cum este o dreaptă aflată la distanța dată de centru?","categories":["secantă","tangentă","exterioară"],"items":[{"t":"2 cm","c":0},{"t":"35 mm","c":1},{"t":"5 cm","c":2},{"t":"0,2 dm","c":0},{"t":"36 mm","c":2}],"why":"Transformi distanța în centimetri și o compari cu 3,5 cm.","n":[1]},
+{"type":"fill","q":"Dreapta AB este tangentă în T la un cerc de centru O. Câte grade are ∢OTA, dacă A este diferit de T?","answers":["90"],"check":"180/2","why":"OT ⊥ AB, deci ∢OTA este drept.","n":[2]},
+{"type":"fill","q":"Un cerc are diametrul de 8,4 cm, iar o dreaptă îi este tangentă. Câți centimetri este distanța de la centru la dreaptă?","answers":["4,2"],"check":"8.4/2","why":"Distanța până la tangentă este raza: 8,4 : 2 = 4,2 cm.","n":[1,2]},
+{"type":"match","q":"Asociază descrierea cu poziția celor două cercuri.","pairs":[["două puncte comune","secante"],["un singur punct comun","tangente"],["același centru, raze diferite","concentrice"]],"why":"Numărul punctelor comune și poziția centrelor dau denumirea.","n":[3]},
+{"type":"mcq","q":"Două cercuri au razele de 4 cm și 9 cm, iar distanța dintre centre este de 13 cm. Cum sunt cercurile?","options":["secante","tangente interior","tangente exterior","exterioare, fără puncte comune"],"answer":2,"why":"13 = 4 + 9, deci sunt tangente exterior.","n":[4]},
+{"type":"fill","q":"Două cercuri cu razele de 7 cm și 2 cm sunt tangente interior. Câți centimetri este distanța dintre centre?","answers":["5"],"check":"7-2","why":"La tangență interioară, d = R − r = 5 cm.","n":[4]},
+{"type":"tf","q":"Cercurile cu razele de 6 cm și 2 cm, având distanța dintre centre de 3 cm, sunt secante.","answer":false,"check":"6-2 < 3 and 3 < 6+2","why":"3 < 6 − 2 = 4, deci cercul mic este în interiorul celui mare, fără puncte comune.","n":[4]}
+]}
+
+]}

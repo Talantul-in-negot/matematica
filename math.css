@@ -1,0 +1,23 @@
+/* notație matematică */
+.frac{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;text-align:center;line-height:1.15;margin:0 .15em;font-size:.92em;white-space:nowrap}
+.num-f{padding:0 .25em}
+.den-f{padding:0 .25em;border-top:1.5px solid currentColor;align-self:stretch}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.over{border-top:1.5px solid currentColor}
+.arc{position:relative;display:inline-block;padding-top:.15em}
+.arc::before{content:"";position:absolute;left:0;right:0;top:-.05em;height:.35em;border-top:1.5px solid currentColor;border-radius:50%}
+sup,sub{line-height:0;font-size:.72em}
+.def p,.q,.opt{line-height:1.9}
+.worked{margin-top:10px;padding:10px 14px;border:1px dashed var(--brand);border-radius:10px;line-height:1.9}
+.worked-q{font-weight:600}
+.worked ol{margin:6px 0 0;padding-left:22px}
+.fig{display:block;max-width:100%;height:auto;margin:10px auto;color:var(--ink)}
+.fig text{fill:currentColor;font:600 14px system-ui,sans-serif}
+.fig .l{stroke:currentColor;stroke-width:2;fill:none}
+.fig .h{stroke:var(--brand);stroke-width:2.5;fill:none}
+.fig .d{stroke:currentColor;stroke-width:1.2;fill:none;stroke-dasharray:5 4}
+.fig .p{fill:currentColor}
+.fig text.hl{fill:var(--brand)}
+.sheet .worked{padding:5px 10px;font-size:13.5px;break-inside:avoid}
+@media print{.fig{max-height:150px}}
+.nw{white-space:nowrap}
