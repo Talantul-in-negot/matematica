@@ -26,10 +26,7 @@ body{background:transparent;font-family:"Nunito","Trebuchet MS","Segoe UI",syste
 :root[data-scene=linistit] .sun{display:none}
 .scene .animal{position:absolute;font-size:clamp(34px,4.2vw,66px);line-height:1;animation:bob 4.5s ease-in-out infinite;filter:drop-shadow(0 6px 4px rgba(0,0,0,.18))}
 .scene .decor{position:absolute;font-size:clamp(28px,3.4vw,52px);line-height:1}
-.scene .cloud{position:absolute;left:0;width:130px;height:42px;border-radius:42px;background:#fff;filter:drop-shadow(0 8px 6px rgba(70,100,150,.18));animation:cloud linear infinite;will-change:transform}
-.scene .cloud::before,.scene .cloud::after{content:"";position:absolute;background:#fff;border-radius:50%}
-.scene .cloud::before{width:56px;height:56px;left:20px;top:-28px;box-shadow:34px 8px 0 4px #fff}
-.scene .cloud::after{width:74px;height:74px;right:18px;top:-38px;box-shadow:-70px 18px 0 -6px #fff}
+.scene .cloud{position:absolute;left:0;width:150px;height:80px;background:radial-gradient(circle at 30px 52px,#fff 19px,transparent 20.5px),radial-gradient(circle at 62px 56px,#fff 22px,transparent 23.5px),radial-gradient(circle at 98px 54px,#fff 20px,transparent 21.5px),radial-gradient(circle at 126px 52px,#fff 16px,transparent 17.5px),radial-gradient(circle at 52px 34px,#fff 23px,transparent 24.5px),radial-gradient(circle at 88px 26px,#fff 27px,transparent 28.5px),radial-gradient(circle at 114px 40px,#fff 18px,transparent 19.5px);background-repeat:no-repeat;filter:drop-shadow(0 8px 6px rgba(70,100,150,.18));animation:cloud linear infinite;will-change:transform}
 @keyframes cloud{from{transform:translateX(-300px) scale(var(--s))}to{transform:translateX(calc(100vw + 300px)) scale(var(--s))}}
 @keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-16px) rotate(4deg)}}
 @keyframes fly{0%{transform:translate(-60px,0)}25%{transform:translate(26vw,-26px)}50%{transform:translate(52vw,14px)}75%{transform:translate(78vw,-18px)}100%{transform:translate(calc(100vw + 60px),0)}}
