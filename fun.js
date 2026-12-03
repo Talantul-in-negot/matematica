@@ -22,19 +22,11 @@
 
   // ---------- decor ----------
   const scene = el('scene'); scene.id = 'scene'; scene.setAttribute('aria-hidden', 'true');
-  // poziții pe margini [stânga/dreapta, % de sus, distanța de margine în vw]
-  const SPOTS = [['left', 14, 2], ['right', 18, 3], ['left', 36, 6], ['right', 40, 1.5], ['left', 58, 1.5], ['right', 62, 6], ['left', 76, 7], ['right', 78, 2]];
 
   function drawScene() {
     const s = SCENES[current];
     document.documentElement.dataset.scene = current;
     const nodes = [el('sun'), el('ground')];
-    s.animals.forEach((a, i) => {
-      const [side, top, off] = SPOTS[i % SPOTS.length];
-      const n = el('animal', a);
-      n.style.cssText = `${side}:${off}vw;top:${top}%;animation-delay:${-i * 0.7}s`;
-      nodes.push(n);
-    });
     s.decor.forEach((d, i) => {
       const n = el('decor', d);
       n.style.cssText = `left:${4 + i * 17}%;bottom:${i % 2 ? 6 : 18}px`;
