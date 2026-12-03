@@ -51,18 +51,21 @@
   // ---------- fereastra ----------
   const bot = $('button', 'hbot'); bot.title = 'Ajutorul: întreabă-mă ceva'; bot.setAttribute('aria-label', 'Deschide ajutorul');
   bot.innerHTML = `<svg width="64" height="72" viewBox="0 0 64 72" aria-hidden="true"><defs>
-    <radialGradient id="hbBody" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#6fa8e6"/><stop offset=".55" stop-color="#2f6fb8"/><stop offset="1" stop-color="#173e70"/></radialGradient>
-    <radialGradient id="hbFace" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d6e2f0"/></radialGradient>
-    <radialGradient id="hbTip" cx="40%" cy="35%" r="65%"><stop offset="0" stop-color="#fff6c2"/><stop offset="1" stop-color="#f5b400"/></radialGradient></defs>
-    <ellipse cx="32" cy="68" rx="17" ry="3.2" fill="#173e70" opacity=".3"/>
-    <line x1="32" y1="6" x2="32" y2="15" stroke="#2f6fb8" stroke-width="3" stroke-linecap="round"/><circle class="tip" cx="32" cy="6" r="4.2" fill="url(#hbTip)"/>
-    <rect x="8" y="26" width="5" height="14" rx="2.5" fill="#173e70"/><rect x="51" y="26" width="5" height="14" rx="2.5" fill="#173e70"/>
-    <rect x="10" y="14" width="44" height="40" rx="15" fill="url(#hbBody)"/><rect x="15" y="21" width="34" height="25" rx="10" fill="url(#hbFace)"/>
-    <g class="eye"><ellipse cx="25" cy="32" rx="3.4" ry="4.2" fill="#173e70"/><circle cx="26.2" cy="30.6" r="1.2" fill="#fff"/></g>
-    <g class="eye"><ellipse cx="39" cy="32" rx="3.4" ry="4.2" fill="#173e70"/><circle cx="40.2" cy="30.6" r="1.2" fill="#fff"/></g>
-    <circle cx="20" cy="38" r="2.3" fill="#f7a1a1" opacity=".7"/><circle cx="44" cy="38" r="2.3" fill="#f7a1a1" opacity=".7"/>
-    <path d="M27 39.5 q5 3.5 10 0" stroke="#173e70" stroke-width="2" fill="none" stroke-linecap="round"/>
-    <rect x="22" y="55" width="20" height="8" rx="4" fill="url(#hbBody)"/></svg><span class="hq">?</span>`;
+    <radialGradient id="hbBody" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#8cc2f2"/><stop offset=".5" stop-color="#4a92dd"/><stop offset="1" stop-color="#2a63aa"/></radialGradient>
+    <radialGradient id="hbScr" cx="40%" cy="25%" r="85%"><stop offset="0" stop-color="#1c3a63"/><stop offset="1" stop-color="#0b1c36"/></radialGradient>
+    <radialGradient id="hbTip" cx="40%" cy="35%" r="65%"><stop offset="0" stop-color="#fff3b0"/><stop offset="1" stop-color="#f5b400"/></radialGradient></defs>
+    <ellipse class="shadow" cx="32" cy="68" rx="15" ry="2.8" fill="#0b1c36" opacity=".3"/>
+    <g class="head">
+      <line x1="32" y1="8" x2="32" y2="17" stroke="#2a63aa" stroke-width="2" stroke-linecap="round"/><circle class="tip" cx="32" cy="7" r="3.2" fill="url(#hbTip)"/>
+      <ellipse cx="9" cy="37" rx="3" ry="6" fill="#1f5195"/><ellipse cx="55" cy="37" rx="3" ry="6" fill="#1f5195"/>
+      <ellipse cx="32" cy="37" rx="23" ry="21" fill="url(#hbBody)"/>
+      <ellipse cx="25" cy="22" rx="10" ry="3.5" fill="#fff" opacity=".35"/>
+      <rect x="14" y="26" width="36" height="22" rx="11" fill="url(#hbScr)"/>
+      <g class="eye"><ellipse cx="24.5" cy="35" rx="3.3" ry="4" fill="#9ef3ff"/><circle cx="25.6" cy="33.6" r="1.1" fill="#fff"/></g>
+      <g class="eye"><ellipse cx="39.5" cy="35" rx="3.3" ry="4" fill="#9ef3ff"/><circle cx="40.6" cy="33.6" r="1.1" fill="#fff"/></g>
+      <path d="M26.5 42 q5.5 4.2 11 0" stroke="#9ef3ff" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </g>
+    <ellipse cx="17" cy="60" rx="5" ry="3.6" fill="#3b7ac4"/><ellipse cx="47" cy="60" rx="5" ry="3.6" fill="#3b7ac4"/></svg><span class="hq">?</span>`;
   const panel = $('div', 'hpanel'); panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'Ajutorul');
   const close = $('button', '', ['×']); close.setAttribute('aria-label', 'Închide');
   const body = $('div', 'hbody'); body.setAttribute('aria-live', 'polite');
