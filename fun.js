@@ -46,7 +46,6 @@
       nodes.push(n);
     });
     scene.replaceChildren(...nodes);
-    mascot.textContent = s.mascot;
     parade.replaceChildren(...s.animals.slice(0, 5).map((a, i) => {
       const n = document.createElement('span'); n.textContent = a; n.style.animationDelay = `${-i * 0.8}s`; return n;
     }));

@@ -49,7 +49,9 @@
   }
 
   // ---------- fereastra ----------
-  const bot = $('button', 'hbot'); bot.title = 'Ajutorul: întreabă-mă ceva'; bot.setAttribute('aria-label', 'Deschide ajutorul');
+  // robotul ia locul animalului-mascotă (butonul din dreapta jos); fără mascotă, își face singur butonul
+  const bot = document.querySelector('.mascot') || document.body.appendChild($('button', 'mascot'));
+  bot.classList.add('hbot'); bot.title = 'Ajutorul: întreabă-mă ceva'; bot.setAttribute('aria-label', 'Deschide ajutorul');
   bot.innerHTML = `<svg width="64" height="72" viewBox="0 0 64 72" aria-hidden="true"><defs>
     <radialGradient id="hbBody" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#8cc2f2"/><stop offset=".5" stop-color="#4a92dd"/><stop offset="1" stop-color="#2a63aa"/></radialGradient>
     <radialGradient id="hbScr" cx="40%" cy="25%" r="85%"><stop offset="0" stop-color="#1c3a63"/><stop offset="1" stop-color="#0b1c36"/></radialGradient>
@@ -65,14 +67,14 @@
       <g class="eye"><ellipse cx="39.5" cy="35" rx="3.3" ry="4" fill="#9ef3ff"/><circle cx="40.6" cy="33.6" r="1.1" fill="#fff"/></g>
       <path d="M26.5 42 q5.5 4.2 11 0" stroke="#9ef3ff" stroke-width="2" fill="none" stroke-linecap="round"/>
     </g>
-    <ellipse cx="17" cy="60" rx="5" ry="3.6" fill="#3b7ac4"/><ellipse cx="47" cy="60" rx="5" ry="3.6" fill="#3b7ac4"/></svg><span class="hq">?</span>`;
+    <ellipse cx="17" cy="60" rx="5" ry="3.6" fill="#3b7ac4"/><ellipse cx="47" cy="60" rx="5" ry="3.6" fill="#3b7ac4"/></svg>`;
   const panel = $('div', 'hpanel'); panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'Ajutorul');
   const close = $('button', '', ['×']); close.setAttribute('aria-label', 'Închide');
   const body = $('div', 'hbody'); body.setAttribute('aria-live', 'polite');
   const input = $('input'); input.type = 'text'; input.placeholder = 'Întreabă: ce este un număr prim?'; input.setAttribute('aria-label', 'Întrebarea ta');
   const form = $('form', 'hform', [input, $('button', '', ['Caută'])]);
   panel.append($('div', 'hhead', [$('span', '', ['🤖 Ajutorul']), close]), body, form);
-  document.body.append(bot, panel);
+  document.body.append(panel);
 
   function msg(text, me) { body.append($('div', 'hmsg' + (me ? ' me' : ''), [text])); }
   function chips(qs) {
