@@ -1,0 +1,33 @@
+/* Ajutorul: robot care răspunde din lecții și te duce la locul răspunsului */
+.hbot{position:fixed;left:14px;bottom:14px;z-index:21;width:64px;height:72px;border:0;background:none;padding:0;cursor:pointer}
+.hbot svg{overflow:visible;animation:hb-float 3.2s ease-in-out infinite;filter:drop-shadow(0 6px 5px rgba(20,40,80,.25))}
+.hbot .eye{animation:hb-blink 4.5s infinite;transform-origin:center;transform-box:fill-box}
+.hbot .tip{animation:hb-glow 1.8s ease-in-out infinite}
+.hbot:hover svg{transform:scale(1.07)}
+.hbot .hq{position:absolute;right:-6px;top:-4px;width:22px;height:22px;border-radius:50%;background:var(--gold);color:#3a2a00;font:700 14px/22px system-ui;text-align:center;border:2px solid var(--card)}
+@keyframes hb-float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-5px) rotate(2deg)}}
+@keyframes hb-blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes hb-glow{0%,100%{opacity:.55}50%{opacity:1}}
+.hpanel{position:fixed;left:14px;bottom:96px;z-index:22;width:min(380px,calc(100vw - 28px));max-height:min(560px,calc(100vh - 120px));display:none;flex-direction:column;background:var(--card);color:var(--ink);border:2px solid var(--brand);border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.hpanel.open{display:flex}
+.hhead{display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid var(--line);font-weight:700}
+.hhead span{margin-right:auto}
+.hhead button{border:0;background:none;color:var(--mute);font-size:20px;cursor:pointer}
+.hbody{overflow:auto;padding:10px 12px;display:flex;flex-direction:column;gap:10px}
+.hmsg{background:var(--brand2);border-radius:12px;padding:8px 12px;font-size:15px}
+.hmsg.me{align-self:flex-end;background:var(--brand);color:#fff}
+.hans{border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+.hans h4{margin:0 0 4px;font-size:15px}
+.hans .src{font-size:12px;color:var(--mute);margin-bottom:4px}
+.hans p{margin:4px 0;font-size:15px}
+.hgo{margin-top:6px;border:0;border-radius:10px;background:var(--brand);color:#fff;font-weight:700;padding:6px 12px;cursor:pointer}
+.hchips{display:flex;flex-wrap:wrap;gap:6px}
+.hchip{border:1px solid var(--brand);background:var(--card);color:var(--brand);border-radius:16px;padding:3px 11px;font-size:13px;cursor:pointer}
+.hform{display:flex;gap:6px;padding:10px 12px;border-top:1px solid var(--line)}
+.hform input{flex:1;min-width:0;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:8px 10px;font:inherit}
+.hform button{border:0;border-radius:10px;background:var(--brand);color:#fff;font-weight:700;padding:0 14px;cursor:pointer}
+.def.hlit,.card.hlit{outline:3px solid var(--gold);outline-offset:3px;animation:hlit 2.4s ease-out}
+@keyframes hlit{0%{background:var(--goldbg)}100%{background:transparent}}
+@media (max-width:520px){.hbot{bottom:78px}.hpanel{bottom:158px}}
+@media (prefers-reduced-motion:reduce){.hbot *,.def.hlit{animation:none!important}}
+@media print{.hbot,.hpanel{display:none!important}}

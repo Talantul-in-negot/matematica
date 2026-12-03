@@ -14,6 +14,7 @@ Aplicație statică (HTML/JS, fără build) pentru manualul „Matematică. Manu
 - `app.js` – paginile și exercițiile; `math.js` – fracții, puteri și compararea răspunsurilor
 - `gen.js` – antrenamentul; `figures.js` – figurile de geometrie; `themes.js` – temele
 - `fun.js`, `fun.css` – decorurile, mascota și confetti
+- `helper.js`, `helper.css` – ajutorul (robotul): caută în lecții și te duce la noțiune
 
 ## Verificare
 - `python -X utf8 build_data.py --strict` verifică structura și recalculează răspunsurile care au câmpul `check`
