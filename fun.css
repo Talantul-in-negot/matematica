@@ -26,7 +26,11 @@ body{background:transparent;font-family:"Nunito","Trebuchet MS","Segoe UI",syste
 :root[data-scene=linistit] .sun{display:none}
 .scene .animal{position:absolute;font-size:clamp(34px,4.2vw,66px);line-height:1;animation:bob 4.5s ease-in-out infinite;filter:drop-shadow(0 6px 4px rgba(0,0,0,.18))}
 .scene .decor{position:absolute;font-size:clamp(28px,3.4vw,52px);line-height:1}
-.scene .flyer{position:absolute;left:0;font-size:30px;animation:fly linear infinite}
+.scene .cloud{position:absolute;left:0;width:130px;height:42px;border-radius:42px;background:#fff;filter:drop-shadow(0 8px 6px rgba(70,100,150,.18));animation:cloud linear infinite;will-change:transform}
+.scene .cloud::before,.scene .cloud::after{content:"";position:absolute;background:#fff;border-radius:50%}
+.scene .cloud::before{width:56px;height:56px;left:20px;top:-28px;box-shadow:34px 8px 0 4px #fff}
+.scene .cloud::after{width:74px;height:74px;right:18px;top:-38px;box-shadow:-70px 18px 0 -6px #fff}
+@keyframes cloud{from{transform:translateX(-300px) scale(var(--s))}to{transform:translateX(calc(100vw + 300px)) scale(var(--s))}}
 @keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-16px) rotate(4deg)}}
 @keyframes fly{0%{transform:translate(-60px,0)}25%{transform:translate(26vw,-26px)}50%{transform:translate(52vw,14px)}75%{transform:translate(78vw,-18px)}100%{transform:translate(calc(100vw + 60px),0)}}
 @keyframes twinkle{from{opacity:.45}to{opacity:1}}
@@ -119,7 +123,7 @@ a.card[href="#/u/u5"]{border-top-color:#cc5de8}a.card[href="#/u/u5"]::after{cont
 }
 @media(prefers-reduced-motion:reduce){
   .scene *,.scene::before,.parade span,.mascot,.fb,.big,.opt.ok{animation:none!important}
-  .scene .flyer{display:none}
+  .scene .cloud{animation:none!important;transform:translateX(30vw) scale(var(--s))}
   a.card:hover,.lesson-row:hover,.btn:hover:not(:disabled),.opt:hover:not(:disabled){transform:none}
 }
 @media print{

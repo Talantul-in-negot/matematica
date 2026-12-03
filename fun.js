@@ -40,9 +40,10 @@
       n.style.cssText = `left:${4 + i * 17}%;bottom:${i % 2 ? 6 : 18}px`;
       nodes.push(n);
     });
-    s.air.forEach((a, i) => {
-      const n = el('flyer', a);
-      n.style.cssText = `top:${12 + i * 24}%;animation-duration:${38 + i * 13}s;animation-delay:${-i * 17}s`;
+    // nori pufoși care trec de la stânga la dreapta (în locul păsărilor și frunzelor)
+    if (s.air.length) [[8, 1.15, 95, 0], [24, .8, 140, 40], [40, 1.4, 115, 75], [58, .95, 160, 20], [74, .7, 125, 100]].forEach(([top, size, dur, delay], i) => {
+      const n = el('cloud');
+      n.style.cssText = `top:${top}%;--s:${size};animation-duration:${dur}s;animation-delay:${-delay}s;opacity:${i % 2 ? .8 : .95}`;
       nodes.push(n);
     });
     scene.replaceChildren(...nodes);
