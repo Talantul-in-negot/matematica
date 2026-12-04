@@ -33,3 +33,10 @@
 
 @media (prefers-reduced-motion:reduce){.hbot *,.def.hlit{animation:none!important}}
 @media print{.hbot,.hpanel{display:none!important}}
+
+.hhead .hslot{display:flex;align-items:center;font-size:22px;margin-right:0}
+.hhead .htitle{margin-right:auto}
+.mascot.hbot.b3d{width:auto;height:auto;line-height:0}
+.mascot.hbot.b3d canvas{filter:drop-shadow(0 6px 5px rgba(20,40,80,.25))}
+.mascot.hbot.shake,.mascot.hbot.hop{animation:none}
+.hpanel{bottom:min(150px,25vh)}
