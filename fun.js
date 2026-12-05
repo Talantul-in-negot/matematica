@@ -58,7 +58,7 @@
     bubble.textContent = text; bubble.classList.add('show');
     clearTimeout(timer); timer = setTimeout(() => bubble.classList.remove('show'), ms || 3200);
   }
-  function hop(cls) { mascot.classList.remove('hop', 'shake'); void mascot.offsetWidth; mascot.classList.add(cls); }
+  function hop(cls) { mascot.classList.remove('hop', 'shake'); void mascot.offsetWidth; mascot.classList.add(cls); if (cls !== 'shake' && window.HELPER) HELPER.react('happy'); }
 
   const TIPS = [
     'Acoperă definiția și spune-o cu voce tare. Apoi verifică!',
@@ -112,6 +112,8 @@
       say(pct === 100 ? 'Perfect! Ești de aur! 🏆' : pct >= 70 ? 'Felicitări, ai trecut! 🎉' : 'Mai repetă puțin și vei reuși! 💪', 5000);
       if (pct >= 70) confetti(pct === 100 ? 110 : 60, innerWidth / 2, innerHeight * 0.45);
     },
+    tip() { hop('hop'); say(pick(TIPS), 5000); },
+    helperSaid(ok) { hop(ok ? 'hop' : 'shake'); },
     declared() { hop('hop'); say('Notat! Acum dovedește în „Exersează”. 😉'); }
   };
 

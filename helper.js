@@ -1,60 +1,91 @@
-/* Ajutorul: răspunde din textul lecțiilor (fără AI) și te duce la locul răspunsului. */
+/* Asistentul: robotul 3D răspunde din noțiunile lecțiilor și te duce la locul unde e răspunsul.
+   Răspunsurile vin din textul lecțiilor (nu e inteligență artificială). */
 (function () {
   'use strict';
-  const D = window.DATA;
+  const D = window.DATA, THEMES = window.THEMES || [];
   if (!D || !window.MATH) return;
-  const $ = (t, c, kids) => { const e = document.createElement(t); if (c) e.className = c; (kids || []).forEach(k => e.append(k.nodeType ? k : document.createTextNode(k))); return e; };
-  const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
-  const STOP = new Set('ce este sunt un o la in de si sau cu pe care cum se ca fi imi spune spuneti arata explica unde gasesc gasi mai da mi ma te al ale lui a ai din pentru'.split(' '));
-  // „stem” grosier: primele 7 litere, ca să potrivească singular/plural și cazuri
-  const stem = w => w.length > 7 ? w.slice(0, 7) : w;
-  const toks = s => norm(s).split(' ').filter(w => w && !STOP.has(w)).map(stem);
+  const $ = (t, c, kids) => { const e = document.createElement(t); if (c) e.className = c; (kids || []).flat().forEach(k => { if (k != null && k !== false) e.append(k.nodeType ? k : document.createTextNode(k)); }); return e; };
+  const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim().replace(/numar/g, 'numer'); // număr / numere
+  const stem = w => { for (const suf of ['ului', 'ilor', 'elor', 'ul', 'le', 'ii', 'ei', 'ea', 'a', 'e', 'i']) if (w.endsWith(suf) && w.length - suf.length >= 4) return w.slice(0, -suf.length); return w; };
+  const STOP = new Set(('ce este e sunt lui care cum unde cand cat cate cati de da in la pe cu si sau un o ar al ale ai fi are am nu se mi imi spune spuneti arata explica explicatie despre mai ceva vreau vrei stiu numeste numesc inseamna ma poti poate pot fac face fie dintre intre pentru ca cine ceea acest aceasta lectia lectie notiunea notiune').split(' '));
+  const cut = (s, n) => s.length > n ? s.slice(0, n).replace(/\s+\S*$/, '') + '…' : s;
 
-  // ---------- index ----------
-  const docs = [];
-  D.units.forEach(u => u.lessons.forEach(l => {
-    docs.push({ kind: 'lesson', lesson: l, unit: u, title: l.title, text: '', tt: toks(l.title), bt: [], url: '#/l/' + l.id + '/theory' });
-    (l.theory || []).forEach((t, i) => docs.push({ kind: 'notion', lesson: l, unit: u, i, t, title: MATH.plain(t.term), text: t.text, tt: toks(MATH.plain(t.term)), bt: toks(MATH.plain(t.text) + ' ' + (t.examples || []).map(MATH.plain).join(' ') + ' ' + l.title), url: '#/l/' + l.id + '/theory' }));
-  }));
-  function search(q) {
-    const qt = toks(q);
-    if (!qt.length) return [];
-    const out = [];
-    for (const d of docs) {
-      let s = 0, hit = 0;
-      for (const w of qt) {
-        const a = d.tt.includes(w), b = d.bt.includes(w);
-        if (a) { s += 6; hit++; } else if (b) { s += 1; hit++; }
-      }
-      if (!hit) continue;
-      s *= hit / qt.length + 0.5;
-      if (d.kind === 'lesson') s *= 0.8;
-      if (d.t && d.t.important) s += 0.5;
-      out.push([s, d]);
-    }
-    return out.sort((x, y) => y[0] - x[0]).slice(0, 3).map(x => x[1]);
+  // ---------- baza de cunoștințe: toate noțiunile ----------
+  const ALL = [];
+  D.units.forEach(u => u.lessons.forEach(l => (l.theory || []).forEach((t, i) => ALL.push({ t, i, l, u, term: norm(MATH.plain(t.term)), text: norm(MATH.plain(t.text)), lt: norm(l.title) }))));
+  const lessonById = id => { for (const u of D.units) for (const l of u.lessons) if (l.id === id) return { l, u }; return null; };
+
+  // ---------- întrebări despre folosirea aplicației (scrise dinainte) ----------
+  const FAQ = [
+    { k: /(cum|de unde).*(invat|incep|folos|studi)|ajutor|cum merge/, q: 'Cum învăț cu aplicația?',
+      a: 'Alege o lecție. La „Teorie” citești definițiile și exemplele rezolvate, la „Flashcarduri” te autotestezi, iar la „Exersează” primești întrebări. O noțiune e înțeleasă când o declari ȘI treci testele ei.', go: ['#/', 'Mergi la lecții'] },
+    { k: /antrenament|exercitii noi|numere noi|genera/, q: 'Ce este Antrenamentul?',
+      a: 'Exerciții cu numere noi de fiecare dată (divizibilitate, c.m.m.d.c., proporții, procente, calcule în ℤ și ℚ, ecuații, unghiuri). Răspunsul îl calculează aplicația, deci poți exersa cât vrei.', go: ['#/practice', 'Deschide Antrenamentul'] },
+    { k: /progres|inteles|acoper|cat am|statistic/, q: 'Cum văd ce am înțeles?',
+      a: 'Pe pagina „Progres” vezi noțiunile înțelese, cele slabe și lecțiile terminate. Fiecare capitol arată și câte noțiuni ai acoperit.', go: ['#/stats', 'Deschide Progres'] },
+    { k: /greseal|recapitul|repet|test|examen/, q: 'Cum recapitulez?',
+      a: '„Recapitulare mixtă” îți dă întrebări din toate lecțiile și reține greșelile. „Recapitulare pe teme” strânge într-un loc tot ce ține de o temă, de exemplu ecuațiile sau cercul.', go: ['#/review', 'Începe recapitularea'] },
+    { k: /tipar|print|fisa|imprim|hartie/, q: 'Cum tipăresc o fișă?',
+      a: 'În fiecare lecție ai fila „Fișă”, cu definițiile pe o pagină. Apeși „Tipărește”. Poți tipări și toate fișele unui capitol sau ale unei teme.', go: ['#/', 'Alege o lecție'] },
+    { k: /raspuns.*(scriu|fractie|zecimal|virgula)|cum scriu|fractie sau zecimal/, q: 'Cum scriu răspunsurile numerice?',
+      a: 'Poți scrie fracții (3/4), zecimale cu virgulă (0,75), numere mixte (1 1/2) sau numere negative. 1/2 și 0,5 sunt acceptate la fel, dacă nu se cere o formă anume.', go: null },
+    { k: /decor|animal|fundal|culor|tema intunecat|intunecat|mascot|nor/, q: 'Cum schimb decorul?',
+      a: 'Din lista de sus alegi Pădure, Ocean, Spațiu, Savană, Fermă sau Liniștit. Butonul rotund ◐ pornește tema întunecată.', go: null },
+    { k: /salv|pastr|se pierde|telefon|calculator|browser/, q: 'Unde se salvează progresul?',
+      a: 'În browserul în care înveți, pe acel dispozitiv. Dacă folosești alt telefon sau alt browser, începi de la zero.', go: null },
+    { k: /glosar|cauta|caut/, q: 'Cum caut un termen?',
+      a: 'În „Glosar” scrii un cuvânt (de exemplu „fracție”, „median” sau „bisectoare”) și apar noțiunile, lecția și tema lor. Mă poți întreba și pe mine direct.', go: ['#/glossary', 'Deschide Glosarul'] }
+  ];
+
+  // ---------- căutarea răspunsului ----------
+  function search(query) {
+    const toks = norm(query).split(' ').filter(w => w.length > 2 && !STOP.has(w)).map(stem);
+    if (!toks.length) return { toks, hits: [], themes: [] };
+    const at = (txt, k) => (' ' + txt).includes(' ' + k);
+    const themes = THEMES.filter(t => { const n = norm(t.title); return toks.every(k => at(n, k)); });
+    const inTheme = new Set(themes.flatMap(t => t.lessons));
+    const hits = [];
+    const pass = relaxed => ALL.forEach((x, idx) => {
+      let matched = 0, sc = 0;
+      toks.forEach(k => {
+        const a = at(x.term, k), b = at(x.lt, k), c = at(x.text, k);
+        if (a || b || c) matched++;
+        sc += (a ? 4 : 0) + (b ? 2 : 0) + (c ? 1 : 0);
+      });
+      if (relaxed ? !toks.some(k => at(x.term, k) || at(x.lt, k)) : matched < (toks.length <= 2 ? toks.length : Math.ceil(toks.length * 2 / 3)) || !sc) return;
+      if (matched === toks.length) sc += 3;
+      if (inTheme.has(x.l.id)) sc += 2;
+      const tt = x.term.split(' ').filter(w => w.length > 2 && !STOP.has(w)).map(stem);
+      if (tt.length === toks.length && toks.every(k => tt.includes(k))) sc += 3; // termenul exact
+      sc += 1 / (1 + x.term.split(' ').length);
+      hits.push(Object.assign({}, x, { sc, idx }));
+    });
+    pass(false);
+    if (!hits.length && toks.length > 1) pass(true);
+    hits.sort((a, b) => b.sc - a.sc || a.idx - b.idx);
+    return { toks, hits, themes };
   }
 
-  // ---------- mers la locul răspunsului ----------
-  function goTo(d) {
-    const finish = () => {
-      document.querySelectorAll('.hlit').forEach(x => x.classList.remove('hlit'));
-      const defs = document.querySelectorAll('.def');
-      const el = d.kind === 'notion' ? defs[d.i] : null;
-      if (el) { el.classList.remove('hidden'); el.classList.add('hlit'); el.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
-    };
-    if (location.hash === d.url) { finish(); return; }
-    location.hash = d.url;
-    setTimeout(finish, 150); // pagina se redă la hashchange
+  // ---------- du-mă la răspuns: deschide lecția, derulează și luminează noțiunea ----------
+  function goTo(x) {
+    const target = '#/l/' + x.l.id + '/theory';
+    const after = () => setTimeout(() => {
+      const el = document.querySelectorAll('.def')[x.i];
+      if (!el) return;
+      document.querySelectorAll('.hlit').forEach(n => n.classList.remove('hlit'));
+      el.classList.remove('hidden'); el.classList.add('hlit');
+      el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+    }, 150);
+    if (location.hash === target) window.dispatchEvent(new Event('hashchange')); else location.hash = target;
+    after();
+    if (innerWidth < 700) close();
   }
 
-  // ---------- robotul 3D (three.js; dacă lipsește, rămâne robotul desenat) ----------
+  // ---------- robotul 3D (three.js); fără bibliotecă rămâne robotul desenat ----------
   const BOTS = [], T0 = performance.now(), clock = () => (performance.now() - T0) / 1000;
-
-  // ---------- fereastra ----------
   // robotul ia locul animalului-mascotă (butonul din dreapta jos); fără mascotă, își face singur butonul
   const bot = document.querySelector('.mascot') || document.body.appendChild($('button', 'mascot'));
-  bot.classList.add('hbot'); bot.title = 'Ajutorul: întreabă-mă ceva'; bot.setAttribute('aria-label', 'Deschide ajutorul');
+  bot.classList.add('hbot'); bot.title = 'Întreabă-mă'; bot.setAttribute('aria-label', 'Asistentul: pune o întrebare');
   bot.innerHTML = `<svg width="64" height="72" viewBox="0 0 64 72" aria-hidden="true"><defs>
     <radialGradient id="hbBody" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#8cc2f2"/><stop offset=".5" stop-color="#4a92dd"/><stop offset="1" stop-color="#2a63aa"/></radialGradient>
     <radialGradient id="hbScr" cx="40%" cy="25%" r="85%"><stop offset="0" stop-color="#1c3a63"/><stop offset="1" stop-color="#0b1c36"/></radialGradient>
@@ -71,15 +102,6 @@
       <path d="M26.5 42 q5.5 4.2 11 0" stroke="#9ef3ff" stroke-width="2" fill="none" stroke-linecap="round"/>
     </g>
     <ellipse cx="17" cy="60" rx="5" ry="3.6" fill="#3b7ac4"/><ellipse cx="47" cy="60" rx="5" ry="3.6" fill="#3b7ac4"/></svg>`;
-  const panel = $('div', 'hpanel'); panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'Ajutorul');
-  const close = $('button', '', ['×']); close.setAttribute('aria-label', 'Închide');
-  const body = $('div', 'hbody'); body.setAttribute('aria-live', 'polite');
-  const input = $('input'); input.type = 'text'; input.placeholder = 'Întreabă: ce este un număr prim?'; input.setAttribute('aria-label', 'Întrebarea ta');
-  const form = $('form', 'hform', [input, $('button', '', ['Caută'])]);
-  panel.append($('div', 'hhead', [$('span', 'hslot', ['🤖']), $('span', 'htitle', ['Ajutorul']), close]), body, form);
-  document.body.append(panel);
-
-
   function makeBot(w, h) {
     const T = window.THREE; if (!T) return null;
     let ren; try { ren = new T.WebGLRenderer({ antialias: true, alpha: true }); } catch (e) { return null; }
@@ -135,6 +157,7 @@
   }
   let moodTimer = 0;
   // doar ton pozitiv: la răspuns greșit robotul nu reacționează
+  const react = (mood) => { if (mood !== 'happy') return; cheer(); };
   const cheer = () => { BOTS.forEach(b => { b.setMood('happy'); b.hop(clock()); }); clearTimeout(moodTimer); moodTimer = setTimeout(() => BOTS.forEach(b => b.setMood('ok')), 2600); };
   function init3D() {
     if (BOTS.length) return;
@@ -151,53 +174,78 @@
     const lookQ = q => { const r = q.getBoundingClientRect(), px = r.left + Math.min(r.width / 2, 160), py = r.top + r.height / 2;
       lockT = clock() + 2.8; BOTS.forEach(x => aim(x, px, py)); setTimeout(() => { if (clock() >= lockT - .05) BOTS.forEach(x => aim(x, mx, my)); }, 2900); };
     new MutationObserver(() => { const q = document.querySelector('.qbox .q, #app .q:not([data-s])'); if (q && !q.dataset.s) { q.dataset.s = 1; lookQ(q); } }).observe(document.getElementById('app'), { childList: true, subtree: true });
-    if (window.FUN && FUN.answer) { const old = FUN.answer; FUN.answer = ok => { old(ok); if (ok) cheer(); }; }
     (function loop() { const t = clock(); BOTS.forEach(x => { if (x.el.isConnected && x.el.offsetWidth > 0) x.tick(t); }); requestAnimationFrame(loop); })();
   }
+
+  // ---------- fereastra ----------
+  const panel = $('div', 'hpanel'); panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'Întreabă asistentul');
+  const closeBtn = $('button', '', ['×']); closeBtn.type = 'button'; closeBtn.setAttribute('aria-label', 'Închide');
+  const chipsBox = $('div', 'hchips'), out = $('div', 'hbody'); out.setAttribute('aria-live', 'polite');
+  const input = $('input'); input.type = 'text'; input.maxLength = 120; input.placeholder = 'Scrie întrebarea ta (ex: ce este un număr prim?)'; input.setAttribute('aria-label', 'Întrebarea ta');
+  const form = $('form', 'hform', [input, $('button', '', ['Întreabă'])]);
+  panel.append($('div', 'hhead', [$('span', 'hslot', ['🤖']), $('span', 'htitle', [$('strong', '', ['Întreabă-mă']), $('small', '', ['Răspund din lecțiile tale și te duc la locul lor.'])]), closeBtn]),
+    $('div', 'hside', [chipsBox]), form, out, $('p', 'hnote', ['Răspunsurile vin din textul lecțiilor. Nu e inteligență artificială.']));
+  document.body.append(panel);
+  panel.hidden = true;
+
   if (window.THREE) init3D();
   else { const sc = document.createElement('script'); sc.async = true; sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js'; sc.onload = () => window.THREE && init3D(); sc.onerror = () => {}; document.head.append(sc); }
 
-  function msg(text, me) { body.append($('div', 'hmsg' + (me ? ' me' : ''), [text])); }
-  function chips(qs) {
-    const c = $('div', 'hchips');
-    qs.forEach(q => { const b = $('button', 'hchip', [q]); b.type = 'button'; b.onclick = () => ask(q); c.append(b); });
-    body.append(c);
-  }
-  function answer(d) {
-    const a = $('div', 'hans');
-    if (d.kind === 'notion') {
-      const t = d.t, ex = (t.examples || [])[0];
-      a.append($('h4', '', [MATH.rich(t.term)]), $('div', 'src', [`Capitolul ${d.unit.unit.number} · ${d.lesson.title}`]), $('p', '', [MATH.rich(t.text)]));
-      if (ex) a.append($('p', '', ['Exemplu: ', MATH.rich(ex)]));
-    } else a.append($('h4', '', ['Lecția: ' + d.lesson.title]), $('div', 'src', [`Capitolul ${d.unit.unit.number}`]));
-    const go = $('button', 'hgo', ['Du-mă acolo →']); go.onclick = () => { goTo(d); if (matchMedia('(max-width:700px)').matches) panel.classList.remove('open'); };
-    a.append(go); body.append(a);
-  }
-  function ask(q) {
-    q = q.trim(); if (!q) return;
-    msg(q, true);
-    const r = search(q);
-    if (!r.length) { msg('Nu am găsit asta în lecții. Încearcă cu alte cuvinte, de exemplu „fracție”, „triunghi”, „procent”.'); }
-    else { msg(r.length > 1 ? 'Am găsit asta. Apasă „Du-mă acolo” ca să vezi unde se află în lecție:' : 'Am găsit asta:'); r.forEach(answer); }
-    body.scrollTop = body.scrollHeight;
-  }
-  // întrebări gata, după pagina deschisă
+  const rich = s => MATH.rich(s);
   function suggestions() {
-    const m = /^#\/l\/([^/]+)/.exec(location.hash);
-    const l = m && D.units.flatMap(u => u.lessons).find(x => x.id === m[1]);
-    const own = l ? (l.theory || []).filter(t => t.important).slice(0, 3).map(t => 'Ce este ' + MATH.plain(t.term).toLowerCase() + '?') : [];
-    return own.length ? own : ['Ce este cel mai mare divizor comun?', 'Cum compar două fracții?', 'Care e suma unghiurilor într-un triunghi?', 'Ce spune teorema lui Pitagora?'];
+    const m = location.hash.match(/#\/l\/([^/]+)/), cur = m && lessonById(m[1]);
+    const list = [];
+    if (cur && cur.l.theory && cur.l.theory.length) {
+      const imp = cur.l.theory.find(t => t.important) || cur.l.theory[0];
+      list.push('Ce este ' + MATH.plain(imp.term).toLowerCase() + '?', 'Ce învăț în lecția aceasta?');
+    }
+    list.push('💡 Un sfat de învățat', 'Ce este un număr prim?', 'Cum compar două fracții?', 'Ce spune teorema lui Pitagora?', 'Cum învăț cu aplicația?', 'Cum văd ce am înțeles?');
+    return [...new Set(list)].slice(0, 6);
   }
-  function open() {
-    panel.classList.add('open');
-    BOTS.forEach(b => b.wave(clock()));
-    body.replaceChildren();
-    msg('Salut! Întreabă-mă ceva din lecții. Răspund din textul manualului și te duc la locul lui. (Nu sunt AI: caut în lecții.)');
-    chips(suggestions());
-    input.focus();
+  function drawChips() { chipsBox.replaceChildren(...suggestions().map(q => { const b = $('button', 'hchip', [q]); b.type = 'button'; b.onclick = () => ask(q); return b; })); }
+  const link = (href, text, ghost) => { const a = $('a', 'hgo' + (ghost ? ' ghost' : ''), [text]); a.href = href; a.onclick = () => { if (innerWidth < 700) close(); }; return a; };
+  function noteCard(x, big) {
+    const exs = x.t.examples || [];
+    const a = $('div', 'hans', [$('div', 'src', ['Capitolul ' + x.u.unit.number + ' · lecția ' + x.l.number + ' · ' + x.l.title]), $('h4', '', [rich(x.t.term)]), $('p', '', [big ? rich(x.t.text) : cut(MATH.plain(x.t.text), 150)])]);
+    if (big && exs.length) a.append($('p', '', ['Exemplu: ', rich(exs[0])]));
+    const go = $('button', 'hgo' + (big ? '' : ' ghost'), [big ? '📍 Du-mă la răspuns' : 'Vezi în lecție →']); go.type = 'button'; go.onclick = () => goTo(x);
+    a.append(go); return a;
   }
-  bot.onclick = () => panel.classList.contains('open') ? panel.classList.remove('open') : open();
-  close.onclick = () => panel.classList.remove('open');
-  form.onsubmit = e => { e.preventDefault(); const q = input.value; input.value = ''; ask(q); };
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') panel.classList.remove('open'); });
+  function say(who, content) { out.replaceChildren($('div', 'hmsg me', [who]), ...content); out.scrollTop = 0; }
+  function ask(question) {
+    const q = String(question).trim(); if (!q) return;
+    if (q.startsWith('💡')) { window.FUN && FUN.tip(); close(); return; }
+    input.value = q;
+    const n = norm(q), parts = [];
+    if (/(lectia|lectie).*(asta|aceasta)|ce invat|despre ce e/.test(n)) {
+      const m = location.hash.match(/#\/l\/([^/]+)/), cur = m && lessonById(m[1]);
+      if (cur && cur.l.theory && cur.l.theory.length) {
+        parts.push($('p', '', ['Lecția „' + cur.l.title + '” are ' + cur.l.theory.length + ' noțiuni. Cele marcate ca importante:']));
+        const imp = cur.l.theory.map((t, i) => ({ t, i, l: cur.l, u: cur.u })).filter(x => x.t.important).slice(0, 3);
+        (imp.length ? imp : cur.l.theory.slice(0, 3).map((t, i) => ({ t, i, l: cur.l, u: cur.u }))).forEach(x => parts.push(noteCard(x, false)));
+        window.FUN && FUN.helperSaid && FUN.helperSaid(true);
+        return say(q, parts);
+      }
+    }
+    const faq = FAQ.find(f => f.k.test(n)), r = search(q);
+    if (faq) parts.push($('div', 'hans', [$('h4', '', [faq.q]), $('p', '', [faq.a]), faq.go && link(faq.go[0], faq.go[1])]));
+    if (faq && r.hits.length && r.hits[0].sc < 7) r.hits.length = 0;
+    if (r.hits.length) {
+      if (!faq) parts.push($('p', '', ['Am găsit asta:']));
+      parts.push(noteCard(r.hits[0], !faq));
+      const more = r.hits.filter((x, i) => i > 0 && x.term !== r.hits[0].term && x.sc >= r.hits[0].sc * 0.6).slice(0, 3);
+      if (more.length) parts.push($('p', 'src', ['Vezi și:']), ...more.map(x => noteCard(x, false)));
+    }
+    if (r.themes.length) parts.push($('p', '', r.themes.map(t => link('#/topic/' + t.id, t.icon + ' Recapitulare: ' + t.title, true))));
+    if (!parts.length) parts.push($('div', 'hans', [$('h4', '', ['Nu am găsit un răspuns.']), $('p', '', ['Încearcă un singur termen din lecții, de exemplu „fracție”, „procent” sau „bisectoare”. Sau caută în glosar.']), link('#/glossary', '🔎 Deschide Glosarul', true)]));
+    window.FUN && FUN.helperSaid && FUN.helperSaid(parts.length > 0 && (r.hits.length > 0 || !!faq));
+    say(q, parts);
+  }
+  form.onsubmit = e => { e.preventDefault(); ask(input.value); };
+  function open() { panel.hidden = false; BOTS.forEach(b => b.wave(clock())); out.replaceChildren($('div', 'hmsg', ['Salut! Întreabă-mă ceva din lecții. Răspund din textul lor și te duc la locul răspunsului.'])); drawChips(); setTimeout(() => input.focus({ preventScroll: true }), 50); }
+  function close() { panel.hidden = true; }
+  bot.onclick = () => { const b = document.querySelector('.bubble'); b && b.classList.remove('show'); panel.hidden ? open() : close(); };
+  closeBtn.onclick = close;
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !panel.hidden) close(); });
+  window.HELPER = { open, close, toggle: () => panel.hidden ? open() : close(), react };
 })();

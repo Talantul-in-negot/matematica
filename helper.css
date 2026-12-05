@@ -10,8 +10,8 @@
 @keyframes hb-float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-5px) rotate(2deg)}}
 @keyframes hb-blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
 @keyframes hb-glow{0%,100%{opacity:.55}50%{opacity:1}}
-.hpanel{position:fixed;right:14px;bottom:112px;z-index:22;width:min(380px,calc(100vw - 28px));max-height:min(560px,calc(100vh - 120px));display:none;flex-direction:column;background:var(--card);color:var(--ink);border:2px solid var(--brand);border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
-.hpanel.open{display:flex}
+.hpanel{position:fixed;right:14px;bottom:112px;z-index:22;width:min(380px,calc(100vw - 28px));max-height:min(560px,calc(100vh - 120px));display:flex;flex-direction:column;background:var(--card);color:var(--ink);border:2px solid var(--brand);border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.hpanel[hidden]{display:none}
 .hhead{display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid var(--line);font-weight:700}
 .hhead span{margin-right:auto}
 .hhead button{border:0;background:none;color:var(--mute);font-size:20px;cursor:pointer}
@@ -40,3 +40,11 @@
 .mascot.hbot.b3d canvas{filter:drop-shadow(0 6px 5px rgba(20,40,80,.25))}
 .mascot.hbot.shake,.mascot.hbot.hop{animation:none}
 .hpanel{bottom:min(150px,25vh)}
+
+.hhead .htitle{display:flex;flex-direction:column;line-height:1.25}
+.hhead .htitle small{font-weight:400;font-size:12px;color:var(--mute)}
+.hside{padding:8px 12px 0}
+.hnote{margin:0;padding:6px 12px 10px;font-size:12px;color:var(--mute)}
+.hgo{display:inline-block;text-decoration:none}
+.hgo.ghost{background:var(--card);color:var(--brand);border:1px solid var(--brand);margin:4px 6px 0 0}
+.hmsg.me{margin:0}
