@@ -18,3 +18,11 @@ Fun.start({
     });
   },
 });
+
+// XP, niveluri, insigne și zile la rând (shared/recompense.v1.js); plăcuța stă în antet, lângă butonul de temă
+Recompense.start({
+  cheie: 'mat6-xp',
+  loc: p => document.getElementById('theme').before(p),
+  josPeTelefon: true,
+  insigne: [{ id: 'antrenat', ic: '🧮', nume: 'Antrenat', desc: '25 de exerciții generate rezolvate corect', numara: ev => ev.tip === 'raspuns' && ev.ok && ev.q && ev.q.gen, prag: 25 }],
+});
