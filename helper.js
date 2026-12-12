@@ -44,25 +44,14 @@
     const at = (txt, k) => (' ' + txt).includes(' ' + k);
     const themes = THEMES.filter(t => { const n = norm(t.title); return toks.every(k => at(n, k)); });
     const inTheme = new Set(themes.flatMap(t => t.lessons));
-    const hits = [];
-    const pass = relaxed => ALL.forEach((x, idx) => {
-      let matched = 0, sc = 0;
-      toks.forEach(k => {
-        const a = at(x.term, k), b = at(x.lt, k), c = at(x.text, k);
-        if (a || b || c) matched++;
-        sc += (a ? 4 : 0) + (b ? 2 : 0) + (c ? 1 : 0);
-      });
-      if (relaxed ? !toks.some(k => at(x.term, k) || at(x.lt, k)) : matched < (toks.length <= 2 ? toks.length : Math.ceil(toks.length * 2 / 3)) || !sc) return;
-      if (matched === toks.length) sc += 3;
-      if (inTheme.has(x.l.id)) sc += 2;
+    // căutarea comună (shared/robotel.v2.js) + bonusurile matematicii: temă, termenul exact, termen scurt
+    const bonus = x => {
+      let sc = inTheme.has(x.l.id) ? 2 : 0;
       const tt = x.term.split(' ').filter(w => w.length > 2 && !STOP.has(w)).map(stem);
       if (tt.length === toks.length && toks.every(k => tt.includes(k))) sc += 3; // termenul exact
-      sc += 1 / (1 + x.term.split(' ').length);
-      hits.push(Object.assign({}, x, { sc, idx }));
-    });
-    pass(false);
-    if (!hits.length && toks.length > 1) pass(true);
-    hits.sort((a, b) => b.sc - a.sc || a.idx - b.idx);
+      return sc + 1 / (1 + x.term.split(' ').length);
+    };
+    const { hits } = Robotel.cauta(ALL, query, { norm, stem, stop: STOP, bonus });
     return { toks, hits, themes };
   }
 
