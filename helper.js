@@ -121,24 +121,22 @@
         parts.push($('p', '', ['Lecția „' + cur.l.title + '” are ' + cur.l.theory.length + ' noțiuni. Cele marcate ca importante:']));
         const imp = cur.l.theory.map((t, i) => ({ t, i, l: cur.l, u: cur.u })).filter(x => x.t.important).slice(0, 3);
         (imp.length ? imp : cur.l.theory.slice(0, 3).map((t, i) => ({ t, i, l: cur.l, u: cur.u }))).forEach(x => parts.push(noteCard(x, false)));
-        window.FUN && FUN.helperSaid && FUN.helperSaid(true);
         return { noduri: parts, gasit: true };
       }
     }
-    const faq = FAQ.find(f => f.k.test(n)), r = search(q);
-    if (faq) parts.push($('div', 'hans', [$('h4', '', [faq.q]), $('p', '', [faq.a]), faq.go && link(faq.go[0], faq.go[1])]));
-    if (faq && r.hits.length && r.hits[0].sc < 7) r.hits.length = 0;
-    if (r.hits.length) {
-      if (!faq) parts.push($('p', '', ['Am găsit asta:']));
-      parts.push(noteCard(r.hits[0], !faq));
-      const more = r.hits.filter((x, i) => i > 0 && x.term !== r.hits[0].term && x.sc >= r.hits[0].sc * 0.6).slice(0, 3);
-      if (more.length) parts.push($('p', 'src', ['Vezi și:']), ...more.map(x => noteCard(x, false)));
-    }
-    if (r.themes.length) parts.push($('p', '', r.themes.map(t => link('#/topic/' + t.id, t.icon + ' Recapitulare: ' + t.title, true))));
-    if (!parts.length) { const sug = Robotel.voiaiSa(ALL.map(x => ({ label: MATH.plain(x.t.term), n: x.term })), q); // „Voiai să întrebi…?”
-      parts.push($('div', 'hans', [$('h4', '', ['Nu am găsit un răspuns.']), $('p', '', ['Încearcă un singur termen din lecții, de exemplu „fracție”, „procent” sau „bisectoare”. Sau caută în glosar.']), link('#/glossary', '🔎 Deschide Glosarul', true)])); if (sug) parts.push(sug); }
-    window.FUN && FUN.helperSaid && FUN.helperSaid(parts.length > 0 && (r.hits.length > 0 || !!faq));
-    return { noduri: parts, gasit: parts.length > 0 && (r.hits.length > 0 || !!faq) };
+    const r = search(q);
+    // scheletul răspunsului (întrebări frecvente → rezultat → „Vezi și” → „nu am găsit”) vine din motorul comun
+    return Robotel.compune({
+      q, faq: FAQ, hits: r.hits,
+      carduri: {
+        faq: f => $('div', 'hans', [$('h4', '', [f.q]), $('p', '', [f.a]), f.go && link(f.go[0], f.go[1])]),
+        hit: noteCard,
+        eticheta: (txt, fel) => fel === 'vezi' ? $('p', 'src', [txt]) : $('p', '', [txt]),
+        nimic: () => $('div', 'hans', [$('h4', '', ['Nu am găsit un răspuns.']), $('p', '', ['Încearcă un singur termen din lecții, de exemplu „fracție”, „procent” sau „bisectoare”. Sau caută în glosar.']), link('#/glossary', '🔎 Deschide Glosarul', true)]),
+      },
+      post: r.themes.length ? [$('p', '', r.themes.map(t => link('#/topic/' + t.id, t.icon + ' Recapitulare: ' + t.title, true)))] : [],
+      cand: () => ALL.map(x => ({ label: MATH.plain(x.t.term), n: x.term })),
+    });
   }
 
   // ---------- fereastra și robotul 3D vin din motorul comun (shared/robotel.v2.js) ----------
@@ -151,8 +149,10 @@
     sugestii: suggestions,
     intrebare: q => $('div', 'hmsg me', [q]),
     raspunde: answer,
+    laRaspuns: ok => { window.FUN && FUN.helperSaid && FUN.helperSaid(ok); },
     sinonime: [['cmmdc', 'c.m.m.d.c', 'cel mai mare divizor comun'], ['cmmmc', 'c.m.m.m.c', 'cel mai mic multiplu comun']],
-    laDeschidere: R => R.say(null, [$('div', 'hmsg', ['Salut! Întreabă-mă ceva din lecții. Răspund din textul lor și te duc la locul răspunsului.'])]),
+    salut: 'Salut! Întreabă-mă ceva din lecții. Răspund din textul lor și te duc la locul răspunsului.',
+    salutNod: t => $('div', 'hmsg', [t]),
   });
   bot.onclick = () => { const b = document.querySelector('.bubble'); b && b.classList.remove('show'); Robotel.toggle(); };
   // doar ton pozitiv: la răspuns greșit robotul nu reacționează
