@@ -39,6 +39,7 @@
 
   // ---------- căutarea răspunsului ----------
   function search(query) {
+    query = query.replace(/\b([a-z])\.([a-z])\.([a-z])\.([a-z])\.([a-z])\b\.?/gi, '$1$2$3$4$5'); // c.m.m.d.c → cmmdc
     const toks = norm(query).split(' ').filter(w => w.length > 2 && !STOP.has(w)).map(stem);
     if (!toks.length) return { toks, hits: [], themes: [] };
     const at = (txt, k) => (' ' + txt).includes(' ' + k);
@@ -134,7 +135,8 @@
       if (more.length) parts.push($('p', 'src', ['Vezi și:']), ...more.map(x => noteCard(x, false)));
     }
     if (r.themes.length) parts.push($('p', '', r.themes.map(t => link('#/topic/' + t.id, t.icon + ' Recapitulare: ' + t.title, true))));
-    if (!parts.length) parts.push($('div', 'hans', [$('h4', '', ['Nu am găsit un răspuns.']), $('p', '', ['Încearcă un singur termen din lecții, de exemplu „fracție”, „procent” sau „bisectoare”. Sau caută în glosar.']), link('#/glossary', '🔎 Deschide Glosarul', true)]));
+    if (!parts.length) { const sug = Robotel.voiaiSa(ALL.map(x => ({ label: MATH.plain(x.t.term), n: x.term })), q); // „Voiai să întrebi…?”
+      parts.push($('div', 'hans', [$('h4', '', ['Nu am găsit un răspuns.']), $('p', '', ['Încearcă un singur termen din lecții, de exemplu „fracție”, „procent” sau „bisectoare”. Sau caută în glosar.']), link('#/glossary', '🔎 Deschide Glosarul', true)])); if (sug) parts.push(sug); }
     window.FUN && FUN.helperSaid && FUN.helperSaid(parts.length > 0 && (r.hits.length > 0 || !!faq));
     return { noduri: parts, gasit: parts.length > 0 && (r.hits.length > 0 || !!faq) };
   }
@@ -149,6 +151,7 @@
     sugestii: suggestions,
     intrebare: q => $('div', 'hmsg me', [q]),
     raspunde: answer,
+    sinonime: [['cmmdc', 'c.m.m.d.c', 'cel mai mare divizor comun'], ['cmmmc', 'c.m.m.m.c', 'cel mai mic multiplu comun']],
     laDeschidere: R => R.say(null, [$('div', 'hmsg', ['Salut! Întreabă-mă ceva din lecții. Răspund din textul lor și te duc la locul răspunsului.'])]),
   });
   bot.onclick = () => { const b = document.querySelector('.bubble'); b && b.classList.remove('show'); Robotel.toggle(); };
