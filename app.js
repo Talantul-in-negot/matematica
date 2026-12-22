@@ -24,7 +24,7 @@ Lectii.start({
             h('a', { class: 'card', href: '#/practice/' + x.id }, h('div', { style: 'font-size:28px' }, x.icon), h('h3', { style: 'margin:.2em 0' }, x.title), h('div', { class: 'muted' }, x.blurb)))))));
       }
       const body = h('div');
-      const start = () => { body.replaceChildren(); runQuiz(body, Array.from({ length: 10 }, (_, i) => Object.assign(g.make(), { key: 'gen:' + g.id + ':' + i, gen: true })), null); };
+      const start = () => { body.replaceChildren(); runQuiz(body, Array.from({ length: 10 }, (_, i) => Object.assign(g.make(), { key: 'gen:' + g.id + ':' + i, gen: true, sec: 'Antrenament: ' + g.title })), null); };
       render(h('div', { class: 'crumbs' }, h('a', { href: '#/practice' }, 'Antrenament'), ' › ' + g.title),
         h('h1', {}, `${g.icon} ${g.title}`), h('p', { class: 'muted' }, g.blurb),
         h('div', { class: 'row' }, h('button', { class: 'btn', onclick: start }, '🎲 Alte 10 exerciții')), body);

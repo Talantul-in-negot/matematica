@@ -1,6 +1,7 @@
 /* Setările părții jucăușe pentru matematică; codul e în shared/fun.v1.js */
 Fun.start({
   cheie: 'mat6-scene',
+  robot: true, // mascota e robotul asistentului: schimbarea decorului nu pune animalul în locul lui
   sectiuni: ['practice'],
   sfaturi: [
     'Inventează un exemplu cu numerele tale.',

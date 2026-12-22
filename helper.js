@@ -5,7 +5,7 @@
   const D = window.DATA, THEMES = window.THEMES || [];
   if (!D || !window.MATH || !window.Robotel) return;
   const $ = (t, c, kids) => { const e = document.createElement(t); if (c) e.className = c; (kids || []).flat().forEach(k => { if (k != null && k !== false) e.append(k.nodeType ? k : document.createTextNode(k)); }); return e; };
-  const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim().replace(/numar/g, 'numer'); // număr / numere
+  const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim().replace(/\bnumar/g, 'numer'); // număr / numere
   const stem = w => { for (const suf of ['ului', 'ilor', 'elor', 'ul', 'le', 'ii', 'ei', 'ea', 'a', 'e', 'i']) if (w.endsWith(suf) && w.length - suf.length >= 4) return w.slice(0, -suf.length); return w; };
   const STOP = new Set(('ce este e sunt lui care cum unde cand cat cate cati de da in la pe cu si sau un o ar al ale ai fi are am nu se mi imi spune spuneti arata explica explicatie despre mai ceva vreau vrei stiu numeste numesc inseamna ma poti poate pot fac face fie dintre intre pentru ca cine ceea acest aceasta lectia lectie notiunea notiune').split(' '));
   const cut = (s, n) => s.length > n ? s.slice(0, n).replace(/\s+\S*$/, '') + '…' : s;
@@ -17,23 +17,23 @@
 
   // ---------- întrebări despre folosirea aplicației (scrise dinainte) ----------
   const FAQ = [
-    { k: /(cum|de unde).*(invat|incep|folos|studi)|ajutor|cum merge/, q: 'Cum învăț cu aplicația?',
+    { k: /(cum|de unde) (sa )?(invat|incep|studiez|folosesc)$|(cum|de unde).*(aplicatia|aplicatie)|cum merge aplicatia|^ajutor$/, q: 'Cum învăț cu aplicația?',
       a: 'Alege o lecție. La „Teorie” citești definițiile și exemplele rezolvate, la „Flashcarduri” te autotestezi, iar la „Exersează” primești întrebări. O noțiune e înțeleasă când o declari ȘI treci testele ei.', go: ['#/', 'Mergi la lecții'] },
-    { k: /antrenament|exercitii noi|numere noi|genera/, q: 'Ce este Antrenamentul?',
+    { k: /antrenament|exercitii (noi|generate)|numere noi/, q: 'Ce este Antrenamentul?',
       a: 'Exerciții cu numere noi de fiecare dată (divizibilitate, c.m.m.d.c., proporții, procente, calcule în ℤ și ℚ, ecuații, unghiuri). Răspunsul îl calculează aplicația, deci poți exersa cât vrei.', go: ['#/practice', 'Deschide Antrenamentul'] },
-    { k: /progres|inteles|acoper|cat am|statistic/, q: 'Cum văd ce am înțeles?',
+    { k: /salv|se pierde|pastr\w* progres|mut\w* progres|alt (telefon|calculator|browser|dispozitiv)/, q: 'Unde se salvează progresul?',
+      a: 'În browserul în care înveți, pe acel dispozitiv. Ca să îl muți pe alt telefon sau browser, deschide statisticile, apasă „Salvează progresul”, apoi încarcă fișierul pe celălalt cu „Încarcă progres”.', go: null },
+    { k: /\bprogres(ul)?\b|(ce|cat) am (inteles|invatat|acoperit|parcurs)/, q: 'Cum văd ce am înțeles?',
       a: 'Pe pagina „Progres” vezi noțiunile înțelese, cele slabe și lecțiile terminate. Fiecare capitol arată și câte noțiuni ai acoperit.', go: ['#/stats', 'Deschide Progres'] },
-    { k: /greseal|recapitul|repet|test|examen/, q: 'Cum recapitulez?',
+    { k: /gres(eal|el|ite)|recapitul|cum (sa )?repet\b|test cu nota|(dau|fac) un test|examen/, q: 'Cum recapitulez?',
       a: '„Recapitulare mixtă” îți dă întrebări din toate lecțiile și reține greșelile. „Recapitulare pe teme” strânge într-un loc tot ce ține de o temă, de exemplu ecuațiile sau cercul.', go: ['#/review', 'Începe recapitularea'] },
-    { k: /tipar|print|fisa|imprim|hartie/, q: 'Cum tipăresc o fișă?',
+    { k: /tipar|\bprint(ez|are)?\b|\bfis[ae]\b|imprim/, q: 'Cum tipăresc o fișă?',
       a: 'În fiecare lecție ai fila „Fișă”, cu definițiile pe o pagină. Apeși „Tipărește”. Poți tipări și toate fișele unui capitol sau ale unei teme.', go: ['#/', 'Alege o lecție'] },
-    { k: /raspuns.*(scriu|fractie|zecimal|virgula)|cum scriu|fractie sau zecimal/, q: 'Cum scriu răspunsurile numerice?',
+    { k: /raspuns.*(scriu|fractie|zecimal|virgula)|(scriu|introduc|tastez) (un |o )?raspuns/, q: 'Cum scriu răspunsurile numerice?',
       a: 'Poți scrie fracții (3/4), zecimale cu virgulă (0,75), numere mixte (1 1/2) sau numere negative. 1/2 și 0,5 sunt acceptate la fel, dacă nu se cere o formă anume.', go: null },
-    { k: /decor|animal|fundal|culor|tema intunecat|intunecat|mascot|nor/, q: 'Cum schimb decorul?',
+    { k: /decor|fundal|intunecat|mascot|(schimb|scot|ascund)\w* (\w+ )?(tema|culorile|animalele|norii)/, q: 'Cum schimb decorul?',
       a: 'Din lista de sus alegi Pădure, Ocean, Spațiu, Savană, Fermă sau Liniștit. Butonul rotund ◐ pornește tema întunecată.', go: null },
-    { k: /salv|pastr|se pierde|telefon|calculator|browser/, q: 'Unde se salvează progresul?',
-      a: 'În browserul în care înveți, pe acel dispozitiv. Dacă folosești alt telefon sau alt browser, începi de la zero.', go: null },
-    { k: /glosar|cauta|caut/, q: 'Cum caut un termen?',
+    { k: /glosar|cum caut|caut un termen/, q: 'Cum caut un termen?',
       a: 'În „Glosar” scrii un cuvânt (de exemplu „fracție”, „median” sau „bisectoare”) și apar noțiunile, lecția și tema lor. Mă poți întreba și pe mine direct.', go: ['#/glossary', 'Deschide Glosarul'] }
   ];
 
@@ -50,6 +50,10 @@
       let sc = inTheme.has(x.l.id) ? 2 : 0;
       const tt = x.term.split(' ').filter(w => w.length > 2 && !STOP.has(w)).map(stem);
       if (tt.length === toks.length && toks.every(k => tt.includes(k))) sc += 3; // termenul exact
+      if (tt.length) sc += 3 * tt.filter(k => toks.includes(k)).length / tt.length; // cât din termen acoperă întrebarea
+      // termenul începe cu expresia căutată; „X” sau „X și Y” îl definește pe X, „X între ele” e altă noțiune
+      const w = x.term.split(' ');
+      if (toks.length > 1 && toks.every((k, i) => stem(w[i] || '') === k)) sc += !w[toks.length] || w[toks.length] === 'si' ? 5 : 3;
       return sc + 1 / (1 + x.term.split(' ').length);
     };
     const { hits } = Robotel.cauta(ALL, query, { norm, stem, stop: STOP, bonus });
@@ -150,7 +154,7 @@
     intrebare: q => $('div', 'hmsg me', [q]),
     raspunde: answer,
     laRaspuns: ok => { window.FUN && FUN.helperSaid && FUN.helperSaid(ok); },
-    sinonime: [['cmmdc', 'c.m.m.d.c', 'cel mai mare divizor comun'], ['cmmmc', 'c.m.m.m.c', 'cel mai mic multiplu comun']],
+    sinonime: [['cmmdc', 'c.m.m.d.c', 'cel mai mare divizor comun'], ['cmmmc', 'c.m.m.m.c', 'cel mai mic multiplu comun'], ['număr prim', 'numere prime și numere compuse']],
     salut: 'Salut! Întreabă-mă ceva din lecții. Răspund din textul lor și te duc la locul răspunsului.',
     salutNod: t => $('div', 'hmsg', [t]),
   });

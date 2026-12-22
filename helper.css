@@ -39,7 +39,14 @@
 .mascot.hbot.b3d{width:auto;height:auto;line-height:0}
 .mascot.hbot.b3d canvas{filter:drop-shadow(0 6px 5px rgba(20,40,80,.25))}
 .mascot.hbot.shake,.mascot.hbot.hop{animation:none}
-.hpanel{bottom:min(150px,25vh)}
+/* fereastra încape mereu pe ecran: înălțimea ține cont de cât stă deasupra marginii de jos */
+.hpanel{bottom:min(150px,25vh);max-height:min(560px,calc(100vh - min(150px,25vh) - 10px));max-height:min(560px,calc(100dvh - min(150px,25dvh) - 10px))}
+.hhead,.hform,.hnote{flex:none}
+.hbody{flex:1;min-height:0}
+.hside{min-height:0;overflow:auto}
+/* după un răspuns, pe ecran mic, sugestiile stau pe un singur rând, ca să rămână loc pentru răspuns */
+@media (max-height:760px),(max-width:600px){.hpanel.answered .hside{flex:none}.hpanel.answered .hchips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.hpanel.answered .hchip{flex:none}}
+@media (max-height:520px){.hpanel{overflow-y:auto}.hpanel>*{flex:none}}
 
 .hhead .htitle{display:flex;flex-direction:column;line-height:1.25}
 .hhead .htitle small{font-weight:400;font-size:12px;color:var(--mute)}

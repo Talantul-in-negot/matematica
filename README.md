@@ -11,16 +11,20 @@ Aplicație statică (HTML/JS, fără build) pentru manualul „Matematică. Manu
 ## Fișiere
 - `content/uN.json` – conținutul, un fișier pe capitol; regulile și notația sunt în `content/SPEC.md`
 - `data.js` – generat din `content/` cu `python -X utf8 build_data.py --strict` (nu se editează manual)
-- `app.js` – paginile și exercițiile; `math.js` – fracții, puteri și compararea răspunsurilor
+- `app.js` – setările lecțiilor și pagina Antrenament; `math.js` – fracții, puteri și compararea răspunsurilor
 - `gen.js` – antrenamentul; `figures.js` – figurile de geometrie; `themes.js` – temele
-- `fun.js`, `fun.css` – decorurile, mascota și confetti
-- `helper.js`, `helper.css` – ajutorul (robotul): caută în lecții și te duce la noțiune
+- `fun.js`, `fun.css` – setările decorurilor și ale recompenselor
+- `helper.js`, `helper.css` – ce răspunde robotul: caută în lecții și te duce la noțiune
+
+Paginile, exercițiile, statisticile, decorul și fereastra robotului vin din repo-ul comun
+[`shared`](https://github.com/Talantul-in-negot/shared), încărcat de pe https://talantul-in-negot.github.io/shared/.
+De aceea aplicația are nevoie de internet și local, iar o modificare acolo se vede în toate aplicațiile.
 
 ## Verificare
 - `python -X utf8 build_data.py --strict` verifică structura și recalculează răspunsurile care au câmpul `check`
 - `node --test tests/*.test.js` – notația, redarea întregului conținut și antrenamentul
 - în browser, pe pagina aplicației: `await import('/tests/e2e.browser.js')`, apoi `window.__e2e`
-  (deschide toate paginile și rezolvă toate seturile; **șterge progresul** din acel browser)
+  (deschide toate paginile și rezolvă toate seturile; datele salvate nu sunt atinse, reîncarcă pagina după test)
 
 Conținutul urmează structura manualului și este reformulat. PDF-ul manualului nu face parte din proiect.
 Aplicație de studiu neoficială.
