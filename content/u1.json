@@ -1576,7 +1576,7 @@
      "term": "Recunoașterea pătratelor perfecte",
      "kind": "property",
      "important": true,
-     "text": "Dacă un număr natural (cel puțin 2) este **pătrat perfect**, toți exponenții din descompunerea lui în factori primi sunt **pare**. Și invers: dacă toți exponenții sunt pari, numărul este pătrat perfect. Este de ajuns un singur exponent impar ca numărul să nu fie pătrat perfect.",
+     "text": "Dacă un număr natural (cel puțin 2) este **pătrat perfect**, toți exponenții din descompunerea lui în factori primi sunt **pari**. Și invers: dacă toți exponenții sunt pari, numărul este pătrat perfect. Este de ajuns un singur exponent impar ca numărul să nu fie pătrat perfect.",
      "examples": [
       "144 = 2^4 · 3^2 este pătrat perfect: 144 = 12^2.",
       "72 = 2^3 · 3^2 nu este pătrat perfect."

@@ -37,11 +37,33 @@
       a: 'În „Glosar” scrii un cuvânt (de exemplu „fracție”, „median” sau „bisectoare”) și apar noțiunile, lecția și tema lor. Mă poți întreba și pe mine direct.', go: ['#/glossary', 'Deschide Glosarul'] }
   ];
 
+  // ---------- formulări de zi cu zi → noțiunea potrivită (cuvintele elevului nu apar mereu în lecție) ----------
+  // [tipar pe întrebarea fără diacritice, lecția, începutul numelui noțiunii]; contează primul tipar potrivit
+  const DIRECT = [
+    [/(cat|ce) (la suta|procent)|\d ?% dintr-un numar (este|e) \d|procent.*reprezinta/, 'u2-l6', 'Legătura dintre p, a și b'],
+    [/\d ?% ?(din|dintr)|din \d+ ?%|\d (la suta|procente) (din|dintr)|(calculez|aflu) (un )?procent/, 'u2-l6', 'p% dintr-un număr'],
+    [/\d ?\/ ?\d+ (in|ca) .*(zecimal|virgula)|fracti\w* (ordinar\w* )?(in|ca) (un )?(numar |fracti\w* )?(cu virgula|zecimal)/, 'u4-l1', 'Din fracție ordinară în'],
+    [/(numar\w*|zecimal\w*|virgula|\d,\d+) (in|ca) (o )?fracti|fracti\w* periodic/, 'u4-l1', 'Din fracție zecimală în'],
+    [/(aflu|gasesc|calculez) (pe )?(x|termenul|necunoscuta).* proporti/, 'u2-l2', 'Aflarea unui termen'],
+    [/(minus|plus) (cu|ori) (minus|plus)|regula semnelor$/, 'u3-l4', 'Regula semnelor'],
+    [/(rezolv|rezolva|fac) (o |ecuatii|ecuatia)( ?ecuatie)?$/, 'u3-l9', 'Ecuații echivalente'],
+    [/(grade|suma unghiurilor).*triunghi/, 'u6-l2', 'Suma măsurilor'],
+    [/^(ce (este|e|inseamna) )?(un )?unghi(ul)?$/, 'u5-l1', 'Unghiul'],
+    [/(adun|adunarea) (numere|numerele|numerelor|doua numere) (intregi|negative)/, 'u3-l3', 'Adunarea numerelor cu același semn'],
+    [/^(ce (este|e|inseamna) )?(un )?unghi\w* (ascutit|obtuz|drept|alungit|nul)e?$/, 'u5-l1', 'Clasificarea unghiurilor'],
+    [/(cand|cum).*divizibil\w* cu (alt|un)/, 'u1-l5', 'Divizibilitatea'],
+  ];
+  const faraDiacritice = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[?!.]+$/, '').replace(/\s+/g, ' ').trim();
+  function direct(q) {
+    const d = DIRECT.find(x => x[0].test(faraDiacritice(q)));
+    return d && ALL.find(x => x.l.id === d[1] && MATH.plain(x.t.term).startsWith(d[2]));
+  }
+
   // ---------- căutarea răspunsului ----------
   function search(query) {
     query = query.replace(/\b([a-z])\.([a-z])\.([a-z])\.([a-z])\.([a-z])\b\.?/gi, '$1$2$3$4$5'); // c.m.m.d.c → cmmdc
     const toks = norm(query).split(' ').filter(w => w.length > 2 && !STOP.has(w)).map(stem);
-    if (!toks.length) return { toks, hits: [], themes: [] };
+    if (!toks.length) { const d = direct(query); return { toks, hits: d ? [Object.assign({ sc: 1 }, d)] : [], themes: [] }; }
     const at = (txt, k) => (' ' + txt).includes(' ' + k);
     const themes = THEMES.filter(t => { const n = norm(t.title); return toks.every(k => at(n, k)); });
     const inTheme = new Set(themes.flatMap(t => t.lessons));
@@ -49,15 +71,16 @@
     const bonus = x => {
       let sc = inTheme.has(x.l.id) ? 2 : 0;
       const tt = x.term.split(' ').filter(w => w.length > 2 && !STOP.has(w)).map(stem);
-      if (tt.length === toks.length && toks.every(k => tt.includes(k))) sc += 3; // termenul exact
+      if (tt.length === toks.length && toks.every(k => tt.includes(k))) sc += 6; // termenul exact
       if (tt.length) sc += 3 * tt.filter(k => toks.includes(k)).length / tt.length; // cât din termen acoperă întrebarea
       // termenul începe cu expresia căutată; „X” sau „X și Y” îl definește pe X, „X între ele” e altă noțiune
       const w = x.term.split(' ');
-      if (toks.length > 1 && toks.every((k, i) => stem(w[i] || '') === k)) sc += !w[toks.length] || w[toks.length] === 'si' ? 5 : 3;
+      if (toks.every((k, i) => stem(w[i] || '') === k)) sc += !w[toks.length] || w[toks.length] === 'si' ? 5 : 3;
       return sc + 1 / (1 + x.term.split(' ').length);
     };
     const { hits } = Robotel.cauta(ALL, query, { norm, stem, stop: STOP, bonus });
-    return { toks, hits, themes };
+    const d = direct(query);
+    return { toks, themes, hits: d ? [Object.assign({ sc: 1 + (hits[0] ? hits[0].sc : 0) }, d), ...hits.filter(x => x.t !== d.t)] : hits };
   }
 
   // ---------- du-mă la răspuns: deschide lecția, derulează și luminează noțiunea ----------

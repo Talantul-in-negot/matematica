@@ -25,6 +25,8 @@ De aceea aplicația are nevoie de internet și local, iar o modificare acolo se 
 - `node --test tests/*.test.js` – notația, redarea întregului conținut și antrenamentul
 - în browser, pe pagina aplicației: `await import('/tests/e2e.browser.js')`, apoi `window.__e2e`
   (deschide toate paginile și rezolvă toate seturile; datele salvate nu sunt atinse, reîncarcă pagina după test)
+- `tests/intrebari.browser.js` (rezultat în `window.__intrebari`) – întrebări obișnuite puse robotului și noțiunea care trebuie să apară prima
+- `tests/acces.browser.js` (rezultat în `window.__acces`) – contrastul textului și numele controalelor, pe toate paginile, decorurile și temele
 
 Conținutul urmează structura manualului și este reformulat. PDF-ul manualului nu face parte din proiect.
 Aplicație de studiu neoficială.
