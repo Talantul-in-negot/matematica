@@ -154,7 +154,7 @@
     const r = search(q);
     // scheletul răspunsului (întrebări frecvente → rezultat → „Vezi și” → „nu am găsit”) vine din motorul comun
     return Robotel.compune({
-      q, faq: FAQ, hits: r.hits,
+      q, faq: FAQ, hits: r.hits, nesigur: true,
       carduri: {
         faq: f => $('div', 'hans', [$('h4', '', [f.q]), $('p', '', [f.a]), f.go && link(f.go[0], f.go[1])]),
         hit: noteCard,
