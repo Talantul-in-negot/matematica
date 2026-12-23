@@ -173,6 +173,10 @@
     panou: `<div class="hpanel" role="dialog" aria-label="Întreabă asistentul"><div class="hhead"><span class="hslot" data-rb="fata">🤖</span><span class="htitle"><strong>Întreabă-mă</strong><small>Răspund din lecțiile tale și te duc la locul lor.</small></span><button type="button" data-rb="inchide" aria-label="Închide">×</button></div><div class="hside"><div class="hchips" data-rb="sugestii"></div></div><form class="hform" data-rb="form"><input type="text" data-rb="intrebare" maxlength="120" placeholder="Scrie întrebarea ta (ex: ce este un număr prim?)" aria-label="Întrebarea ta"><button>Întreabă</button></form><div class="hbody" data-rb="raspuns" aria-live="polite"></div><p class="hnote">Răspunsurile vin din textul lecțiilor. Nu e inteligență artificială.</p></div>`,
     marime: { mic: 72, mare: 116, fata: [46, 52] },
     priveste: { in: '#app', nou: '.qbox .q, #app .q' },
+    // „Ce fac acum?” și „Dă-mi un indiciu”: lecțiile, exercițiile și regulile vin din nucleul comun (shared/lectii.v1.js)
+    pasi: () => Lectii.pasi(), exerseaza: s => Lectii.exerseaza(s), indiciu: q => Lectii.regula(q), desen: s => rich(s),
+    pot: 'îți explic o noțiune din lecții și te duc la locul ei',
+    sterge: 'Pe pagina „Progres”, butonul „Resetează progresul” șterge lecțiile învățate, punctele și statisticile. Nu se poate anula. Dacă vrei să le păstrezi, apasă întâi „Salvează progresul” în ecranul de statistici.',
     sugestii: suggestions,
     intrebare: q => $('div', 'hmsg me', [q]),
     raspunde: answer,
