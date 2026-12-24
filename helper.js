@@ -22,7 +22,7 @@
     { k: /antrenament|exercitii (noi|generate)|numere noi/, q: 'Ce este Antrenamentul?',
       a: 'Exerciții cu numere noi de fiecare dată (divizibilitate, c.m.m.d.c., proporții, procente, calcule în ℤ și ℚ, ecuații, unghiuri). Răspunsul îl calculează aplicația, deci poți exersa cât vrei.', go: ['#/practice', 'Deschide Antrenamentul'] },
     { k: /salv|se pierde|pastr\w* progres|mut\w* progres|alt (telefon|calculator|browser|dispozitiv)/, q: 'Unde se salvează progresul?',
-      a: 'În browserul în care înveți, pe acel dispozitiv. Ca să îl muți pe alt telefon sau browser, deschide statisticile, apasă „Salvează progresul”, apoi încarcă fișierul pe celălalt cu „Încarcă progres”.', go: null },
+      a: 'În browserul în care înveți, pe acel dispozitiv. Ca să îl muți pe alt telefon sau browser, deschide statisticile, apasă „Mută pe alt aparat”, apoi deschide linkul pe celălalt.', go: null },
     { k: /\bprogres(ul)?\b|(ce|cat) am (inteles|invatat|acoperit|parcurs)/, q: 'Cum văd ce am înțeles?',
       a: 'Pe pagina „Progres” vezi noțiunile înțelese, cele slabe și lecțiile terminate. Fiecare capitol arată și câte noțiuni ai acoperit.', go: ['#/stats', 'Deschide Progres'] },
     { k: /gres(eal|el|ite)|recapitul|cum (sa )?repet\b|test cu nota|(dau|fac) un test|examen/, q: 'Cum recapitulez?',
@@ -177,6 +177,7 @@
     pasi: () => Lectii.pasi(), exerseaza: s => Lectii.exerseaza(s), indiciu: q => Lectii.regula(q), desen: s => rich(s),
     teme: true,
     // „Întreabă-mă tu” și planul de test (shared/antrenor.v1.js)
+    greseliCalcul: true, // „Găsește greșeala” are și calcule cu un pas greșit
     evaluare: 'matematica', // proba la care ține aplicația: planul și simulările pentru Evaluarea Națională
     seturi: () => Lectii.seturi(), notiuni: () => Lectii.notiuni(), exercitii: () => Lectii.optiuni(),
     pot: 'îți explic o noțiune din lecții și te duc la locul ei',
