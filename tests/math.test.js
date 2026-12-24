@@ -29,3 +29,7 @@ test('marcaj → text simplu', () => {
   assert.strictEqual(M.plain('({{−2//3}})^{−1}'), '(−2/3)⁻¹');
   assert.strictEqual(M.plain('ℕ^* și ℕ^{*}; 2^a; x^{ab}'), 'ℕ* și ℕ*; 2^a; x^(ab)');
 });
+test('„1.000” e o mie; punctul în loc de virgulă merge când se cere un număr cu zecimale', () => {
+  for (const [a, b] of [['1.000', '1000'], ['300.000 lei', '300000'], ['1.000.000', '1000000'], ['12.500,5', '12500,5'], ['x = -1.000', '-1000'], ['2.125', '2,125'], ['0.125', '1/8'], ['2.125', '17/8']]) assert.ok(M.sameAnswer(a, b), `${a} = ${b}`);
+  for (const [a, b] of [['1.000', '1'], ['300.000', '300'], ['1.00', '100']]) assert.ok(!M.sameAnswer(a, b), `${a} != ${b}`);
+});

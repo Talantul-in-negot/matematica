@@ -154,7 +154,10 @@
   // exact = se cere o anumită formă (de ex. fracția ireductibilă): nu comparăm după valoare
   function sameAnswer(input, expected, exact) {
     if (!exact) {
-      const a = parseNumber(bare(input)), b = parseNumber(bare(expected));
+      const b = parseNumber(bare(expected)); let t = bare(input);
+      // „1.000” scris de elev = o mie; dar dacă se cere un număr cu zecimale, „2.125” e 2,125 (la fel în shared/exercitii.v1.js)
+      if (/^[-+−–]? ?[1-9]\d{0,2}(\.\d{3})+(,\d+)?$/.test(t) && (!b || b.n % b.d === 0n || /,|\..*\./.test(t))) t = t.replace(/\./g, '');
+      const a = parseNumber(t);
       if (a && b) return a.n === b.n && a.d === b.d;
     }
     return normText(input) === normText(expected) || (exact && normText(bare(input)) === normText(expected));
